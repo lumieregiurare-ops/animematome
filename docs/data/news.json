@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-04T00:34:42.785Z",
+  "updatedAt": "2026-12-04T01:14:10.752Z",
   "site": {
     "title": "アニメ速報",
     "tagline": "きょう放送のアニメと、アニメまわりのニュースをまとめています。",
     "url": "https://animematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 194,
-  "todayCount": 46,
+  "total": 242,
+  "todayCount": 54,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 50
+      "count": 74
     },
     {
       "id": "onair",
       "label": "放送・配信",
-      "count": 59
+      "count": 72
     },
     {
       "id": "pv",
       "label": "PV・ビジュアル",
-      "count": 29
+      "count": 39
     },
     {
       "id": "cast2",
       "label": "キャスト",
-      "count": 52
+      "count": 54
     },
     {
       "id": "music2",
       "label": "音楽",
-      "count": 5
+      "count": 26
     },
     {
       "id": "movie2",
       "label": "劇場版",
-      "count": 63
+      "count": 69
     },
     {
       "id": "goods2",
       "label": "グッズ・イベント",
-      "count": 11
+      "count": 13
     },
     {
       "id": "manga",
@@ -57,62 +57,70 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 16
+      "count": 17
     }
   ],
   "series": [
     {
       "id": "tv",
       "label": "TVアニメ",
-      "count": 60
+      "count": 86
     },
     {
       "id": "movie",
       "label": "劇場版・映画",
-      "count": 82
+      "count": 96
     },
     {
       "id": "cast",
       "label": "声優・キャスト",
-      "count": 55
+      "count": 60
     },
     {
       "id": "music",
       "label": "主題歌・音楽",
-      "count": 15
+      "count": 45
     },
     {
       "id": "adapt",
       "label": "アニメ化・続編",
-      "count": 54
+      "count": 65
     },
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 11
+      "count": 14
     },
     {
       "id": "stream",
       "label": "配信",
-      "count": 28
+      "count": 30
     }
   ],
   "weapons": [],
   "sources": [
     {
-      "name": "アニメ！アニメ！",
-      "count": 36
+      "name": "Yahoo!ニュース",
+      "count": 50
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 33
+      "name": "アニメ！アニメ！",
+      "count": 35
     },
     {
       "name": "電ファミニコゲーマー",
-      "count": 15
+      "count": 14
     },
     {
       "name": "電撃オンライン",
+      "count": 10
+    },
+    {
+      "name": "eeo",
+      "count": 8
+    },
+    {
+      "name": "オリコンニュース",
       "count": 8
     },
     {
@@ -120,19 +128,27 @@
       "count": 8
     },
     {
-      "name": "eeo",
-      "count": 7
+      "name": "Mantan Web",
+      "count": 8
     },
     {
       "name": "インサイド",
       "count": 6
     },
     {
-      "name": "オリコンニュース",
+      "name": "マイナビニュース",
       "count": 5
     },
     {
-      "name": "Mantan Web",
+      "name": "山陽新聞",
+      "count": 5
+    },
+    {
+      "name": "クランクイン！",
+      "count": 5
+    },
+    {
+      "name": "リアルサウンド",
       "count": 5
     },
     {
@@ -144,27 +160,27 @@
       "count": 5
     },
     {
-      "name": "Infoseek",
-      "count": 4
-    },
-    {
-      "name": "クランクイン！",
-      "count": 4
-    },
-    {
-      "name": "マイナビニュース",
-      "count": 4
-    },
-    {
       "name": "アニメハック",
-      "count": 3
-    },
-    {
-      "name": "リアルサウンド",
-      "count": 3
+      "count": 4
     },
     {
       "name": "エンタメ特化型情報メディア スパイス",
+      "count": 3
+    },
+    {
+      "name": "Infoseek",
+      "count": 3
+    },
+    {
+      "name": "USENの音楽情報サイト",
+      "count": 2
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 2
+    },
+    {
+      "name": "アニしま",
       "count": 2
     },
     {
@@ -184,11 +200,23 @@
       "count": 2
     },
     {
-      "name": "山陽新聞",
+      "name": "ｄメニューニュース",
+      "count": 2
+    },
+    {
+      "name": "Skream!",
       "count": 2
     },
     {
       "name": "PASH! PLUS",
+      "count": 1
+    },
+    {
+      "name": "ガルポ！",
+      "count": 1
+    },
+    {
+      "name": "アットプレス",
       "count": 1
     },
     {
@@ -197,10 +225,6 @@
     },
     {
       "name": "otocoto",
-      "count": 1
-    },
-    {
-      "name": "オタク総研",
       "count": 1
     },
     {
@@ -228,15 +252,11 @@
       "count": 1
     },
     {
-      "name": "ニコニコニュース",
-      "count": 1
-    },
-    {
-      "name": "福井新聞社",
-      "count": 1
-    },
-    {
       "name": "ABEMA",
+      "count": 1
+    },
+    {
+      "name": "ふくおかナビ",
       "count": 1
     },
     {
@@ -244,7 +264,19 @@
       "count": 1
     },
     {
+      "name": "株式会社MIXI",
+      "count": 1
+    },
+    {
       "name": "らんま1",
+      "count": 1
+    },
+    {
+      "name": "Mikiki by TOWER RECORDS",
+      "count": 1
+    },
+    {
+      "name": "BARKS",
       "count": 1
     },
     {
@@ -256,15 +288,23 @@
       "count": 1
     },
     {
+      "name": "音楽業界総合情報サイト",
+      "count": 1
+    },
+    {
+      "name": "玩具人 TOY PEOPLE",
+      "count": 1
+    },
+    {
+      "name": "福井新聞社",
+      "count": 1
+    },
+    {
       "name": "ファミ通",
       "count": 1
     },
     {
       "name": "コラボカフェ",
-      "count": 1
-    },
-    {
-      "name": "ｄメニューニュース",
       "count": 1
     },
     {
@@ -280,7 +320,7 @@
       "count": 1
     },
     {
-      "name": "東京報道新聞",
+      "name": "Mogura VR",
       "count": 1
     },
     {
@@ -308,6 +348,10 @@
       "count": 1
     },
     {
+      "name": "QJWeb クイック・ジャパン ウェブ",
+      "count": 1
+    },
+    {
       "name": "新潟日報",
       "count": 1
     }
@@ -321,8 +365,8 @@
       "image": "https://animeanime.jp/imgs/rss/963555.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-03T11:44:00.000Z",
-      "sourceCount": 12,
-      "articleCount": 16,
+      "sourceCount": 17,
+      "articleCount": 25,
       "categories": [
         "new",
         "onair"
@@ -330,7 +374,7 @@
       "keywords": [
         "エスパー",
         "魔美",
-        "nhk"
+        "年秋"
       ],
       "articles": [
         {
@@ -342,9 +386,23 @@
         },
         {
           "title": "原作50周年に『エスパー魔美』新作アニメ化、NHKで放送決定 制作はシンエイ動画→マッドハウスに（オタク総研）",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUl3dDBsYnF1TFpGeTZQbEFjUEp3c3ZuaVZrM3dTSUExY2ItLWNMUVhqRXJNVUxPTXZpQzJseTdJMEZORDl1TzR4dU5lMmxfOHhadkptQjRsaXpkNld3S1NKUmJKRzZKaVpXMkhrcVV1VkRtc3NYZllxeGNwVDJVZjgxZXJjcktUM2k3Y1hR?oc=5",
+          "url": "https://news.yahoo.co.jp/articles/e6d918327410d5b762fcba58dbac7fdc38a3affc?source",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-03T11:44:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『エスパー魔美』が38年ぶりに新作アニメに！ 2027年秋、NHKで放送へ",
+          "url": "https://www.fukuoka-navi.jp/423454",
+          "source": "ふくおかナビ",
+          "publishedAt": "2026-12-03T09:21:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "藤子・F・不二雄『エスパー魔美』38年ぶりの新作アニメが始動！ マッドハウス制作で2027年秋放送",
+          "url": "https://www.toy-people.com/jp/?p",
+          "source": "玩具人 TOY PEOPLE",
+          "publishedAt": "2026-12-03T07:47:47.000Z",
           "isPR": false
         },
         {
@@ -362,31 +420,17 @@
           "isPR": false
         },
         {
-          "title": "『エスパー魔美』新作アニメ、NHKで放送決定!「モデルシーンどうなる?」「まさかの令和に」",
-          "url": "https://news.mynavi.jp/article/20261203-5471540/",
-          "source": "マイナビニュース",
-          "publishedAt": "2026-12-03T06:53:04.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「エスパー魔美」NHKでアニメ化。2027年秋放送",
-          "url": "https://av.watch.impress.co.jp/docs/news/2161657.html",
-          "source": "AV Watch",
-          "publishedAt": "2026-12-03T06:52:41.000Z",
-          "isPR": false
-        },
-        {
-          "title": "エスパー魔美＞新作アニメがNHKで2027年秋放送 マッドハウス制作 (MANTANWEB)",
-          "url": "https://news.yahoo.co.jp/articles/816906ec0dd589591db26ebb396351d6493da533/images/000",
+          "title": "「エスパー魔美」の新作アニメで、何に最も期待しますか？(みんなの意見)へのコメント",
+          "url": "https://news.yahoo.co.jp/profile/polls/comments/b59ed67f-b72b-4a61-87d1-d522aa2a04b3",
           "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-03T06:36:00.000Z",
+          "publishedAt": "2026-12-03T07:23:22.000Z",
           "isPR": false
         },
         {
-          "title": "「エスパー魔美」2027年秋にNHKで新作アニメ化！ SNSは令和の描写に注目",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWtyNGpCZXFSVnZzNWFhTXBfTDZvcC00ellZRm93QXduZlJZQVl5MTRPR0UtTmM2SjFCMm8zb0xVWnB6dEY4MGw4MEp3YklsZWFnQzloWjZFNFRZTGZ2aE05ejlGOVdzMnBaVWlYbndaOWpLUVZHbnFRYldOcndhcVVkamdYbERCcnpxM252b2RXUlVEdFJyNzRPT1BnYWJwaWR6MUNGalp3d9IBrwFBVV95cUxQdTNPUzVHZFYtNUQxck0tVzExQmtyQnJtcU1xa0RHM2hHcTRIYldrR3d3ek5GdmNjLXFQOEM0Vy0ydXo5T2d2cnFKLXBxZUthSU90WEZnSC1ZclhCcnhwSC1sZ0RjMDZwdllWWW9OYWMxelRkQ3hRV1NzVXFoYXVPRy1Yc1dxd0tpcFB3VFVfTjdYT3gzQTJyZjJnM1BKc2JjNzhGUU9YcWdSQV9UaG9z?oc=5",
-          "source": "ｄメニューニュース",
-          "publishedAt": "2026-12-03T06:26:00.000Z",
+          "title": "藤子・F・不二雄のSF（すこしふしぎ）な名作『エスパー魔美』新作アニメが27年秋放送決定！ - アニメ - ニュース",
+          "url": "https://www.crank-in.net/news/195401/1",
+          "source": "クランクイン！",
+          "publishedAt": "2026-12-03T07:15:00.000Z",
           "isPR": false
         }
       ]
@@ -399,16 +443,16 @@
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ca6fbe8eab61e278915dc6af8d89a393-1024x576.jpg",
       "leadSource": "電ファミニコゲーマー",
       "publishedAt": "2026-12-03T15:06:13.000Z",
-      "sourceCount": 10,
-      "articleCount": 14,
+      "sourceCount": 11,
+      "articleCount": 15,
       "categories": [
         "new",
         "movie2"
       ],
       "keywords": [
-        "ヤマト",
-        "宇宙戦艦",
-        "制作"
+        "制作",
+        "制作決定",
+        "ヤマト"
       ],
       "articles": [
         {
@@ -416,6 +460,13 @@
           "url": "https://news.nicovideo.jp/watch/nw20080932?news_ref",
           "source": "ニコニコニュース",
           "publishedAt": "2026-12-03T15:06:13.000Z",
+          "isPR": false
+        },
+        {
+          "title": "＜宇宙戦艦ヤマト 完結編ゼロ 無限航路＞リメークシリーズ続編制作決定 総監督続投の福井晴敏「旅はまだまだ続きます」",
+          "url": "https://news.yahoo.co.jp/articles/7364026d9635adbad06312733bff5795f90974e1/images/000",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T14:11:18.000Z",
           "isPR": false
         },
         {
@@ -430,13 +481,6 @@
           "url": "https://animeanime.jp/article/2026/12/03/105330.html",
           "source": "アニメ！アニメ！",
           "publishedAt": "2026-12-03T13:00:03.000Z",
-          "isPR": false
-        },
-        {
-          "title": "＜宇宙戦艦ヤマト 完結編ゼロ 無限航路＞リメークシリーズ続編制作決定 総監督続投の福井晴敏「旅はまだまだ続きます」",
-          "url": "https://news.yahoo.co.jp/articles/7364026d9635adbad06312733bff5795f90974e1?page",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-03T13:00:00.000Z",
           "isPR": false
         },
         {
@@ -455,15 +499,15 @@
         },
         {
           "title": "『宇宙戦艦ヤマト 完結編ゼロ 無限航路』制作決定 福井晴敏が総監督務める新章へ - アニメ - ニュース",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwX1FpZlgwVE5ldUNuS1VUMHFLZE12dXVtMjNEMmRXaTNRTEZIemRRTXFCTGVocHp6dG5ySEJfNWI2bEdmNkV0bVlpSzZFdlU?oc=5",
+          "url": "https://www.crank-in.net/news/195399/1",
           "source": "クランクイン！",
           "publishedAt": "2026-12-03T13:00:00.000Z",
           "isPR": false
         },
         {
-          "title": "『宇宙戦艦ヤマト』リメイクシリーズ最新作の制作決定 タイトルロゴ＆特報映像が公開（ENCOUNT）",
-          "url": "https://news.yahoo.co.jp/articles/27c3d86158061605276a0f4dcff4ed6c7c4a3c27",
-          "source": "Yahoo!ニュース",
+          "title": "【写真・画像 3/6枚】宇宙戦艦ヤマト 完結編ゼロ 無限航路：リメークシリーズ続編制作決定 総監督続投の福井晴敏「旅はまだまだ続きます」",
+          "url": "https://mantan-web.jp/article/20261203dog00m200081000a/photopage/003.html",
+          "source": "Mantan Web",
           "publishedAt": "2026-12-03T13:00:00.000Z",
           "isPR": false
         }
@@ -476,12 +520,12 @@
       "url": "https://news.denfaminicogamer.jp/news/261204i",
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HYdCfMCb0AACOkv-1-724x1024.webp",
       "leadSource": "電ファミニコゲーマー",
-      "publishedAt": "2026-12-03T22:29:14.000Z",
-      "sourceCount": 9,
-      "articleCount": 9,
+      "publishedAt": "2026-12-04T00:44:14.000Z",
+      "sourceCount": 10,
+      "articleCount": 10,
       "categories": [
-        "movie2",
-        "pv"
+        "pv",
+        "movie2"
       ],
       "keywords": [
         "劇場版",
@@ -490,8 +534,15 @@
       ],
       "articles": [
         {
+          "title": "劇場版『名探偵コナン ふたりの名探偵』特報映像解禁 - あの遊園地にたたずむコナン、山崎和佳奈さんの声も",
+          "url": "https://news.mynavi.jp/article/20261204-5477579/",
+          "source": "マイナビニュース",
+          "publishedAt": "2026-12-04T00:44:14.000Z",
+          "isPR": false
+        },
+        {
           "title": "コナンがたたずむのは、あの場所!? 劇場版30周年記念作品『名探偵コナン ふたりの名探偵(シャーロック)』 特報映像公開",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Ri02eFByRlVzZVBCNlNCajhVZ2poN2lBYjUydFI0VS1FOU96anBGMkRKR1R4Z1U0SEc5M1FfTTNNR3FNVjlxb1cybTZtZHJwMTRjaXF2ajNyT00?oc=5",
+          "url": "https://otocoto.jp/news/conan-movie2027_261204/",
           "source": "otocoto",
           "publishedAt": "2026-12-03T22:29:14.000Z",
           "isPR": false
@@ -518,10 +569,10 @@
           "isPR": false
         },
         {
-          "title": "劇場版「名探偵コナン ふたりの名探偵」特報解禁 コナンが始まりの遊園地へ（動画あり）",
-          "url": "https://natalie.mu/comic/news/701099",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-03T15:24:00.000Z",
+          "title": "劇場版「名探偵コナン ふたりの名探偵」特報解禁 コナンが始まりの遊園地へ",
+          "url": "https://news.nicovideo.jp/watch/nw20081039?news_ref",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-03T15:33:29.000Z",
           "isPR": false
         },
         {
@@ -537,12 +588,83 @@
           "source": "コラボカフェ",
           "publishedAt": "2026-12-03T06:29:04.000Z",
           "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "5ef850787762",
+      "title": "Midnight Grand Orchestra、新曲がアニメ『メラ×デス 死神と僕の異常な恋』OPに CD作品リリースも",
+      "summary": "",
+      "url": "https://realsound.jp/2026/12/post-2603348.html",
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261203-midnightgrandorchestra-99.jpg",
+      "leadSource": "リアルサウンド",
+      "publishedAt": "2026-12-03T10:35:55.000Z",
+      "sourceCount": 9,
+      "articleCount": 10,
+      "categories": [
+        "other",
+        "music2"
+      ],
+      "keywords": [
+        "主題歌",
+        "midnight",
+        "grand"
+      ],
+      "articles": [
+        {
+          "title": "“初恋が殺しにやってきた”新作TVアニメ「メラ×デス 死神と僕の異常な恋」OP主題歌は、Midnight Grand Orchestraの「初となるフィーチャリングアーティストを迎えた楽曲」に決定！先行してOP主題歌が聴けるPV第2弾、本…",
+          "url": "https://mixi.co.jp/news/2026/1203/59512/",
+          "source": "株式会社MIXI",
+          "publishedAt": "2026-12-03T09:03:10.000Z",
+          "isPR": false
         },
         {
-          "title": "劇場版『名探偵コナン ハイウェイの堕天使』、「週間映像」で2冠【オリコンランキング】",
-          "url": "https://news.yahoo.co.jp/articles/04688a7fab6c1ced4263dad7799713a41e52e428",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-02T19:00:00.000Z",
+          "title": "モンスト新作アニメ「メラ×デス」PV第2弾公開 OP主題歌はMidnight Grand Orchestra（動画あり / コメントあり）",
+          "url": "https://natalie.mu/comic/news/700930",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "星街すいせいとTAKU INOUEのMidnight Grand Orchestra、モンスト新作アニメ「メラ×デス」にOP主題歌提供",
+          "url": "https://natalie.mu/music/news/700960",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "メラ×デス：「モンスト」新作テレビアニメ メインキャストに石川界人、若山詩音、菱川花菜、久野美咲 OPは星街すいせい×TAKU INOUE",
+          "url": "https://mantan-web.jp/article/20261203dog00m200011000a.html",
+          "source": "Mantan Web",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「モンスト」TVアニメ最新作「メラ×デス」に石川界人、若山詩音ら出演 OP主題歌は星街すいせい×TAKU INOUE「ミドグラ」",
+          "url": "https://anime.eiga.com/news/128000/",
+          "source": "アニメハック",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『メラデス』メインキャストに石川界人、若山詩音ら｜OP主題歌＆新PV解禁",
+          "url": "https://www.animatetimes.com/news/details.php?id",
+          "source": "アニメイトタイムズ",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "星街すいせい × TAKU INOUEによるMidnight Grand Orchestra、新曲がTVアニメ『メラ×デス 死神と僕の異常な恋』オープニング主題歌に決定",
+          "url": "https://barks.jp/news/1108215",
+          "source": "BARKS",
+          "publishedAt": "2026-12-03T09:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "なにわ男子、テレビアニメ『結界師の一輪華』オープニング主題歌担当「たくさん愛していただけると僕たちめっちゃ喜びます」",
+          "url": "https://www.fukuishimbun.co.jp/articles/gallery/2753505?ph",
+          "source": "福井新聞社",
+          "publishedAt": "2026-12-03T07:44:52.000Z",
           "isPR": false
         }
       ]
@@ -597,7 +719,7 @@
         },
         {
           "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』IMAX同時公開決定、IMAXビジュアル解禁",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVNXJfUE5CU21TOHpmcnNPZExRR2lfWW5NcXdPeTNuWEVqbEZ4bFV3WDVXa2lsNlVZaHlkb0dCUzNWQjloLWkycjd1QUkxR1JVVDJfU1lMNUkzSzRlSFB1S1BjVXdFc1Bsdnc0?oc=5",
+          "url": "https://www.animatetimes.com/news/details.php?id",
           "source": "アニメイトタイムズ",
           "publishedAt": "2026-12-03T01:00:00.000Z",
           "isPR": false
@@ -611,7 +733,7 @@
         },
         {
           "title": "【写真・画像】アニメ「薬屋のひとりごと」の劇場版「劇場版 薬屋のひとりごと 亡妃の秘宝」のIMAX版ビジュアル（C）2026 劇場版「薬屋のひとりごと」製作委員会 （C）日向夏・イマジカインフォス IMAX（R） is a registe…",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ERmVzcGQ0LUVNYVJIbXE1eVpBRldyR0lEOVVmMmNmS2tnaTRfeXdfUGdybzhmOTBHVENIYTY2bVVjM0NsX1Z3UktRZ2dLOURxTmlscFo1UUxVNDVQT09DVkZZYVdueDFwM3lHaFNIVTdfejAwMG9PTHQwa3NDZw?oc=5",
+          "url": "https://mantan-web.jp/article/20261202dog00m200065000a/photopage/001.html",
           "source": "Mantan Web",
           "publishedAt": "2026-12-02T23:00:00.000Z",
           "isPR": false
@@ -625,7 +747,7 @@
       "url": "https://animeanime.jp/article/2026/12/03/105325.html",
       "image": "https://animeanime.jp/imgs/rss/963427.jpg",
       "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-04T00:06:02.000Z",
+      "publishedAt": "2026-12-04T00:08:04.000Z",
       "sourceCount": 6,
       "articleCount": 6,
       "categories": [
@@ -642,7 +764,7 @@
           "title": "『悪役令嬢の追放後！』2027年にTVアニメ化が決定！ 辺境の教会で始まる元・公爵令嬢エリザベスの改革スローライフ",
           "url": "https://eeo.today/media/2026/12/04/418237/",
           "source": "eeo",
-          "publishedAt": "2026-12-04T00:06:02.000Z",
+          "publishedAt": "2026-12-04T00:08:04.000Z",
           "isPR": false
         },
         {
@@ -725,7 +847,7 @@
         },
         {
           "title": "＜闘神転生記＞LINEマンガの人気作 2027年アニメ化 サブリメイション制作 音楽は梶浦由記 人類最強の男のリベンジ",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84M2dXeUttMk9BYUtLSG5RNUxrQ1BaVXpvOWZIODFJdnNteFNEUzh4OGdZMnpVTXd2ZWNTb2tVZjNabFVFeWowT2FiM0FBU3lDZnRKb1JUYmZvZU9EbWtpcmpONENyNVZkZ3pjMEw2REUxZnlXOUJTc2lFdG1lck0?oc=5",
+          "url": "https://news.yahoo.co.jp/articles/5fba58c1c5ebe3399efb0ab89737fd1f168e9d39",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-04T00:00:00.000Z",
           "isPR": false
@@ -739,7 +861,7 @@
       "url": "https://news.denfaminicogamer.jp/news/261204z",
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/jumpplus_shorts_teaser_ol-724x1024.jpg",
       "leadSource": "電ファミニコゲーマー",
-      "publishedAt": "2026-12-03T15:06:59.000Z",
+      "publishedAt": "2026-12-03T15:44:14.000Z",
       "sourceCount": 5,
       "articleCount": 5,
       "categories": [
@@ -754,14 +876,14 @@
       "articles": [
         {
           "title": "＜ジャンプ＋＞読み切り3作品アニメ化プロジェクト 2027年劇場公開 Production I.G、CONTRAIL、WIT STUDIOが制作",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qOEwyVmZjZjZhcGt1RFptaGNzU29nQ1pqOVVIY3IwVGh2Wng4emRZVHVqdVN3TWFKaGFfQUxjbS1HMTdnbG0zTFVQMjFfdXZFU0d0dlVvVzNHUVBlem8zOVkwRW5zWkZlUXQ4eXJVemhTMWo0blNkNXdseW9WWXM?oc=5",
+          "url": "https://news.yahoo.co.jp/articles/86d2578feca369968c0085769607a061de898e14/images/000",
           "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-03T15:06:59.000Z",
+          "publishedAt": "2026-12-03T15:44:14.000Z",
           "isPR": false
         },
         {
           "title": "タイザン5『キスしたい男』をWIT STUDIOがアニメ化。映画『ジャンプ＋SHORTS』全3作品が発表",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UbzF2NjRyQW56SnAtRU1tNGdERGpzX1YwVTUwTUdTUWEycUI2QVBZdGhhUjdrM0pDcUlaSEpVNzU1YUEyeHpONzlnY2trSWM1UWU4aXJIb2RnUQ?oc=5",
+          "url": "https://dengekionline.com/article/202612/96030",
           "source": "電撃オンライン",
           "publishedAt": "2026-12-03T15:00:00.000Z",
           "isPR": false
@@ -778,6 +900,49 @@
           "url": "https://natalie.mu/comic/news/701070",
           "source": "ナタリー",
           "publishedAt": "2026-12-03T15:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "1ff49fa83323",
+      "title": "「マリッジトキシン」鈴代紗弓、明智璃子、小西克幸ら2期から出演！ 1月5日放送スタート",
+      "summary": "TVアニメ『マリッジトキシン』の第2期が、2027年1月5日よりカンテレ・フジテレビ系全国ネット“火アニバル!!”枠にて放送されることがわかった。これに伴い鈴代紗弓、明智璃子、小西克幸ら新キャストや主題歌アーティストが発表され、メインPVも公開。生配信特番の配信や、第14話の先行上映会の開催も決定した。",
+      "url": "https://animeanime.jp/article/2026/12/02/105296.html",
+      "image": "https://animeanime.jp/imgs/rss/962961.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-12-03T20:41:03.000Z",
+      "sourceCount": 4,
+      "articleCount": 4,
+      "categories": [
+        "pv",
+        "music2"
+      ],
+      "keywords": [
+        "主題歌",
+        "マリッジトキシン",
+        "メイン"
+      ],
+      "articles": [
+        {
+          "title": "TVアニメ『アニコミ「青春のやり直しは異世界で」』不破誠とタナトスがふたりで歌う主題歌がメインPV内で公開！",
+          "url": "https://eeo.today/media/2026/12/02/417486/",
+          "source": "eeo",
+          "publishedAt": "2026-12-03T20:41:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "muque×Eveがコラボ、アニメ『マリッジトキシン』第2期OP主題歌で",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpdkp4OXktY2ZnNzFVYk5rYi1XVlNhY0dvekxkQXRfajNvNWpGalR3eV9xSzFsQUFiZ3dXSDhTQXJWMmlnaTY1bjdhVGZPQWlicXN5akpxZDl1OTZWZ3lxV0dZUGxobkNNeFR4M0RGT2lVeGYybEhCcUxnWE0zNzg?oc=5",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-02T07:20:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "アニメ『マリッジトキシン』新キャラ＆主題歌公開の2期メインPVが解禁",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TbG5ONWtXSjRrQ3VHN1VQbTJnaHV0T0ttSS1TOHpTN0pZQlNCbEFUQ25QQ2J5blQ4LXVRV2V4VDJENjZaTHdiRG1DdmhBVWNGaC1GUnFCanZmdw?oc=5",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-12-02T07:00:00.000Z",
           "isPR": false
         }
       ]
@@ -826,6 +991,49 @@
       ]
     },
     {
+      "id": "a23e2796e58a",
+      "title": "「THE ONE PIECE」2月4日よりNetflixで配信！ 中井和哉、岡村明美、山口勝平、平田広明らキャスト続投",
+      "summary": "『ONE PIECE（ワンピース）』の新アニメシリーズ『THE ONE PIECE』が、2027年2月4日よりNetflixにて世界配信されることが決定した。これに伴い、本予告と第2弾キーアートが公開された。さらに、ロロノア・ゾロ役の中井和哉、ナミ役の岡村明美、ウソップ役の山口勝平、サンジ役の平田広明ら、続投する主要…",
+      "url": "https://animeanime.jp/article/2026/12/03/105308.html",
+      "image": "https://animeanime.jp/imgs/rss/963189.jpg",
+      "leadSource": "アニメ！アニメ！",
+      "publishedAt": "2026-12-03T21:33:30.000Z",
+      "sourceCount": 3,
+      "articleCount": 4,
+      "categories": [
+        "onair",
+        "cast2"
+      ],
+      "keywords": [
+        "the",
+        "one",
+        "piece"
+      ],
+      "articles": [
+        {
+          "title": "Netflix『THE ONE PIECE』2027年2⽉4⽇世界配信！ ゾロ、ナミ、ウソップ、サンジら声優続投 カバジ役は畠中祐",
+          "url": "https://news.yahoo.co.jp/articles/bdf9db2d09e13de102caef23a8dc31242c6d3a66",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T21:33:30.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ルフィの海賊王への道を改めて新作アニメ化する『THE ONE PIECE』予告映像公開、WIT STUDIO制作で2027年2月からNetflixで配信開始",
+          "url": "https://gigazine.net/news/20261203-the-one-piece-trailer/",
+          "source": "GIGAZINE",
+          "publishedAt": "2026-12-03T04:48:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「THE ONE PIECE」ゾロ・ナミ・ウソップ・サンジ声優発表 中井和哉ら全員続投「そこにゾロがいる限り演じたい」（シネマトゥデイ）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNzlEQ2ZHLUdlejZVWXphNldoalN4OXQ3T0JJN3Rjb2NhVzRKejhFTzN1VEc4Y1k5eGFCTklZYzNLRXJCdDFiNGhhV0VTZU1PYjJmb1ZxNm1BclNETEFrLUVZbkkxY0VLVjN0NkR5T1g4eDRDMENmeE9vVTlpaVE?oc=5",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-02T15:00:02.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "6bb90fd0aab3",
       "title": "声がだせない少女は「彼女が優しすぎる」と思っている : 作品情報・声優・キャスト",
       "summary": "",
@@ -834,156 +1042,108 @@
       "leadSource": "アニメハック",
       "publishedAt": "2026-12-03T20:16:34.000Z",
       "sourceCount": 3,
-      "articleCount": 4,
+      "articleCount": 3,
       "categories": [
         "cast2",
-        "manga"
+        "pv"
       ],
       "keywords": [
-        "声優",
         "キャスト",
-        "少女"
+        "少女",
+        "彼女"
       ],
       "articles": [
+        {
+          "title": "SNSで16万いいねの話題作、テレビアニメ化 『声がだせない少女は「彼女が優しすぎる」と思っている』特報PV公開",
+          "url": "https://www.sanyonews.jp/article/2030581",
+          "source": "山陽新聞",
+          "publishedAt": "2026-12-03T19:31:52.000Z",
+          "isPR": false
+        },
         {
           "title": "レイ・ガン : 作品情報・声優・キャスト・あらすじ",
           "url": "https://eiga.com/movie/106414/",
           "source": "映画.com",
           "publishedAt": "2026-12-03T17:49:28.000Z",
           "isPR": false
-        },
-        {
-          "title": "声優・黒沢ともよ、初小説『のりつぎ』発売へ 子役から声優となる少女の成長と芸能界の鬱屈描く (オリコン)",
-          "url": "https://news.yahoo.co.jp/articles/d64bb5c227d85668ba9fc2fad0d0e3de0208d2c1/images/000",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-03T03:31:45.000Z",
-          "isPR": false
-        },
-        {
-          "title": "声優・黒沢ともよ、初小説『のりつぎ』刊行へ 「『書きたい』という衝動が止まることはありませんでした」（リアルサウンド）",
-          "url": "https://news.yahoo.co.jp/articles/3abc053677eecac1bad788e03a6b33791a959b17",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-03T03:03:46.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "75223683976c",
-      "title": "少年ジャンプ＋ 読切アニメ化企画『ジャンプ＋SHORTS』2027年劇場公開決定！ | ニュース | アニプレックス オフィシャルサイト",
-      "summary": "",
-      "url": "https://www.aniplex.co.jp/news/detail/?id",
-      "image": "https://www.aniplex.co.jp/assets/icons/ogp.png",
-      "leadSource": "Aniplex",
-      "publishedAt": "2026-12-03T16:50:14.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "movie2"
-      ],
-      "keywords": [
-        "ジャンプ",
-        "少年",
-        "読切"
-      ],
-      "articles": [
-        {
-          "title": "少年ジャンプ＋、アニメ化＆劇場公開される読切マンガ3作品が決定 「キスしたい男」など",
-          "url": "https://natalie.mu/eiga/news/700970",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-03T15:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『少年ジャンプ＋』読切3作品の劇場アニメ『ジャンプ＋SHORTS』2027年公開決定！特報も解禁",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvREEtZENDcVkxU1M1VEdmTmJ0TWk1Y3NVUXdweko1SXItendnRTkxczJVeFpxdlVsVmRFVTd1RGtsbkpMVXl1b3l1SWRvUnJFdTRfMTJXNDBnRmxkSnEwYXpPWC1xMUXSAWxBVV95cUxOZFVoU3hTMXhuU09fTVV6b3htYkRzRFE2c1UzZFZWa0NYbU9Bb3BNX1BPWmJfZ1hhSXp3dUt6U3dTeUtUcXJIWUhXd1FOUk9vSkl4MGkwZ1JFMGRkOXM1b005dk1OSUxJaDlFdFc?oc=5",
-          "source": "Infoseek",
-          "publishedAt": "2026-12-03T15:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "9c0f074ba0aa",
-      "title": "「ラブライブ！蓮ノ空」声優・三宅美羽、初の写真集タイトルが“微睡み（まどろみ）”に決定！ 表紙＆特典画像お披露目",
-      "summary": "『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』のセラス・柳田・リリエンフェルト役などで知られる声優・三宅美羽の初の写真集が、『三宅美羽1st写真集 微睡み』のタイトルで2026年12月14日に発売されることがわかった。これに伴い表紙と特典画像も公開された。",
-      "url": "https://animeanime.jp/article/2026/12/03/105317.html",
-      "image": "https://animeanime.jp/imgs/rss/963177.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-03T12:03:13.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "cast2",
-        "movie2"
-      ],
-      "keywords": [
-        "タイトル",
-        "声優",
-        "三宅美羽"
-      ],
-      "articles": [
-        {
-          "title": "声優・三宅美羽1st写真集のタイトルが『微睡み（まどろみ）』に決定 白ニット、黒ワンピなどの表紙＆特典画像も公開",
-          "url": "https://realsound.jp/book/2026/12/post-2603147.html",
-          "source": "リアルサウンド",
-          "publishedAt": "2026-12-03T12:03:13.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ラブライブ！』声優・三宅美羽の“ありのまま”つまった初写真集タイトル＆各書店限定特典解禁 - エンタメ - ニュース",
-          "url": "https://www.crank-in.net/news/195412",
-          "source": "クランクイン！",
-          "publishedAt": "2026-12-03T08:30:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "2e7804daeb67",
-      "title": "「最高のタイトル」「これは泣ける」「新一が蘭に告白した時間は…」…考察も捗る＆ファン大歓喜！劇場版「名探偵コナン」最新作のビジュ発表!!",
-      "summary": "『名探偵コナン』の劇場版30周年を記念した作品『名探偵コナン ふたりの名探偵(シャーロック)』が発表。ビジュアルも公開され、Xではファンから歓喜と考察の声が上がっている。",
-      "url": "https://animeanime.jp/article/2026/12/02/105288.html",
-      "image": "https://animeanime.jp/imgs/rss/962975.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-03T02:07:02.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "movie2",
-        "new"
-      ],
-      "keywords": [
-        "劇場版",
-        "コナン",
-        "名探偵"
-      ],
-      "articles": [
-        {
-          "title": "【劇場版史上初】映画『名探偵コナン』最新作、立川譲“監督・脚本”兼任が話題に - ファンから「神作と確信した」の声",
-          "url": "https://news.mynavi.jp/article/20261203-5466576/",
-          "source": "マイナビニュース",
-          "publishedAt": "2026-12-03T02:07:02.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「名探偵コナン」劇場版30弾は『ふたりの名探偵（シャーロック）』！青山剛昌描き下ろしの“コナン＆新一”ビジュ到着「新一は、蘭のハートにロックオン♡」参加型企画も！【2027年4月16日公開】（アニメ！アニメ！）",
-          "url": "https://news.yahoo.co.jp/articles/a7f43340c30799ab8edb53d301953dcb5ff7ccaf",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-02T02:05:02.000Z",
-          "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-04T00:00:19.755Z",
-    "previousCount": 243,
-    "newCount": 21
+    "previousAt": "2026-12-04T00:34:42.785Z",
+    "previousCount": 194,
+    "newCount": 56
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-04T01:04:42.785Z",
+  "nextUpdateAt": "2026-12-04T01:44:10.752Z",
   "items": [
+    {
+      "id": "b36abb170cdd",
+      "title": "『モブ顔令嬢』3巻分がキミコミで無料公開。アニメ化決定の転生ラブコメ",
+      "url": "https://dengekionline.com/article/202612/95977",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95977/ogp_AYGv.jpg?x=1280",
+      "categories": [
+        "movie2"
+      ],
+      "series": [
+        "movie",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f54b83306056",
+      "title": "EMNW、TVアニメ『MURCIELAGO-ムルシエラゴ-』エンディングテーマに抜擢！ライブでサプライズ披露（THE FIRST TIMES）",
+      "url": "https://news.yahoo.co.jp/articles/8136310d57854ba37d4a31d7bddd0e061572f1ae",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:44:17.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000002-mnet-000-1-view.jpg?exp=10800",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "d32b85751180",
+      "title": "劇場版『名探偵コナン ふたりの名探偵』特報映像解禁 - あの遊園地にたたずむコナン、山崎和佳奈さんの声も",
+      "url": "https://news.mynavi.jp/article/20261204-5477579/",
+      "host": "news.mynavi.jp",
+      "source": "マイナビニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:44:14.000Z",
+      "image": "https://news.mynavi.jp/article/20261204-5477579/ogp_images/ogp.jpg",
+      "categories": [
+        "pv",
+        "movie2"
+      ],
+      "series": [
+        "movie"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "7e6cd357df94",
       "title": "『悪役令嬢の追放後！』2027年にTVアニメ化が決定！ 辺境の教会で始まる元・公爵令嬢エリザベスの改革スローライフ",
@@ -991,7 +1151,7 @@
       "host": "eeo.today",
       "source": "eeo",
       "summary": "",
-      "publishedAt": "2026-12-04T00:06:02.000Z",
+      "publishedAt": "2026-12-04T00:08:04.000Z",
       "image": "https://eeo.today/media/wp-content/uploads/2026/12/123sonogo7.jpg",
       "categories": [
         "other"
@@ -1004,7 +1164,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6ff45285653a",
@@ -1028,6 +1188,28 @@
       "isNew": false
     },
     {
+      "id": "aa9230af8f00",
+      "title": "Leina、TVアニメ『電撃デイジー』エンディングテーマを担当することが決定！新曲「合言葉」が2027年1月の物語を彩る。12月10日にスペシャルライブも開催！",
+      "url": "https://www.galpo.info/news/15790",
+      "host": "galpo.info",
+      "source": "ガルポ！",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:01:29.000Z",
+      "image": "https://www.galpo.info/sites/default/files/2026-12/Leina_Asha_0.jpg",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "9710ee19beec",
       "title": "LINEマンガ『闘神転生記』2027年アニメ化決定！音楽は梶浦由記が担当！超特報ビジュアル＆PV解禁",
       "url": "https://spice.eplus.jp/articles/350928",
@@ -1046,7 +1228,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f3d89a25dec1",
@@ -1069,7 +1251,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e48f07d142db",
@@ -1092,7 +1274,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1bcfe65b20b7",
@@ -1115,7 +1297,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "43918ef7fe89",
@@ -1136,17 +1318,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5c393c1bdfd9",
       "title": "＜闘神転生記＞LINEマンガの人気作 2027年アニメ化 サブリメイション制作 音楽は梶浦由記 人類最強の男のリベンジ",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84M2dXeUttMk9BYUtLSG5RNUxrQ1BaVXpvOWZIODFJdnNteFNEUzh4OGdZMnpVTXd2ZWNTb2tVZjNabFVFeWowT2FiM0FBU3lDZnRKb1JUYmZvZU9EbWtpcmpONENyNVZkZ3pjMEw2REUxZnlXOUJTc2lFdG1lck0?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/5fba58c1c5ebe3399efb0ab89737fd1f168e9d39",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000018-mantan-000-1-view.jpg?exp=10800",
       "categories": [
         "other"
       ],
@@ -1155,19 +1337,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b7c7503493a5",
       "title": "【指定席完売・自由席残りわずか】人気声優・寺島惇太の朗読×神道学博士・中山さらの解説で『古事記』『日本書紀』を体感！日本神話イベント第2弾を12月5日(土)神田明神で開催",
-      "url": "https://news.infoseek.co.jp/article/atpress_655751/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "url": "https://www.atpress.ne.jp/news/9750061",
+      "host": "atpress.ne.jp",
+      "source": "アットプレス",
       "summary": "",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "image": "https://www.atpress.ne.jp/attachments/JwYR3e274DRAFr1jTikz.jpg",
       "categories": [
         "cast2",
         "goods2"
@@ -1180,7 +1362,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "330fc470d314",
@@ -1271,12 +1453,12 @@
     {
       "id": "ded080d02fd5",
       "title": "コナンがたたずむのは、あの場所!? 劇場版30周年記念作品『名探偵コナン ふたりの名探偵(シャーロック)』 特報映像公開",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Ri02eFByRlVzZVBCNlNCajhVZ2poN2lBYjUydFI0VS1FOU96anBGMkRKR1R4Z1U0SEc5M1FfTTNNR3FNVjlxb1cybTZtZHJwMTRjaXF2ajNyT00?oc=5",
+      "url": "https://otocoto.jp/news/conan-movie2027_261204/",
       "host": "otocoto.jp",
       "source": "otocoto",
       "summary": "",
       "publishedAt": "2026-12-03T22:29:14.000Z",
-      "image": "",
+      "image": "https://cdn.otocoto.jp/wp-content/uploads/2026/12/conan30_tsrV.jpg",
       "categories": [
         "movie2",
         "pv"
@@ -1286,7 +1468,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1354,19 +1536,21 @@
       "isNew": false
     },
     {
-      "id": "113ce8e73e6b",
-      "title": "秋アニメ『とある暗部の少女共棲』第9話、立ちはだかる“敵対アイテム”どう挑む？「救出」【先行カット】",
-      "url": "https://0115765.com/archives/216429",
-      "host": "0115765.com",
-      "source": "オタク総研",
+      "id": "9ded5713a4b2",
+      "title": "新作アニメ調オープンワールドRPG『Wild Wild Eden』マルチプレイの様子を紹介する映像が公開",
+      "url": "https://news.denfaminicogamer.jp/news/261204l",
+      "host": "news.denfaminicogamer.jp",
+      "source": "電ファミニコゲーマー",
       "summary": "",
-      "publishedAt": "2026-12-03T22:10:30.000Z",
-      "image": "https://0115765.com/wp-content/uploads/2026/12/20261203-4syp2zpj-1024x576.jpg",
+      "publishedAt": "2026-12-03T22:18:00.000Z",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Wild-Wild-Eden-multiplayer-trailer-PC-Gaming-Show_-Most-Wanted-2026-0-7-screenshot-1024x576.png",
       "categories": [
-        "onair"
+        "new",
+        "pv"
       ],
       "series": [
-        "tv"
+        "movie",
+        "music"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1438,6 +1622,53 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "d956c0b42803",
+      "title": "『MHRJ、TVアニメ『ねこねこ三国志』の主題歌「人望猫」を書き下ろし！1月15日に同曲含む全5曲入りの新作EP『右肩ライジング』を配信リリース！",
+      "url": "https://e.usen.com/news/news-release/mhrjtv1155ep.html",
+      "host": "e.usen.com",
+      "source": "USENの音楽情報サイト",
+      "summary": "",
+      "publishedAt": "2026-12-03T21:34:37.000Z",
+      "image": "https://e.usen.com/image/638e075dd7c29c3f55417d24499607d60cfcfa4b.jpg",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv",
+        "music",
+        "stream"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "18c18d4cbe8c",
+      "title": "Netflix『THE ONE PIECE』2027年2⽉4⽇世界配信！ ゾロ、ナミ、ウソップ、サンジら声優続投 カバジ役は畠中祐",
+      "url": "https://news.yahoo.co.jp/articles/bdf9db2d09e13de102caef23a8dc31242c6d3a66",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T21:33:30.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00195359-crankinn-000-1-view.jpg?exp=10800",
+      "categories": [
+        "onair",
+        "cast2"
+      ],
+      "series": [
+        "cast",
+        "stream"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "f10f711d4ed2",
@@ -1555,7 +1786,7 @@
       "source": "映画情報どっとこむ",
       "summary": "",
       "publishedAt": "2026-12-03T20:07:15.000Z",
-      "image": "https://eigajoho.com/wp-content/uploads/2026/12/『名探偵コナン-ふたりの名探偵（シャーロック）』.jpg",
+      "image": "",
       "categories": [
         "pv",
         "movie2"
@@ -1568,6 +1799,30 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "86e148ff3f9b",
+      "title": "SNSで16万いいねの話題作、テレビアニメ化 『声がだせない少女は「彼女が優しすぎる」と思っている』特報PV公開",
+      "url": "https://www.sanyonews.jp/article/2030581",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-03T19:31:52.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/a/0/2/c/a02cff859b9efb0635f2fa1b2b4d80b2_1.jpg",
+      "categories": [
+        "pv",
+        "movie2"
+      ],
+      "series": [
+        "tv",
+        "movie",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "1a795d99da88",
@@ -1588,7 +1843,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5b38e1e39adc",
@@ -1677,6 +1932,28 @@
       "isNew": false
     },
     {
+      "id": "3ecd5344697b",
+      "title": "＜ジャンプ＋＞読み切り3作品アニメ化プロジェクト 2027年劇場公開 Production I.G、CONTRAIL、WIT STUDIOが制作",
+      "url": "https://news.yahoo.co.jp/articles/86d2578feca369968c0085769607a061de898e14/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:44:14.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4-5NwYmdoLEmlvtEqMFCQQLFp1sotwWABKX6vT6olPz8ZyZgKMur75an-wqhaxWDJ8DgQfg0rEpxBs5z-AN2Max5Csls80PZyx5vU-QmroX_T_-tyhGRTvZ-guf4R0fBqQ==",
+      "categories": [
+        "movie2"
+      ],
+      "series": [
+        "movie",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "78a22be2a8ef",
       "title": "劇場版『名探偵コナン』30秒の特報映像が公開！ 新一が幼児化した第1話の遊園地が登場 - アニメ - ニュース",
       "url": "https://www.crank-in.net/news/195444/1",
@@ -1700,34 +1977,13 @@
       "isNew": false
     },
     {
-      "id": "c94f830ce186",
-      "title": "アニメ化される「うつろうカノジョたち」の原作者・大豆田によるイラストコメント [画像・動画ギャラリー 2/5]",
-      "url": "https://natalie.mu/eiga/gallery/news/700970/3035688",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-03T15:24:14.000Z",
-      "image": "",
-      "categories": [
-        "manga"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "24f2517cb75b",
-      "title": "劇場版「名探偵コナン ふたりの名探偵」特報解禁 コナンが始まりの遊園地へ（動画あり）",
-      "url": "https://natalie.mu/comic/news/701099",
-      "host": "natalie.mu",
-      "source": "ナタリー",
+      "title": "劇場版「名探偵コナン ふたりの名探偵」特報解禁 コナンが始まりの遊園地へ",
+      "url": "https://news.nicovideo.jp/watch/nw20081039?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-03T15:24:00.000Z",
+      "publishedAt": "2026-12-03T15:33:29.000Z",
       "image": "",
       "categories": [
         "movie2"
@@ -1765,27 +2021,6 @@
       "isNew": false
     },
     {
-      "id": "97e45c282774",
-      "title": "『少年ジャンプ＋』創刊10周年記念企画 人気読切3作品が2027年に劇場アニメ化（リアルサウンド）",
-      "url": "https://news.yahoo.co.jp/articles/3afc3882374606471667337dd1a00d7663425ea2",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-03T15:19:33.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00010000-realsound-000-1-view.jpg?exp=10800",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "853e4a2f1772",
       "title": "劇場版『名探偵コナン ふたりの名探偵』特報公開 TVアニメ第1話のトロピカルランドが登場",
       "url": "https://realsound.jp/movie/2026/12/post-2603600.html",
@@ -1809,24 +2044,24 @@
       "isNew": false
     },
     {
-      "id": "3ecd5344697b",
-      "title": "＜ジャンプ＋＞読み切り3作品アニメ化プロジェクト 2027年劇場公開 Production I.G、CONTRAIL、WIT STUDIOが制作",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qOEwyVmZjZjZhcGt1RFptaGNzU29nQ1pqOVVIY3IwVGh2Wng4emRZVHVqdVN3TWFKaGFfQUxjbS1HMTdnbG0zTFVQMjFfdXZFU0d0dlVvVzNHUVBlem8zOVkwRW5zWkZlUXQ4eXJVemhTMWo0blNkNXdseW9WWXM?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "fe6e808c2998",
+      "title": "『ちいかわ』新作アニメ放送一時休止へ 再開は来年1月 10月からリバイバル放送",
+      "url": "https://www.sanyonews.jp/article/1994052",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-03T15:06:59.000Z",
-      "image": "",
+      "publishedAt": "2026-12-03T15:07:30.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/4/5/b/a/45ba841b960207dfa31c4853010e888d_1.jpg",
       "categories": [
-        "movie2"
+        "new",
+        "onair"
       ],
       "series": [
-        "movie",
-        "adapt"
+        "tv"
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": true
     },
@@ -1841,6 +2076,48 @@
       "image": "",
       "categories": [
         "new"
+      ],
+      "series": [
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "8517ce0bc950",
+      "title": "転生エルフ OP・ED主題歌【2027年冬アニメ】",
+      "url": "https://anime-song-info.com/tenseielf-op-ed-27wn/",
+      "host": "anime-song-info.com",
+      "source": "アニしま",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:03:14.000Z",
+      "image": "https://anime-song-info.com/wp-content/uploads/2026/12/1695_b.jpg",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "97e45c282774",
+      "title": "『少年ジャンプ＋』創刊10周年記念企画 人気読切3作品が2027年に劇場アニメ化",
+      "url": "https://realsound.jp/movie/2026/12/post-2603382.html",
+      "host": "realsound.jp",
+      "source": "リアルサウンド",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:00:45.000Z",
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261203-jump-99.jpeg",
+      "categories": [
+        "other"
       ],
       "series": [
         "adapt"
@@ -1899,12 +2176,12 @@
     {
       "id": "f31cabd44276",
       "title": "タイザン5『キスしたい男』をWIT STUDIOがアニメ化。映画『ジャンプ＋SHORTS』全3作品が発表",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UbzF2NjRyQW56SnAtRU1tNGdERGpzX1YwVTUwTUdTUWEycUI2QVBZdGhhUjdrM0pDcUlaSEpVNzU1YUEyeHpONzlnY2trSWM1UWU4aXJIb2RnUQ?oc=5",
+      "url": "https://dengekionline.com/article/202612/96030",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "",
+      "image": "https://cimg.kgl-systems.io/camion/files/96030/ogp_qlDy.jpg?x=1280",
       "categories": [
         "new",
         "movie2"
@@ -1915,7 +2192,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1944,12 +2221,12 @@
     {
       "id": "89cfbf7ca7c8",
       "title": "『少年ジャンプ＋』読切3作品の劇場アニメ『ジャンプ＋SHORTS』2027年公開決定！特報も解禁",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvREEtZENDcVkxU1M1VEdmTmJ0TWk1Y3NVUXdweko1SXItendnRTkxczJVeFpxdlVsVmRFVTd1RGtsbkpMVXl1b3l1SWRvUnJFdTRfMTJXNDBnRmxkSnEwYXpPWC1xMUXSAWxBVV95cUxOZFVoU3hTMXhuU09fTVV6b3htYkRzRFE2c1UzZFZWa0NYbU9Bb3BNX1BPWmJfZ1hhSXp3dUt6U3dTeUtUcXJIWUhXd1FOUk9vSkl4MGkwZ1JFMGRkOXM1b005dk1OSUxJaDlFdFc?oc=5",
+      "url": "https://news.infoseek.co.jp/article/abematimes_10294438/",
       "host": "news.infoseek.co.jp",
       "source": "Infoseek",
       "summary": "",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "image": "",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10294438_0-enlarge.jpg",
       "categories": [
         "movie2"
       ],
@@ -1958,7 +2235,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1982,6 +2259,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "46e274215c46",
+      "title": "姫騎士様のヒモ OP・ED主題歌【2027年冬アニメ】",
+      "url": "https://anime-song-info.com/himehimo-op-ed-27wn/",
+      "host": "anime-song-info.com",
+      "source": "アニしま",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:56:32.000Z",
+      "image": "https://anime-song-info.com/wp-content/uploads/2026/12/1742_b.jpg",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "74f2dc3a9045",
@@ -2028,33 +2326,30 @@
       "isNew": false
     },
     {
-      "id": "e741c212b870",
-      "title": "『ダイヤモンドの功罪』テレビアニメ化 ビジュアル＆原作者イラスト公開、制作はラパントラック",
-      "url": "https://www.fukuishimbun.co.jp/articles/gallery/2748695?ph",
-      "host": "fukuishimbun.co.jp",
-      "source": "福井新聞社",
+      "id": "27bc43ded591",
+      "title": "＜宇宙戦艦ヤマト 完結編ゼロ 無限航路＞リメークシリーズ続編制作決定 総監督続投の福井晴敏「旅はまだまだ続きます」",
+      "url": "https://news.yahoo.co.jp/articles/7364026d9635adbad06312733bff5795f90974e1/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-03T13:35:39.000Z",
-      "image": "https://fki.ismcdn.jp/mwimgs/3/6/-/img_3621255137e4f4f3595cd110088460a262866.jpg",
+      "publishedAt": "2026-12-03T14:11:18.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4wCLcQReiA7yGQEY-MKkasBU1YceYD6jyGaXRhwfFLKa7I0u3zpp63VO-3nzj5WGhSB1upiyTa1KZ7L2U4SvV6yXSYl-4B3ZoTs2cUpl_VgutaBYK_n_tcxC9yE1VqXfmA==",
       "categories": [
-        "pv",
-        "movie2"
+        "new"
       ],
       "series": [
-        "tv",
-        "movie",
         "adapt"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b8e04f39a918",
       "title": "声優と夜あそび 木【浪川大輔×下野紘】#25",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pX1YtOE8yV01mMXl3SW5uWnlyMUdtRi1xTDdMTmdWaHRMdzdwcmdDVWJ5MEdJVC1BRFFyTkJpQm0xTmNOTWZ4NkdzZzdtUERPeXExZkhVald3NWszV0NkbjQ2NVFYT3ll?oc=5",
+      "url": "https://abema.tv/channels/anime-live/slots/Aabs6MKSS2iT5R",
       "host": "abema.tv",
       "source": "ABEMA",
       "summary": "",
@@ -2068,19 +2363,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "14833e598219",
       "title": "「まさかご本人とは」自身が声優を務めたキャラクターの〝中に入った姿〟が話題「これがホントの『中の人』」「バレてたんじゃない」の声、山寺宏一の投稿に反響（西スポWEB OTTO!）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZHNSTTJJcnhxdDdSTl9uUzBnazZHOUJqYnliSzZKa2NZUkNDSVctdUpVZ3M5SmNmZzZGb2QwVG9EOGRhRC10ajU2cnBrTHhVblljTU5xQndpcTJVM19qUU5LTlQ4NGFUUTAxNVVxMWsxS0Q3NS1qa1J4eW8yeDQ?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/2a64490e8e909a9a8da13cc68c246d48d8fbce1b",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-03T13:20:02.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010034-nishispo-000-1-view.jpg?exp=10800",
       "categories": [
         "cast2"
       ],
@@ -2089,7 +2384,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2160,27 +2455,6 @@
       "isNew": false
     },
     {
-      "id": "27bc43ded591",
-      "title": "＜宇宙戦艦ヤマト 完結編ゼロ 無限航路＞リメークシリーズ続編制作決定 総監督続投の福井晴敏「旅はまだまだ続きます」",
-      "url": "https://news.yahoo.co.jp/articles/7364026d9635adbad06312733bff5795f90974e1?page",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-03T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "80c55a192b7e",
       "title": "宇宙戦艦ヤマト 完結編ゼロ 無限航路：リメークシリーズ続編制作決定 総監督続投の福井晴敏「旅はまだまだ続きます」",
       "url": "https://mantan-web.jp/article/20261203dog00m200081000a.html",
@@ -2225,39 +2499,16 @@
     {
       "id": "e02091faa720",
       "title": "『宇宙戦艦ヤマト 完結編ゼロ 無限航路』制作決定 福井晴敏が総監督務める新章へ - アニメ - ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwX1FpZlgwVE5ldUNuS1VUMHFLZE12dXVtMjNEMmRXaTNRTEZIemRRTXFCTGVocHp6dG5ySEJfNWI2bEdmNkV0bVlpSzZFdlU?oc=5",
+      "url": "https://www.crank-in.net/news/195399/1",
       "host": "crank-in.net",
       "source": "クランクイン！",
       "summary": "",
       "publishedAt": "2026-12-03T13:00:00.000Z",
-      "image": "",
+      "image": "https://www.crank-in.net/img/db/263129038146396_1200.jpg",
       "categories": [
         "new"
       ],
       "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fbe9f0d644dd",
-      "title": "『宇宙戦艦ヤマト』リメイクシリーズ最新作の制作決定 タイトルロゴ＆特報映像が公開（ENCOUNT）",
-      "url": "https://news.yahoo.co.jp/articles/27c3d86158061605276a0f4dcff4ed6c7c4a3c27",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-03T13:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-01109598-encount-000-1-view.jpg?exp=10800",
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "series": [
-        "movie",
         "adapt"
       ],
       "isOfficial": false,
@@ -2279,6 +2530,29 @@
         "new"
       ],
       "series": [
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "fbe9f0d644dd",
+      "title": "『宇宙戦艦ヤマト』リメイクシリーズ最新作の制作決定 タイトルロゴ＆特報映像が公開（ENCOUNT）",
+      "url": "https://news.yahoo.co.jp/articles/27c3d86158061605276a0f4dcff4ed6c7c4a3c27",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-01109598-encount-000-1-view.jpg?exp=10800",
+      "categories": [
+        "new",
+        "pv"
+      ],
+      "series": [
+        "movie",
         "adapt"
       ],
       "isOfficial": false,
@@ -2311,6 +2585,29 @@
       "isNew": false
     },
     {
+      "id": "415286ba394d",
+      "title": "『宇宙戦艦ヤマト 完結編ゼロ 無限航路』制作決定！メカ設定など制作素材を初公開する特報解禁",
+      "url": "https://times.abema.tv/articles/-/10294416?utm_campaign",
+      "host": "times.abema.tv",
+      "source": "ABEMA TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "image": "https://times-abema.ismcdn.jp/mwimgs/0/8/1200w/img_086ad99ca33558b8ceec88d8c3aee232220892.jpg",
+      "categories": [
+        "new",
+        "movie2"
+      ],
+      "series": [
+        "movie",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "5e417b63c022",
       "title": "リメイク最新作「宇宙戦艦ヤマト 完結編ゼロ 無限航路」制作決定、資料映す特報公開（動画あり）",
       "url": "https://natalie.mu/comic/news/701041",
@@ -2330,29 +2627,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "415286ba394d",
-      "title": "『宇宙戦艦ヤマト 完結編ゼロ 無限航路』制作決定！メカ設定など制作素材を初公開する特報解禁",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2RnMnB1WmJCSU5tVWVQUVE2NTVmeWxXMXlsc21MVHdrYl9jTlFaajhlUEpRdUhYb0VNNkY1V19LMGVzaElSNmp4WlpmQmE2YzQ2cXZkYTJVRndHeEhRWC0xVnRVR0tsaUtwcWlfWUpKNXNzYWlUN0ktdmFLQURsUXhQVHlONVFZcXVVbjBGbjAyWHBTMDYzcy1CMGpfVHJ6YURId0VQTno?oc=5",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-03T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2516,12 +2790,12 @@
     {
       "id": "2661d65c284d",
       "title": "原作50周年に『エスパー魔美』新作アニメ化、NHKで放送決定 制作はシンエイ動画→マッドハウスに（オタク総研）",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUl3dDBsYnF1TFpGeTZQbEFjUEp3c3ZuaVZrM3dTSUExY2ItLWNMUVhqRXJNVUxPTXZpQzJseTdJMEZORDl1TzR4dU5lMmxfOHhadkptQjRsaXpkNld3S1NKUmJKRzZKaVpXMkhrcVV1VkRtc3NYZllxeGNwVDJVZjgxZXJjcktUM2k3Y1hR?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/e6d918327410d5b762fcba58dbac7fdc38a3affc?source",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-03T11:44:00.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00204400-otakulab-000-364-view.jpg?exp=10800",
       "categories": [
         "new",
         "onair"
@@ -2532,46 +2806,23 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "488392f51124",
       "title": "「相変わらず可愛い」」「何歳になっても変わらない可愛さ」声優・水瀬いのり、31歳バースデーショットに驚きの声",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01aW1xNlFRRG5zR2pTOEFVckFGV2tpS09kRW0xbG44SlhCRkVMVXdvVWczT05TYTNDMmNjT3BjZng3ZjJpVEtOQmZVb19RZ1FVYmdMekhvb21MX2NxR2tTQmlBazJDN0htbWVCei1CZlZjWkRrMUxJWEh2cFJLNFE?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/9110383cf488149d69ee86dba7f6e1b8d133328e",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-03T11:30:36.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-10294462-abemad-000-1-view.jpg?exp=10800",
       "categories": [
         "cast2"
       ],
       "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5480a0756710",
-      "title": "『楠木さんは高校デビューに失敗している』2027年4月放送決定、追加声優に石川由依・富田美憂",
-      "url": "https://www.animatetimes.com/news/details.php?id",
-      "host": "animatetimes.com",
-      "source": "アニメイトタイムズ",
-      "summary": "",
-      "publishedAt": "2026-12-03T10:35:00.000Z",
-      "image": "https://www.animatetimes.com/img/ogimage.png",
-      "categories": [
-        "onair",
-        "cast2"
-      ],
-      "series": [
-        "tv",
         "cast"
       ],
       "isOfficial": false,
@@ -2579,6 +2830,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "5ef850787762",
+      "title": "Midnight Grand Orchestra、新曲がアニメ『メラ×デス 死神と僕の異常な恋』OPに CD作品リリースも",
+      "url": "https://realsound.jp/2026/12/post-2603348.html",
+      "host": "realsound.jp",
+      "source": "リアルサウンド",
+      "summary": "",
+      "publishedAt": "2026-12-03T10:35:55.000Z",
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261203-midnightgrandorchestra-99.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "2d4bc6b76fda",
@@ -2600,6 +2872,31 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "5f6ffbbc13ed",
+      "title": "「狼と香辛料」第2期、2027年1月放送開始決定 潘めぐみ出演＆主題歌はSaucy DogとLaura day romance",
+      "url": "https://news.yahoo.co.jp/articles/a930ca88117965b11837a0b54737f611cdf97c24",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T10:21:08.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-01464030-the_tv-000-1-view.jpg?exp=10800",
+      "categories": [
+        "onair",
+        "cast2"
+      ],
+      "series": [
+        "tv",
+        "cast",
+        "music",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "085117e0afe5",
@@ -2647,12 +2944,12 @@
     {
       "id": "8b08567a89d4",
       "title": "TVアニメ『カリスマ』反発のカリスマ・猿川 慧のキャラクターPV公開",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vMGlYVXlpbTFMM21TZGVJb19KU0VySWxZdVVDcFl3cGliemdWY1RSUGJoWndSM0IwT3luaUM0eFpTZTlwbG0wcWJkTTBqQnY3ZFJfNjNxVm0?oc=5",
+      "url": "https://news.kingrecords.co.jp/2026/12/61325/",
       "host": "news.kingrecords.co.jp",
       "source": "KING RECORDS TODAY",
       "summary": "",
       "publishedAt": "2026-12-03T10:03:44.000Z",
-      "image": "",
+      "image": "https://news.kingrecords.co.jp/wp/wp-content/uploads/2026/12/5b0ab7ae6e21888e3fabe7b70af4310f.jpg",
       "categories": [
         "pv",
         "movie2"
@@ -2663,7 +2960,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2712,6 +3009,28 @@
       "isNew": false
     },
     {
+      "id": "8316fd6c802e",
+      "title": "『エスパー魔美』が38年ぶりに新作アニメに！ 2027年秋、NHKで放送へ",
+      "url": "https://www.fukuoka-navi.jp/423454",
+      "host": "fukuoka-navi.jp",
+      "source": "ふくおかナビ",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:21:02.000Z",
+      "image": "https://www.fukuoka-navi.jp/wp-content/uploads/2026/12/anime_mami3.webp",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "029081861606",
       "title": "藤子・F・不二雄「エスパー魔美」新アニメ化！27年秋よりNHKで放送 制作はマッドハウス",
       "url": "https://animeanime.jp/article/2026/12/03/105326.html",
@@ -2757,14 +3076,58 @@
       "isNew": false
     },
     {
+      "id": "ddd6ab4e70c2",
+      "title": "“初恋が殺しにやってきた”新作TVアニメ「メラ×デス 死神と僕の異常な恋」OP主題歌は、Midnight Grand Orchestraの「初となるフィーチャリングアーティストを迎えた楽曲」に決定！先行してOP主題歌が聴けるPV第2弾、本…",
+      "url": "https://mixi.co.jp/news/2026/1203/59512/",
+      "host": "mixi.co.jp",
+      "source": "株式会社MIXI",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:03:10.000Z",
+      "image": "https://mixi.co.jp/app/uploads/2026/12/8f6bc528d4f5c993d740b5a70abb0012-scaled.jpg",
+      "categories": [
+        "music2",
+        "new"
+      ],
+      "series": [
+        "tv",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "1076f2c0fd39",
+      "title": "＜悪魔くん＞1989版テレビアニメ 最終話HDリマスター版を地上波放送 悪魔くんと十二使徒の最後の戦い BD発売記念",
+      "url": "https://news.yahoo.co.jp/articles/f793a6b0b3a16ecad97fe5eba3abde865ad48216",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:03:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000072-mantan-000-1-view.jpg?exp=10800",
+      "categories": [
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "68a539a3d812",
       "title": "霜降り明星・せいやさんが第36話にゲスト声優として出演！詳細を発表！",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjOF9QYW82bFIxRlF4YWotMGZWeDR3Z2tqTTFkSUViLVRWNU1XMjh2OFVOdnl6QzFIcUpoYnFCTWQteE5QVmc?oc=5",
+      "url": "https://ranma-pr.com/news/2980/",
       "host": "ranma-pr.com",
       "source": "らんま1",
       "summary": "",
       "publishedAt": "2026-12-03T09:01:57.000Z",
-      "image": "",
+      "image": "https://ranma-pr.com/wp/wp-content/uploads/2026/12/ranma3_36-seiya_c-1200x675.jpg",
       "categories": [
         "cast2",
         "new"
@@ -2775,7 +3138,31 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "d308431009dc",
+      "title": "『薬屋のひとりごと』第58話先行カット ヨルシカOP曲のアニメMVプレミア公開も（リアルサウンド）",
+      "url": "https://news.yahoo.co.jp/articles/fe235dc79ef429607727f1247548efe7a76c621b",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:01:03.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010065-realsound-000-1-view.jpg?exp=10800",
+      "categories": [
+        "onair",
+        "movie2"
+      ],
+      "series": [
+        "tv",
+        "movie",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": true
     },
@@ -2849,29 +3236,6 @@
       "isNew": false
     },
     {
-      "id": "b06a0c0708e2",
-      "title": "シャーマンキング：テレビアニメ放送25周年＆5周年記念 全116話をYouTubeで無料公開",
-      "url": "https://mantan-web.jp/article/20261202dog00m200098000a.html",
-      "host": "mantan-web.jp",
-      "source": "Mantan Web",
-      "summary": "",
-      "publishedAt": "2026-12-03T09:00:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/02/20261202dog00m200098000a/001.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "122effa5d06a",
       "title": "霜降り明星・せいや、アニメ『らんま1/2』に芸人役で出演 19日放送回にゲスト声優として登場（ENCOUNT）",
       "url": "https://news.yahoo.co.jp/articles/3465cf390e4e60e5630abb8f604bf83a5d1ae4e7",
@@ -2887,6 +3251,50 @@
       "series": [
         "tv",
         "cast"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "8a77eb26ec23",
+      "title": "2027年冬アニメ人気投票（放送前）。一番期待しているのはどの作品？",
+      "url": "https://dengekionline.com/article/202612/95890",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95890/ogp_lgkd.jpg?x=1280",
+      "categories": [
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "b06a0c0708e2",
+      "title": "シャーマンキング：テレビアニメ放送25周年＆5周年記念 全116話をYouTubeで無料公開",
+      "url": "https://mantan-web.jp/article/20261202dog00m200098000a.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/02/20261202dog00m200098000a/001.jpg",
+      "categories": [
+        "onair",
+        "movie2"
+      ],
+      "series": [
+        "tv",
+        "movie"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -2919,15 +3327,85 @@
       "isNew": false
     },
     {
-      "id": "8a77eb26ec23",
-      "title": "2027年冬アニメ人気投票（放送前）。一番期待しているのはどの作品？",
-      "url": "https://dengekionline.com/article/202612/95890",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
+      "id": "6494b08bd20d",
+      "title": "モンスト新作アニメ『メラ×デス』豪華キャスト4人発表 映像公開",
+      "url": "https://www.oricon.co.jp/news/2497094/full/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
       "summary": "",
       "publishedAt": "2026-12-03T09:00:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/95890/ogp_lgkd.jpg?x=1280",
+      "image": "https://contents.oricon.co.jp/upimg/news/2498000/2497094/20261203_154504_p_o_34630604.jpg",
       "categories": [
+        "new",
+        "pv"
+      ],
+      "series": [
+        "movie",
+        "cast"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "34fed9a51747",
+      "title": "モンスト新作アニメ「メラ×デス」PV第2弾公開 OP主題歌はMidnight Grand Orchestra（動画あり / コメントあり）",
+      "url": "https://natalie.mu/comic/news/700930",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "pv"
+      ],
+      "series": [
+        "movie",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "f66dc709fd27",
+      "title": "画像・写真 | モンスト新作アニメ『メラ×デス』豪華キャスト4人発表 映像公開 8枚目",
+      "url": "https://www.oricon.co.jp/news/2497094/photo/8/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://contents.oricon.co.jp/upimg/news/2498000/2497094/20261203_154503_p_o_15650821.jpg",
+      "categories": [
+        "new",
+        "pv"
+      ],
+      "series": [
+        "movie",
+        "cast"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "a03097348794",
+      "title": "らんま1／2：新作アニメ第34話「幸福の抗水セッケン」 良牙の葛藤 あかねにラブレターをしたためるが",
+      "url": "https://mantan-web.jp/article/20261203dog00m200062000a.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/03/20261203dog00m200062000a/001.jpg",
+      "categories": [
+        "new",
         "onair"
       ],
       "series": [
@@ -2937,7 +3415,53 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "b89e3c1e2d29",
+      "title": "星街すいせいとTAKU INOUEのMidnight Grand Orchestra、モンスト新作アニメ「メラ×デス」にOP主題歌提供",
+      "url": "https://natalie.mu/music/news/700960",
+      "host": "natalie.mu",
+      "source": "ナタリー",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "music2"
+      ],
+      "series": [
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "1bc223b114c4",
+      "title": "メラ×デス：「モンスト」新作テレビアニメ メインキャストに石川界人、若山詩音、菱川花菜、久野美咲 OPは星街すいせい×TAKU INOUE",
+      "url": "https://mantan-web.jp/article/20261203dog00m200011000a.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/03/20261203dog00m200011000a/001.jpg",
+      "categories": [
+        "new",
+        "cast2"
+      ],
+      "series": [
+        "tv",
+        "cast",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "892d79a6feeb",
@@ -3006,6 +3530,119 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "0d7e6f3d7e58",
+      "title": "今なぜ90年代アニメがリメイクされるのか? 「るろうに剣心」「魔法騎士レイアース」の主題歌や時代背景などから考察",
+      "url": "https://mikiki.tokyo.jp/articles/-/46773",
+      "host": "mikiki.tokyo.jp",
+      "source": "Mikiki by TOWER RECORDS",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://mikiki.ismcdn.jp/mwimgs/8/7/-/img_8763bf8bc7cace15a01d0117c6fa2208171951.jpg",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "6176cfc85d14",
+      "title": "今年の“MUSIX”はひと味違った！配信なし、録画なし、初のフェススタイル『ANIMAX MUSIX 2026』DAY1で実力派バンド&アーティストが見せた圧巻のパフォーマンス",
+      "url": "https://spice.eplus.jp/articles/350892",
+      "host": "spice.eplus.jp",
+      "source": "エンタメ特化型情報メディア スパイス",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "",
+      "categories": [
+        "onair",
+        "music2"
+      ],
+      "series": [
+        "music",
+        "stream"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "dc18f3836994",
+      "title": "「モンスト」TVアニメ最新作「メラ×デス」に石川界人、若山詩音ら出演 OP主題歌は星街すいせい×TAKU INOUE「ミドグラ」",
+      "url": "https://anime.eiga.com/news/128000/",
+      "host": "anime.eiga.com",
+      "source": "アニメハック",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://media.eiga.com/images/anime/news/128000/photo/57e4df04f8a2cc49/640.jpg",
+      "categories": [
+        "new",
+        "cast2"
+      ],
+      "series": [
+        "tv",
+        "cast",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e9a3669ba022",
+      "title": "『メラデス』メインキャストに石川界人、若山詩音ら｜OP主題歌＆新PV解禁",
+      "url": "https://www.animatetimes.com/news/details.php?id",
+      "host": "animatetimes.com",
+      "source": "アニメイトタイムズ",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://www.animatetimes.com/img/ogimage.png",
+      "categories": [
+        "pv",
+        "cast2"
+      ],
+      "series": [
+        "cast",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "63051f2eefd7",
+      "title": "星街すいせい × TAKU INOUEによるMidnight Grand Orchestra、新曲がTVアニメ『メラ×デス 死神と僕の異常な恋』オープニング主題歌に決定",
+      "url": "https://barks.jp/news/1108215",
+      "host": "barks.jp",
+      "source": "BARKS",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "image": "https://new-img.barks.jp/wp-content/uploads/2026/12/03160234/000-13.jpg",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "4ef4eff0c918",
@@ -3164,6 +3801,30 @@
       "isNew": false
     },
     {
+      "id": "c16a64b3326f",
+      "title": "Laura day romance、2027年1月放送開始のTVアニメ「狼と香辛料 MERCHANT MEETS THE WISE WOLF」第2期エンディングテーマに新曲「車輪」を書き下ろし",
+      "url": "https://www.musicman.co.jp/artist/754598",
+      "host": "musicman.co.jp",
+      "source": "音楽業界総合情報サイト",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:22:57.000Z",
+      "image": "",
+      "categories": [
+        "onair",
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b58ea9646df4",
       "title": "ぷよぷよアニメ運動会編！＆アリサの時間＆ハリー・ポッター",
       "url": "https://tver.jp/episodes/ep66ixgl7t",
@@ -3181,6 +3842,50 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "d5b8e101ffd4",
+      "title": "藤子・F・不二雄『エスパー魔美』38年ぶりの新作アニメが始動！ マッドハウス制作で2027年秋放送",
+      "url": "https://www.toy-people.com/jp/?p",
+      "host": "toy-people.com",
+      "source": "玩具人 TOY PEOPLE",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:47:47.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "07c43d65fbea",
+      "title": "なにわ男子、テレビアニメ『結界師の一輪華』オープニング主題歌担当「たくさん愛していただけると僕たちめっちゃ喜びます」",
+      "url": "https://www.fukuishimbun.co.jp/articles/gallery/2753505?ph",
+      "host": "fukuishimbun.co.jp",
+      "source": "福井新聞社",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:44:52.000Z",
+      "image": "https://fki.ismcdn.jp/mwimgs/5/f/-/img_5f1d78f87e5ab611bf936b3e8eba407178774.jpg",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "8f4c5746af23",
@@ -3224,6 +3929,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "b8e8d68750eb",
+      "title": "「エスパー魔美」の新作アニメで、何に最も期待しますか？(みんなの意見)へのコメント",
+      "url": "https://news.yahoo.co.jp/profile/polls/comments/b59ed67f-b72b-4a61-87d1-d522aa2a04b3",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:23:22.000Z",
+      "image": "https://s.yimg.jp/images/news-web/versions/20261203-9e86630/all/images/ogp_user_commentPerma.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "6e600c41fe27",
@@ -3271,6 +3995,52 @@
       "isNew": false
     },
     {
+      "id": "785804bf3222",
+      "title": "藤子・F・不二雄のSF（すこしふしぎ）な名作『エスパー魔美』新作アニメが27年秋放送決定！ - アニメ - ニュース",
+      "url": "https://www.crank-in.net/news/195401/1",
+      "host": "crank-in.net",
+      "source": "クランクイン！",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:15:00.000Z",
+      "image": "https://www.crank-in.net/img/db/269125037161048_1200.jpg",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "3c387336ca4b",
+      "title": "TVアニメ『二十世紀電氣目録-ユーレカ・エヴリカ-』全13話を振り返るMVが公開！ 2027年1月開催のスペシャルイベントの最新情報も解禁に",
+      "url": "https://eeo.today/media/2026/12/03/418144/",
+      "host": "eeo.today",
+      "source": "eeo",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:11:34.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261203_nijyuuseiki_04.jpg",
+      "categories": [
+        "movie2",
+        "goods2"
+      ],
+      "series": [
+        "tv",
+        "movie",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "9f29b0fbe698",
       "title": "『花さか天使テンテンくん』に重大な動きが!? アニメ化もされた小栗かずまた代表作",
       "url": "https://dengekionline.com/article/202612/96020",
@@ -3290,6 +4060,30 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "967428d61872",
+      "title": "BREIMEN、最新アルバムで注目を集める中、新曲「G・U・M」がTVアニメ『異世界道楽に飽きたら』オープニングテーマに決定！2027年1月13日(水)に配信リリース！",
+      "url": "https://e.usen.com/news/news-release/breimengumtv2027113.html",
+      "host": "e.usen.com",
+      "source": "USENの音楽情報サイト",
+      "summary": "",
+      "publishedAt": "2026-12-03T07:03:07.000Z",
+      "image": "https://e.usen.com/image/83b3e8a888a8044dc6768ee0cac1155fde7204b9.jpg",
+      "categories": [
+        "onair",
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music",
+        "stream"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "847b599825ba",
@@ -3405,6 +4199,66 @@
       "isNew": false
     },
     {
+      "id": "3fb481ddaf51",
+      "title": "「エスパー魔美」の新作アニメで、何に最も期待しますか？",
+      "url": "https://news.yahoo.co.jp/polls/78181",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:33:13.000Z",
+      "image": "https://news-pctr.c.yimg.jp/dk/news-polls/2026/12/03/ed463b23a5eedc357d171a36e07c4bd36e678e2fa096261f5d4b8b9bdb0ba4d2.jpg",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "fe79ac462c09",
+      "title": "エスパー魔美：新作アニメがNHKで2027年秋放送 マッドハウス制作",
+      "url": "https://mantan-web.jp/article/20261203dog00m200059000a.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:33:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/03/20261203dog00m200059000a/001.jpg",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "46dfac86b796",
+      "title": "アニメ『シンカリオン』新作は“ほのぼのコメディ” 鉄道変形ロボットが全国を旅、貨物列車や通勤列車も活躍（オリコン）",
+      "url": "https://news.yahoo.co.jp/articles/c2e84f1eee46fe05aedfe282d3d6905364b969c6",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:31:06.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000501-oric-000-1-view.jpg?exp=10800",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "9a22f96729d8",
       "title": "劇場版アニメ 名探偵コナン ハイウェイの堕天使 下 12.17発売!",
       "url": "https://collabo-cafe.com/events/collabo/conan-animecomic-highway-ge-release/",
@@ -3467,6 +4321,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "49331b59026c",
+      "title": "「エスパー魔美」の新作アニメで、何に最も期待しますか？（みんなの意見）のコメント一覧",
+      "url": "https://news.yahoo.co.jp/polls/78181/comments",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:25:00.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJsOnHA3mgLmDKWr404O2-co1F3GjHW6bSGBo1QG649lyNIbhO-NwNwhQ2nOIPMxTcv3z26aw-VFVK7NiHVVROsahg-ZlZNxqj7J7XPliPEi2GP0NDYmOhL1U4PnOwKZmjiHLSSUIbDNxxsfuS30sXgoP68KMT9Rt1sQv_rkYqlOL1ztuCqItDUouS18F_sVcJI=",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "754f9c5a3eaa",
@@ -3534,6 +4407,28 @@
       "isNew": false
     },
     {
+      "id": "81cca7217109",
+      "title": "『エスパー魔美』令和に復活!新作アニメ2027年秋に放送でファン驚き「モデルのシーンどうするの!?」",
+      "url": "https://www.oricon.co.jp/news/2497104/full/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:33:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "c63cdcaa78f4",
       "title": "『エスパー魔美』新作アニメ、2027年秋NHKで放送開始。藤子・F・不二雄の名作をマッドハウスが映像化",
       "url": "https://dengekionline.com/article/202612/96000",
@@ -3577,6 +4472,28 @@
       "isNew": false
     },
     {
+      "id": "11d102e60eaf",
+      "title": "『エスパー魔美』新作アニメ制作で2027年秋に放送 藤子・F・不二雄氏 原作で制作はマッドハウス",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3VFUUxEOW5MdE1RT3RPdVc4dU5hNzlrdWYyNjEwWDdpLUJZVGVrOHFON2p4MTlyTm0ybEF1SmxMTHpycXY4aUlSRWc3bHQtek1iU3JmUm81VEU1SnJWZUJyMG0xd2pTZHN6MVlKLUJHY3hFWHo1Y3dzZ09mc0R6eNIBhgFBVV95cUxOZUZaQW9xSjdzUm16bzNmd3NrbEtmeEhkd1ozazNxTlotSFB6ZUJleFBsMGU4RFNPeC1uWGlXZlExVVJPVjdzbDFUQ01XM19ENTA4VTlsQTZSMmhCdm5iOVM2eDNZUGFHNjJTTlZBNkNqWHEzV1JSc2t2eVJzRUpNTXZBczl0QQ?oc=5",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:12:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "26aae79fe1c5",
       "title": "『劇場版 薬屋のひとりごと』入場者プレゼント第2～4弾配布決定! IMAXも同時公開",
       "url": "https://news.mynavi.jp/article/20261203-5470950/",
@@ -3600,12 +4517,12 @@
     {
       "id": "2a793f04d18d",
       "title": "アニメ「エスパー魔美」2027年秋 NHKで放送決定！",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XWmFzZ2k5NUdNRmNXc1QxRTFlT1pHRHlvaUE5Zk5ta0kwVEhWSWExeDd6LWtmWG8wSGx6WUs1NkRpNlZlMG5tU1p5R241QQ?oc=5",
+      "url": "https://www.nhk.jp/g/blog/mjlpfn6bcr/",
       "host": "nhk.jp",
       "source": "NHK",
       "summary": "",
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "image": "",
+      "image": "https://g-img.nhk.jp/assets/dfd470c2eaaf4f90a547bdabbb16d678/faf21ed4d06e4fa98c1948419e30bd23/anime_mami_kettei.jpg?w=1280",
       "categories": [
         "onair"
       ],
@@ -3614,7 +4531,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -3775,7 +4692,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "79b990a029d1",
@@ -3892,19 +4809,19 @@
       "isNew": false
     },
     {
-      "id": "47ca50c2c77e",
-      "title": "声優 Lynnさんと学ぶ！「声優体験ワークショップ」開催決定！",
-      "url": "https://tokyonewsmedia.com/archives/press/20261203-01",
-      "host": "tokyonewsmedia.com",
-      "source": "東京報道新聞",
+      "id": "c796704a7314",
+      "title": "川原 礫原作 “MR”がテーマの「デモンズ・クレスト」がアニメ化決定、Production I.Gが制作",
+      "url": "https://www.moguravr.com/demons-crest-ani-palette/",
+      "host": "moguravr.com",
+      "source": "Mogura VR",
       "summary": "",
-      "publishedAt": "2026-12-03T03:12:13.000Z",
-      "image": "",
+      "publishedAt": "2026-12-03T03:12:16.000Z",
+      "image": "https://assets.moguravr.com/uploads/2026/12/2b2b03c089a854f225a25a699bf99ca6-kix.uun16e5p2108.webp",
       "categories": [
-        "cast2"
+        "manga"
       ],
       "series": [
-        "cast"
+        "adapt"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -3915,7 +4832,7 @@
     {
       "id": "6465ba75771c",
       "title": "『セーラームーン』声優が伊勢名物「赤福」でアイデア料理を作ったら⇨「この発想はなかった」「今度試してみます」の声",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKRFNLT2RmM25EUF9KV056S2FOV1REeDdzZWI1UThmQnBLa0VVYnFlU0FibFZPZ3lvRVFNa1JVYmN1NG9WMThZLUpoTHc2bm5uQS1lNFRiNUlqdm5JZG45RHBvRnpna3FZM2IzWGRFUF85SHMwQlIxMA?oc=5",
+      "url": "https://www.huffingtonpost.jp/entry/story_jp_6b10a2e1e4b0df7d9584a7c9",
       "host": "huffingtonpost.jp",
       "source": "ハフポスト",
       "summary": "",
@@ -3929,7 +4846,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -3977,29 +4894,6 @@
       "isNew": false
     },
     {
-      "id": "3acfe55f8222",
-      "title": "『スト6』のザンギエフとジュリがデスクトップ上で動く！ 『Desktop Mate』の新DLCが本日配信。連打するとウィンドウを丸めてつかみ地面に叩きつけたり、蹴り上げて上空で叩き落としたりする",
-      "url": "https://news.denfaminicogamer.jp/news/261203l",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
-      "summary": "連打するとザンギエフはウィンドウを丸めてつかみ地面に叩きつけ、ジュリは蹴り上げて上空で叩き落とす。ドライブゲージを使い切ると、バーンアウトしてスタンする仕掛けも",
-      "publishedAt": "2026-12-03T03:00:32.000Z",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ST6_PR_zanjuri_jp-1024x576.png",
-      "categories": [
-        "onair",
-        "music2"
-      ],
-      "series": [
-        "music",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "bc8f6f717578",
       "title": "日本初の本格K-POP作品「ガールクラッシュ」がアニメ化！ 過酷なK-POP界の“舞台裏”をリアリティに描き出す―",
       "url": "https://animeanime.jp/article/2026/12/03/105311.html",
@@ -4025,39 +4919,14 @@
       "isNew": false
     },
     {
-      "id": "b30b35387674",
-      "title": "現役医師が原作を手がける異世界医療マンガ『高度に発達した医学は魔法と区別がつかない』のアニメ化が決定。メインキャストは天海唯人役・山下大輝さん、コロネ役・早瀬雪未さん",
-      "url": "https://news.denfaminicogamer.jp/news/261203g",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
-      "summary": "治療魔法が独占された世界で、総合診療医が現代医学で患者と向き合う。2027年7月よりテレビ朝日系で放送",
-      "publishedAt": "2026-12-03T03:00:03.000Z",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/46cf0a6cb2b1a21ef040f7342d9ca837-724x1024.jpg",
-      "categories": [
-        "onair",
-        "cast2"
-      ],
-      "series": [
-        "tv",
-        "cast",
-        "adapt",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "3a7d230469e1",
       "title": "黒沢ともよ＞人気声優が小説家デビュー 主人公は“わたし”（MANTANWEB）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BdFB6ZmRiZGRXSjNOOXBvVThqQXFCWnVIcTg1by0wVnp4X0FRUzZvWlVfamwtaUk0QmpHSTd2cDVPS0tfRUpLMEtEM0pSX0tBSHFsNXNVb21MSWEtZ0x3eGY4YVVValVUZjMzMUcxT0g2RDdfOXNNdldRUUN4OTA?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/90a88ae9f681f16e5a3b5630d951dfe5e8cdc263",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-03T03:00:00.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000040-mantan-000-1-view.jpg?exp=10800",
       "categories": [
         "cast2",
         "manga"
@@ -4067,7 +4936,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4207,12 +5076,12 @@
     {
       "id": "50d320c5618c",
       "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』IMAX同時公開決定、IMAXビジュアル解禁",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVNXJfUE5CU21TOHpmcnNPZExRR2lfWW5NcXdPeTNuWEVqbEZ4bFV3WDVXa2lsNlVZaHlkb0dCUzNWQjloLWkycjd1QUkxR1JVVDJfU1lMNUkzSzRlSFB1S1BjVXdFc1Bsdnc0?oc=5",
+      "url": "https://www.animatetimes.com/news/details.php?id",
       "host": "animatetimes.com",
       "source": "アニメイトタイムズ",
       "summary": "",
       "publishedAt": "2026-12-03T01:00:00.000Z",
-      "image": "",
+      "image": "https://www.animatetimes.com/img/ogimage.png",
       "categories": [
         "movie2",
         "pv"
@@ -4222,7 +5091,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4245,7 +5114,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b277a85ce175",
@@ -4255,7 +5124,7 @@
       "source": "オリコンニュース",
       "summary": "",
       "publishedAt": "2026-12-02T23:00:00.000Z",
-      "image": "https://contents.oricon.co.jp/upimg/news/2497000/2496871/20261203_005036_p_o_60521343.jpg",
+      "image": "",
       "categories": [
         "movie2"
       ],
@@ -4271,12 +5140,12 @@
     {
       "id": "6cef9a8a4d5f",
       "title": "【写真・画像】アニメ「薬屋のひとりごと」の劇場版「劇場版 薬屋のひとりごと 亡妃の秘宝」のIMAX版ビジュアル（C）2026 劇場版「薬屋のひとりごと」製作委員会 （C）日向夏・イマジカインフォス IMAX（R） is a registe…",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ERmVzcGQ0LUVNYVJIbXE1eVpBRldyR0lEOVVmMmNmS2tnaTRfeXdfUGdybzhmOTBHVENIYTY2bVVjM0NsX1Z3UktRZ2dLOURxTmlscFo1UUxVNDVQT09DVkZZYVdueDFwM3lHaFNIVTdfejAwMG9PTHQwa3NDZw?oc=5",
+      "url": "https://mantan-web.jp/article/20261202dog00m200065000a/photopage/001.html",
       "host": "mantan-web.jp",
       "source": "Mantan Web",
       "summary": "",
       "publishedAt": "2026-12-02T23:00:00.000Z",
-      "image": "",
+      "image": "https://storage.mantan-web.jp/w=805,h=1140,f=webp:auto/images/2026/12/02/20261202dog00m200065000a/001.jpg",
       "categories": [
         "pv",
         "movie2"
@@ -4287,7 +5156,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4317,12 +5186,12 @@
     {
       "id": "f335d74b2adb",
       "title": "【 ALS闘病 】 声優・津久井教生さん 月1回の人工呼吸器ユニット交換を報告「少し肺に入ってくる空気が増えた感じがします」【ニャンちゅう】（TBS NEWS DIG Powered by JNN）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EOXZDS3FBU1VOOThXVGNBM1ZVT3BJWFF2OWxnY0doTGo1OHJzQktnbnJic3RIeFc4ekJlYS1QSDE5bjRZcDRKUDdYczVrc21wSkp6Q25hTktEemVCMGpoX19oaWdDLVd4RHhINmNtenJSMzg3SVpmWWh1eEY0cFk?oc=5",
+      "url": "https://news.yahoo.co.jp/articles/8d8891b700e176cf76a5e6cbc6057177a2e20ad0",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T22:12:16.000Z",
-      "image": "",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-23129576-jnn-000-1-view.jpg?exp=10800",
       "categories": [
         "cast2"
       ],
@@ -4332,9 +5201,9 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3475506c4ea4",
@@ -4388,7 +5257,7 @@
       "source": "オリコンニュース",
       "summary": "",
       "publishedAt": "2026-12-02T21:00:00.000Z",
-      "image": "https://contents.oricon.co.jp/upimg/news/2497000/2496815/20261202_150358_p_o_46040251.jpg",
+      "image": "",
       "categories": [
         "onair",
         "movie2"
@@ -4491,6 +5360,29 @@
       "isNew": false
     },
     {
+      "id": "7907076bf5e3",
+      "title": "『うみねこのなく頃に』新作アニメ制作決定 特報映像が公開",
+      "url": "https://www.sanyonews.jp/article/2029233?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-02T18:09:19.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/6/e/3/9/6e3968fecfad3a30111df20f3550158f_1.jpg",
+      "categories": [
+        "new",
+        "pv"
+      ],
+      "series": [
+        "movie",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "fc3ded7b249b",
       "title": "劇場アニメーション「魔法使いの夜」：映画作品情報・あらすじ・評価",
       "url": "https://press.moviewalker.jp/mv92511/",
@@ -4535,14 +5427,37 @@
       "isNew": false
     },
     {
+      "id": "d50288b81d4b",
+      "title": "＜魔法騎士レイアース＞29年ぶり新作アニメ 来週、第1クール最終話 魔法騎士＆魔神とザガートが激闘 クライマックスPV公開",
+      "url": "https://news.yahoo.co.jp/articles/cb3c904c3b75b06d113a37d5763af6bf67d79430",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:15:00.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000009-mantan-000-1-view.jpg?exp=10800",
+      "categories": [
+        "new",
+        "pv"
+      ],
+      "series": [
+        "tv",
+        "movie"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b049274b2678",
       "title": "「THE ONE PIECE」ゾロ・ナミ・ウソップ・サンジ声優発表 中井和哉ら全員続投「そこにゾロがいる限り演じたい」（シネマトゥデイ）",
-      "url": "https://news.yahoo.co.jp/articles/e52b452f241a2f379584b07b6c93ec7ab4ab101e",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNzlEQ2ZHLUdlejZVWXphNldoalN4OXQ3T0JJN3Rjb2NhVzRKejhFTzN1VEc4Y1k5eGFCTklZYzNLRXJCdDFiNGhhV0VTZU1PYjJmb1ZxNm1BclNETEFrLUVZbkkxY0VLVjN0NkR5T1g4eDRDMENmeE9vVTlpaVE?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T15:00:02.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000002-flix-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "new",
         "cast2"
@@ -4552,19 +5467,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "d6600e357a1b",
       "title": "『劇場版 銀魂』に匹敵する大ヒット！公開から“たった４日”【はやくも続編決定】に「ヨッシャァァァ」“絶賛上映中アニメ”",
-      "url": "https://trilltrill.jp/articles/5140528",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mYUtxV1IzdkhKOHZCeUN0NHl0djNxX1kxZzBmMHBaWjJZeVgxYTNqOXl5azZrWTdGdW1NOEI2SVF3VW5BbFVTTEI1QkNxUlk?oc=5",
       "host": "trilltrill.jp",
       "source": "TRILL",
       "summary": "",
       "publishedAt": "2026-12-02T13:55:00.000Z",
-      "image": "https://media.trilltrill.jp/articles/5140528/thumbnail-image.1fcbdbf8d595f7e87e2ee8d78fd2a4a4?w=1200",
+      "image": "",
       "categories": [
         "movie2"
       ],
@@ -4574,19 +5489,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "9541cb620044",
       "title": "竹本泉『来る日もねこめ～わく』アニメ化。2027年春放送予定",
-      "url": "https://dengekionline.com/article/202612/95931",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuTnRnRXlwNUlEUUhfaU9wQk5IS2c0cG81QUo1bEw5cUNKYzhmNjhvUVQ5VjMtOWFNY2pTZFFSQm56cjJvU3gzN2ZybEY0M1U1WmdIdlVPRk5qUQ?oc=5",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-12-02T12:52:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/95931/ogp_cQCl.jpg?x=1280",
+      "image": "",
       "categories": [
         "onair"
       ],
@@ -4596,19 +5511,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "d000fcfe0bc4",
       "title": "「ビックベンといえばホームズの黙示録」「何か繋がりあるのかな」『名探偵コナン』劇場版30作目ティザービジュアル解禁！時計台の時刻に考察集まる（ABEMA TIMES）",
-      "url": "https://news.yahoo.co.jp/articles/0ee7ba1547a086d9439551c7a5a686b80ea5231c",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMWU4RG9HeWc4S2tUdHg4SlROZkV4RC1nbFZONFJQYkc0Z3BBTWpQcDBPZ3VnQVlSUkJUdlRvQVhDdFRQaEZTMUVmLXNuN0IzNWR4LXFwQUtnTGxvT0VlY2k0STV5TzZyVm04NnQ3Z3dLNTVtMzZjLVRpV2h3b0E?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T12:30:37.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10294117-abemad-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "new",
         "pv"
@@ -4619,19 +5534,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "77d246e439a3",
       "title": "「ドラゴンボール」孫悟空の声優・野沢雅子さん「１００歳までやりたい」…イベントで「かめはめ波」披露（読売新聞オンライン）",
-      "url": "https://news.yahoo.co.jp/articles/99790525c3af10ac6be26bed338dbb195365afca",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cU90MUYwUG1DNmhkRmJncjdsMkpmRUV1YnJyZ1YyMENkYlRlaDV2WHhEWWhZN2M3c2hZaWgzS2RXUkQtT3JDRnhreDFVTnBkdl9DSi1kWDVUUE1SbkUwT1dSVDM3VXBTMkJOeGVZckRYRmdYNGJsT0ZYTnlNeGM?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T11:50:00.000Z",
-      "image": "https://s.yimg.jp/images/news-web/versions/20261203-9e86630/all/images/ogp_default.png",
+      "image": "",
       "categories": [
         "cast2",
         "goods2"
@@ -4642,14 +5557,14 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "673e0abcb2df",
       "title": "『Dr.STONE』新作アニメ制作決定でPV公開 本編完結後の続編エピソード「TERRAFORMING」",
-      "url": "https://www.sanyonews.jp/photo/detail?article_id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dU1vM1hOdUdwV1FiWUl0U0JiNE9zUVBVVjREYVVKeXRSVVA5UFA4R2w5elhPOGFDc1BtelVaNy1EVzk2b05jTHlMbVVZcG1xam9WdUlSVlN5cUlMdkxDN3JvVjR0TXc?oc=5",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
@@ -4665,19 +5580,64 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
+      "id": "6d8790596448",
+      "title": "狼と香辛料＞新作テレビアニメ第2期 2027年1月13日スタート 新キャラの声優に潘めぐみ（MANTANWEB）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTjBCemZwblZTdjhreEM0S1U2ZGtmSkdGb256VnFZcGdmNzFoOTlrcDdIbXMzUkpwZm9Tak8zTVUyT2RqRjNZb2VkbDkzMGFZMENaRmt3NXZFRVZKcU9TMF83c1hjbXR5UEY0QW80Y2p1TmpVYUwyWVhCdlZWZHM?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T10:04:00.000Z",
+      "image": "",
+      "categories": [
+        "new",
+        "onair"
+      ],
+      "series": [
+        "tv",
+        "cast",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "1ef3f8976dff",
+      "title": "M!LK主題歌が話題のアニメ『超巡！超条先輩』って？ 激重メロ男・犬養由基の魅力【キャラクター解体“芯”書】",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41d2w4VUlmemdfNDl5eFJtaVBCNnNQR0YyUHFYLVozWTRsdERVcEh1UUs3MzRqbkFpUEhsOWhRZ2lrRUFlblE?oc=5",
+      "host": "qjweb.jp",
+      "source": "QJWeb クイック・ジャパン ウェブ",
+      "summary": "",
+      "publishedAt": "2026-12-02T10:01:44.000Z",
+      "image": "",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "87e9f57eebd5",
       "title": "「Project PRISMation」第2弾のアニメ3作品が12月4日より公開！キービジュアルも解禁",
-      "url": "https://news.infoseek.co.jp/amp/article/abematimes_10294064/",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RT0Z4dWI1N3UxNDhMWG9mdG5kVXdRUkdiWncxOFRkNDR6WTFydGNHSHIzSkxqbTRzZndXM0ZEbVd2V08tMGQtZm5mSzVkancwZndXMlEzQ3hqaWtPbGxmZTdFT19jY1JWVE1jbNIBbEFVX3lxTE9RT0Z4dWI1N3UxNDhMWG9mdG5kVXdRUkdiWncxOFRkNDR6WTFydGNHSHIzSkxqbTRzZndXM0ZEbVd2V08tMGQtZm5mSzVkancwZndXMlEzQ3hqaWtPbGxmZTdFT19jY1JWVE1jbA?oc=5",
       "host": "news.infoseek.co.jp",
       "source": "Infoseek",
       "summary": "",
       "publishedAt": "2026-12-02T10:00:00.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10294064_0-enlarge.jpg",
+      "image": "",
       "categories": [
         "pv",
         "movie2"
@@ -4687,9 +5647,30 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "3d1e2e390acd",
+      "title": "声優初挑戦の生田斗真、欠席した主役女優の声まね披露「信じられないかもしれませんが、私が畑芽育です」（スポーツ報知）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aWWUtVjYxekdXYmxZWU1TY2x2d1IyX3VzZENKMEpjRC1kaFBCeTJucVdhdmZybmZ5TUl0YmxFUWhQTUUyREdrMUIyRXVMbW5rM0tGQ0p4NWJtTUJtN3dKOHRCSDIxbEZfTDA0akdScG5OcFNlOHJqdHU3bE5vWVk?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:56:44.000Z",
+      "image": "",
+      "categories": [
+        "cast2"
+      ],
+      "series": [
+        "cast"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "d071f66d7d6c",
@@ -4739,12 +5720,12 @@
     {
       "id": "f26d3cc27b5c",
       "title": "新作恋愛ADV『コードネーム：神不言』声優・細谷佳正さんが降板へ―「諸般の調整」によりキャスト変更、新たな声優は準備が整い次第発表（インサイド）",
-      "url": "https://news.yahoo.co.jp/articles/f48f2f98feec1112439da103922b65dae5e999bf",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Wk1NWlZxbjN0RUlPd0VXQmd3WGNOUG1KTHBNUy1xZ2xaSVNXalFrS1FDOFg5Zk80NFlfaFVOSS0wTlpnWEdGbkZ0ZGZkS1FZUmp4eVVwM2tya2xwc0FYaWs2X1RQN2xkQmFhUUE0em4yYkJUdGw2Tm5QN1l3cjg?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T09:35:02.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000038-isd-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "new",
         "cast2"
@@ -4754,9 +5735,9 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2c2f1371923",
@@ -4811,12 +5792,12 @@
     {
       "id": "0795e5192925",
       "title": "“声優界No.1グラビアクイーン”38歳、トレーニング姿にネット衝撃「スタイル抜群」「美しい」（クランクイン！）",
-      "url": "https://news.yahoo.co.jp/articles/04ef7aa5118835e3d6cc57939561eb31d531ae17",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mQ3F0S3pfZXNTQWVBZWZnWjltT2F1RHVyR193TmFpbEJ6dFVFTy1OV24yY1JRaUxKS0Z6dVpGeDVRLUVzYmg3ZkJkRW9xUktXVGlDa0Z6eDJ1Tk5kYjFRT1VMWmVERzJaWWowWTRxeXJqejlaXzRod0Y2V3VYaXc?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T09:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00195305-crankinn-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "cast2"
       ],
@@ -4825,7 +5806,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4856,12 +5837,12 @@
     {
       "id": "274ef5c71a3d",
       "title": "声優 Lynnさんと学ぶ「声優体験ワークショップ」新潟市で開催！",
-      "url": "https://www.niigata-nippo.co.jp/articles/-/953952",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZTkxJRDY1VC11U2FfSEZKM1hlSDM4VllmZHRYUElseUFmZC1HRVNfc3NSR19XSHFoWC0xWGE1YldXLTNUSnQzcTgtcGFOOW9MaDA1S0p5Y0t1djFwUEE?oc=5",
       "host": "niigata-nippo.co.jp",
       "source": "新潟日報",
       "summary": "",
       "publishedAt": "2026-12-02T08:25:00.000Z",
-      "image": "https://niigata-nippo.ismcdn.jp/mwimgs/d/5/1200m/img_d5ec1a165d3391b317208e870e7c28841521291.png?rd=202611051124",
+      "image": "",
       "categories": [
         "cast2"
       ],
@@ -4870,7 +5851,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4939,6 +5920,30 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "1ca441474102",
+      "title": "muque×Eveがコラボ、アニメ『マリッジトキシン』第2期OP主題歌で",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpdkp4OXktY2ZnNzFVYk5rYi1XVlNhY0dvekxkQXRfajNvNWpGalR3eV9xSzFsQUFiZ3dXSDhTQXJWMmlnaTY1bjdhVGZPQWlicXN5akpxZDl1OTZWZ3lxV0dZUGxobkNNeFR4M0RGT2lVeGYybEhCcUxnWE0zNzg?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:20:03.000Z",
+      "image": "",
+      "categories": [
+        "music2",
+        "goods2"
+      ],
+      "series": [
+        "music",
+        "adapt",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "810056555647",
@@ -5026,6 +6031,54 @@
       "isNew": false
     },
     {
+      "id": "1c285daf29c4",
+      "title": "アニメ『マリッジトキシン』新キャラ＆主題歌公開の2期メインPVが解禁",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TbG5ONWtXSjRrQ3VHN1VQbTJnaHV0T0ttSS1TOHpTN0pZQlNCbEFUQ25QQ2J5blQ4LXVRV2V4VDJENjZaTHdiRG1DdmhBVWNGaC1GUnFCanZmdw?oc=5",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:00:00.000Z",
+      "image": "",
+      "categories": [
+        "pv",
+        "music2"
+      ],
+      "series": [
+        "movie",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "41929719325a",
+      "title": "「その者。のちに…」27年にTVアニメ化 主人公役＆OP主題歌に伊東健人 相棒の小竜役に小倉唯（映画.com）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ua1hrYlBjaml2cThhNFI3Z1JpQXhGNXR6ZUM5TEl5UlhNM1dHb0NucEY5WjFiMlQ0dWpsUWdncnpaU0otRU9LY2h2SHNxNXRuZ0JzQkhyVGg4MXVxb0tWVG1scW9oaVBFQ0xpejVKaDhWX1FLbmVwbVRNNFIwRVE?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:00:00.000Z",
+      "image": "",
+      "categories": [
+        "music2",
+        "movie2"
+      ],
+      "series": [
+        "tv",
+        "movie",
+        "music",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "5a738839aa66",
       "title": "「不器用な先輩。」アニメの配信はどこで見れる？全12話見放題のサブスクと声優も調査",
       "url": "https://animeanime.jp/article/2026/12/02/105285.html",
@@ -5072,12 +6125,12 @@
     {
       "id": "9136a98e8960",
       "title": "シナモロール＆ポムポムプリンが17LIVEでパーティー♪ コラボ「Sanrio characters Party」で期間限定アニメーションギフトが登場",
-      "url": "https://nijimen.kusuguru.co.jp/topics/674339",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FTkJma1M2Z2JZT0NYTV9ac3FFa1loLUpXNjBPcVl3V2dfaWo1TVJ5MUZZTWQtU3NKb2VKWXljREVLWHlQQWNwTDVrUkpuTmFmTkxXazc4Yw?oc=5",
       "host": "nijimen.kusuguru.co.jp",
       "source": "にじめん",
       "summary": "",
       "publishedAt": "2026-12-02T05:34:00.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/e2120b0682524854bc2d971e5ccb1b14.png",
+      "image": "",
       "categories": [
         "goods2"
       ],
@@ -5086,7 +6139,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -5114,56 +6167,33 @@
       "isNew": false
     },
     {
-      "id": "17c3beef069e",
-      "title": "「とんでもスキルで異世界放浪メシ2」アニメの配信はどこで見れる？Netflixなど見放題のサブスクと全何話かも調査",
-      "url": "https://animeanime.jp/article/2026/12/02/105282.html",
-      "host": "animeanime.jp",
-      "source": "アニメ！アニメ！",
-      "summary": "アニメ『とんでもスキルで異世界放浪メシ2』は、DMM TV、U-NEXT、Amazonプライムビデオ、Netflix、dアニメストア、Huluなどで見放題配信されています。全何話かや配信日、DMM TVがおすすめの理由、声優キャストもまとめました。",
-      "publishedAt": "2026-12-02T05:19:35.000Z",
-      "image": "https://animeanime.jp/imgs/rss/962875.jpg",
-      "categories": [
-        "cast2",
-        "onair"
-      ],
-      "series": [
-        "cast",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "134471da5f86",
       "title": "『アニメちいかわ おにぎりパクっと袋』が登場！手作りおにぎりをコンビニのように開封できる",
-      "url": "https://nijimen.kusuguru.co.jp/topics/674332",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsaHVwbGJ0REZCSTc4ejhxUS1aR20xb2h2eG10MlJ6VURldlFHSmtNQUxwZ1F6THdEMkdydjhIeVdsbHJqZEs2RFJINTRwZS14X3ZJZ2pfMA?oc=5",
       "host": "nijimen.kusuguru.co.jp",
       "source": "にじめん",
       "summary": "",
       "publishedAt": "2026-12-02T05:18:00.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/10e39091d3d54d54a853c9ae5fd2d5f1.png",
+      "image": "",
       "categories": [
         "other"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "47f4ed9d008c",
       "title": "香坂さき＞沖縄で水着に 新境地 声優グラビアの一つの到達点（MANTANWEB）",
-      "url": "https://news.yahoo.co.jp/articles/0f6bec523c989ccb32977c9dc53586e67d15d325",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45dVpza1FQR2JmYjF3SUYyMnFKN2duZzdMUWxWQ3lqYWt6T19Ca2NZNjBkNXJvZU5Ob3h4UkdvYldLcU5kNEE4ZW5iaXpZamRVOWpVelU0aEZuM3ZpSmMxbTh3MTdpaGdYakdsRldQbWc4MnV0dzlBNTZZMm1OQkE?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T05:01:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000043-mantan-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "cast2"
       ],
@@ -5172,19 +6202,68 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
+      "id": "6c2e3f11c73d",
+      "title": "muque、Eveを迎えたコラボ楽曲がTVアニメ『マリッジトキシン』第2期OP主題歌に決定 メインPV公開（CDJournal）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QQUhjd3ZSWE8yYjVGU0pMY09pRjlfa2ZVV0RBb0lPc0tMSXYxck53V2tOZVd2aUNjYWFSZWpkRGVyUEtkZS1FaThmYjRvVEh3S3NQbHE3MkcyOW5GbW1LNjlIdmgyUFU2akZOS1FFTlRDLXJnUlNIdy1EQndLclE?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:19:27.000Z",
+      "image": "",
+      "categories": [
+        "music2",
+        "pv"
+      ],
+      "series": [
+        "tv",
+        "movie",
+        "music",
+        "adapt",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "1a9e93860dec",
+      "title": "澤野弘之率いるNAQT VANE、新曲「GEL」がTVアニメ『マリッジトキシン』第2期ED主題歌に決定（CDJournal）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoLWVpUHh4bHpaZ2xHemR6aEVfU2tXVU94QWljeG8wdkxLQlRtcE04c3M0ZDBhcDl0QnBxMDRwWXBFcnN5eFdRejVyS2Ffa01rRzAxdklVaTgwMU9aV21WTldYUXNOUWNhZ2VWemR3YUM3OGR0VXNGYnFCWW9FRU0?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:19:27.000Z",
+      "image": "",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2a52f59957a2",
       "title": "劇場版が観たいアニメは？ 「着せ恋」のフィナーレから「ガンダムΖΖ」の新訳まで、多彩なリクエストが！",
-      "url": "https://animeanime.jp/article/2026/12/02/105276.html",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoM3c4Yk5mZ2pkU3Z1YV91UUk5U3YtNXVMaHdaU0tic21wR0IwckNzMmZXaHNsdHBWb08yMzZZYjI3Z0hpT29kcWdlcDRCYm9TVzV1eWFvaEVFcmI0V29CUlRB?oc=5",
       "host": "animeanime.jp",
       "source": "アニメ！アニメ！",
       "summary": "",
       "publishedAt": "2026-12-02T03:46:50.000Z",
-      "image": "https://animeanime.jp/imgs/ogp_f/961931.jpg",
+      "image": "",
       "categories": [
         "movie2"
       ],
@@ -5193,19 +6272,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "d81f1f06b971",
       "title": "人気声優・細谷佳正 リリース前の注目ゲームからの降板を発表「諸般の調整」（スポニチアネックス）",
-      "url": "https://news.yahoo.co.jp/articles/35b960aae2ff6897d76b32bf1b5ee743b85c45bb",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzUk9RYjhEUzlPWU5XTlQ1RlZtczhiTzg0VzFkdTdLbl9oVV9CbkdTV3U2YjRtR1FpbUNsd1N6UkNaRHFyNzBlRDB6eXFZczM1MEc3Q09aVjcxbFBYQkJma1NxVVJtSW1ZYnZlYllpV2lhUVV2Vk4wZFJySkZPOHM?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T03:43:41.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000209-spnannex-000-4-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "new",
         "cast2"
@@ -5215,19 +6294,90 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
+      "id": "a29bfc6be9a8",
+      "title": "【moraアニソンランキング】劇場版『まほよ』主題歌「夜と青」が首位獲得！水樹奈々「Starry Garden」が初登場3位（PHILE WEB）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3NVYydEJzbXRsdml2aG0ySEdGLUN3M2REaDZwcGFJZXpMdTYyRkdBQkNOUVVCODl1UHYtaWg3di1hUzRVeUo3SjZReDF5SVJ4MHVvLTdtaExFNDVqSldZZzFhVzlXMk9YN3dkZHNETlBaM0VuNnhfdHlHbnlncUk?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:00:00.000Z",
+      "image": "",
+      "categories": [
+        "music2",
+        "movie2"
+      ],
+      "series": [
+        "movie",
+        "music"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "83a4142880c2",
+      "title": "Eveがフィーチャリング参加、muque「ラブプロモーション(feat. Eve)」がTVアニメ\"マリッジトキシン\"第2期OP主題歌に決定",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWExoQWY3dFJqaFVYcDM2VC1lNE5FUzRGLVpvaDl2TDc3Sk5EN2lTODM4bEE1OEFWaExLZGQ4Y0NaTTdtbmx0SWNVZnVUQzNDR21hMi1mZzY0VWQzTWNwR2VpWDF2cVk2?oc=5",
+      "host": "skream.jp",
+      "source": "Skream!",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:30:00.000Z",
+      "image": "",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "ab717f96ca21",
+      "title": "澤野弘之率いるNAQT VANE、新曲「GEL」がTVアニメ\"マリッジトキシン\"第2期ED主題歌に決定。1/15配信リリース",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YYXVhQW1KekVWSXVjdkRWRGlQdkZzRzZ3OUpGbmFrVnJUMTlKTEltamtjQ3luSlZvVjlldFZuNEk0X3lOUWUxQlF5OXVqQW9FZUk1X0hjYWQ1R2V3OFhWZ1d5QWcwQlpPS3c?oc=5",
+      "host": "skream.jp",
+      "source": "Skream!",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:30:00.000Z",
+      "image": "",
+      "categories": [
+        "onair",
+        "music2"
+      ],
+      "series": [
+        "tv",
+        "music",
+        "adapt",
+        "stream"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "8e65868a65a3",
       "title": "「名探偵コナン」劇場版30弾は『ふたりの名探偵（シャーロック）』！青山剛昌描き下ろしの“コナン＆新一”ビジュ到着「新一は、蘭のハートにロックオン♡」参加型企画も！【2027年4月16日公開】（アニメ！アニメ！）",
-      "url": "https://news.yahoo.co.jp/articles/a7f43340c30799ab8edb53d301953dcb5ff7ccaf",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84SGRDMnU3WWRDSlBqVVFvR1J6LW1CbUJtdXladDRuZ2tEbG0wNjNZTkhHV1hBQkV4UUZRRDZMdWR5OWdWVEdkejBTLTJ2NDhmZFJ0ejBaeGkwZ2NUMVdPV0hnYjg3ZUItS1prLW9SRDI4LUxCYnFaWkxMaVNZdGs?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T02:05:02.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000002-anmanmv-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "movie2"
       ],
@@ -5236,19 +6386,19 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
     {
       "id": "3d720e0a7445",
       "title": "34歳声優が廃業 事務所退所し「新たな道へ進んでいきます！！」（日刊スポーツ）",
-      "url": "https://news.yahoo.co.jp/articles/e6e85866d40499d3e8846d46f64aa2aafc0b6f3c",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Sa1hTTzZDRElScGNhc2g5djBGZzVpWERGOE5FVUdIVGt0UG5XODhZZlRqWkhJMzBZdnYtejZGTWtCR2tzM3hsR0JwQVl6cGxoTm5jQWd6czM4X0JRbjNXYXZzS3dtcWR4WXgzeW1tU1dEUHVha05pcXlJVVlNeVk?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-02T01:47:46.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-42020487-nksports-000-5-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "cast2"
       ],
@@ -5257,7 +6407,29 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "b6be716a6101",
+      "title": "澤野弘之率いるNAQT VANE、“初のアニメタイアップ”『マリッジトキシン』第2期ED主題歌を担当",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ublozZjA2V0JwSldDQjdPQTVQcWxFX2JfbXhJbFJZbjRpUi12S0RkaVJWYWNkVEV5c1JMZ0xDdFQwSEU4OFNZck1tdzV5dDVMX0VYTVBVSkJTUnZWZ2tEcmZJRGRCaTRTUzJoeVZxWGEySDhFWEppLWtWSm1vTXM?oc=5",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T01:20:03.000Z",
+      "image": "",
+      "categories": [
+        "music2"
+      ],
+      "series": [
+        "music",
+        "adapt"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": true
     }
