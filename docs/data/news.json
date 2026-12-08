@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:00:21.860Z",
+  "updatedAt": "2026-12-08T18:30:23.498Z",
   "site": {
     "title": "アニメ速報",
     "tagline": "きょう放送のアニメと、アニメまわりのニュースをまとめています。",
@@ -22,12 +22,12 @@
     {
       "id": "pv",
       "label": "PV・ビジュアル",
-      "count": 56
+      "count": 57
     },
     {
       "id": "cast2",
       "label": "キャスト",
-      "count": 36
+      "count": 35
     },
     {
       "id": "music2",
@@ -64,12 +64,12 @@
     {
       "id": "tv",
       "label": "TVアニメ",
-      "count": 95
+      "count": 96
     },
     {
       "id": "movie",
       "label": "劇場版・映画",
-      "count": 85
+      "count": 86
     },
     {
       "id": "cast",
@@ -137,7 +137,7 @@
     },
     {
       "name": "電撃オンライン",
-      "count": 5
+      "count": 6
     },
     {
       "name": "ナタリー",
@@ -226,10 +226,6 @@
     {
       "name": "リアルサウンド",
       "count": 2
-    },
-    {
-      "name": "Excite エキサイト",
-      "count": 1
     },
     {
       "name": "エンタメOVO",
@@ -962,35 +958,13 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-08T17:30:22.117Z",
-    "previousCount": 219,
-    "newCount": 3
+    "previousAt": "2026-12-08T18:00:21.860Z",
+    "previousCount": 221,
+    "newCount": 2
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-08T18:30:21.860Z",
+  "nextUpdateAt": "2026-12-08T19:00:23.498Z",
   "items": [
-    {
-      "id": "692afb9ffd0a",
-      "title": "声優・梶裕貴連載エッセイ『フラクタルな日常』が12月8日（火）より「ダ・ヴィンチnote」にて開始",
-      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-08-180754-11/",
-      "host": "excite.co.jp",
-      "source": "Excite エキサイト",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:15:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
     {
       "id": "401e61cbff7d",
       "title": "ブレス OP・ED主題歌【2027年冬アニメ】",
@@ -1247,6 +1221,30 @@
       "isNew": false
     },
     {
+      "id": "b1217bfcf98d",
+      "title": "『マリッジトキシン』2期が1/5放送開始。新ビジュアル＆声優コメント公開",
+      "url": "https://dengekionline.com/article/202612/96575",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/96575/ogp_GSIV.jpg?x=1280",
+      "categories": [
+        "onair",
+        "pv"
+      ],
+      "series": [
+        "tv",
+        "movie",
+        "cast"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "f0f5e9427348",
       "title": "SPYAIR『BEST OF ANIME』スペシャルアニメーションMV公開！歴代MVをセルフオマージュ",
       "url": "https://nijimen.kusuguru.co.jp/topics/680028",
@@ -1297,27 +1295,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T11:23:44.000Z",
       "image": "https://www.nikkansports.com/entertainment/news/img/202612080001181-w1300_1.jpg",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d54ef38a2b99",
-      "title": "小野賢章＆畠中祐、『スター・ウォーズ』仮装で“裏プロフィール”丸裸 2030年には人生の大きな転機？【声優と夜あそび】",
-      "url": "https://www.sanyonews.jp/article/2016855?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-08T11:14:24.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/1/c/d/71cd3f1770678f5dfe06b056333ff0ba_1.jpg",
       "categories": [
         "cast2"
       ],
@@ -1411,26 +1388,25 @@
       "isNew": false
     },
     {
-      "id": "42e656bf2772",
-      "title": "『VIVANT』「1分まとめアニメ」公開で反響続々「かわいー」「アニメ化もいける口だったか」「こうみると乃木怒られてばっかやな」",
-      "url": "https://www.sanyonews.jp/article/1995385?kw",
+      "id": "4205fb7daf8a",
+      "title": "声優・矢口アサミさん死去 『たまごっち』公式が追悼・感謝つづる アニメでくちぱっち役…「心よりご冥福をお祈りいたします」",
+      "url": "https://www.sanyonews.jp/article/1996638?kw",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
       "publishedAt": "2026-12-08T11:03:45.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/2/7/d/627d4dcf14039e0645bd75713300d554_1.jpg",
+      "image": "https://static.sanyonews.jp/image/article/size1/3/4/1/e/341e8fde743a6695618b67d981d35d64_1.jpg",
       "categories": [
-        "movie2"
+        "cast2"
       ],
       "series": [
-        "movie",
-        "adapt"
+        "cast"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "e2b122f2c66a",
@@ -2787,6 +2763,29 @@
       "isNew": false
     },
     {
+      "id": "170f29c5526e",
+      "title": "アニメ『ドラゴンボール超 ビルス』第9話のあらすじ公開！ フリーザは部下たちをも吹き⾶ばす圧倒的なパワーを解放して…",
+      "url": "https://eeo.today/media/2026/12/08/419810/",
+      "host": "eeo.today",
+      "source": "eeo",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:31:13.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/DBSBE_09_01.jpg",
+      "categories": [
+        "onair",
+        "movie2"
+      ],
+      "series": [
+        "tv",
+        "movie"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "02dd286a8b9a",
       "title": "TVアニメ『薬屋のひとりごと』第3期OPテーマのアニメMVが公開！ 猫猫と壬氏の少しずつ変化していく関係性などが描かれたエモーショナルな映像に",
       "url": "https://eeo.today/media/2026/12/08/419703/",
@@ -2804,29 +2803,6 @@
         "movie",
         "music",
         "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "170f29c5526e",
-      "title": "アニメ『ドラゴンボール超 ビルス』第9話のあらすじ公開！ フリーザは部下たちをも吹き⾶ばす圧倒的なパワーを解放して…",
-      "url": "https://eeo.today/media/2026/12/08/419810/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-08T08:31:13.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/DBSBE_09_01.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -4593,7 +4569,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "393d86161489",
@@ -4705,7 +4681,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16a4dbe04561",
@@ -4749,7 +4725,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e25f2fc53c6d",
@@ -4830,6 +4806,28 @@
       ],
       "series": [
         "cast"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "42e656bf2772",
+      "title": "『VIVANT』「1分まとめアニメ」公開で反響続々「かわいー」「アニメ化もいける口だったか」「こうみると乃木怒られてばっかやな」",
+      "url": "https://www.sanyonews.jp/article/1995385?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-07T18:56:15.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/6/2/7/d/627d4dcf14039e0645bd75713300d554_1.jpg",
+      "categories": [
+        "movie2"
+      ],
+      "series": [
+        "movie",
+        "adapt"
       ],
       "isOfficial": false,
       "isPR": false,
