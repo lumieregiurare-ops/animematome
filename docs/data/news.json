@@ -1,474 +1,154 @@
 {
-  "updatedAt": "2026-12-28T12:10:45.200Z",
+  "updatedAt": "2026-12-28T22:28:41.212Z",
   "site": {
     "title": "アニメ速報",
     "tagline": "きょう放送のアニメと、アニメまわりのニュースをまとめています。",
     "url": "https://animematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 239,
-  "todayCount": 140,
+  "total": 52,
+  "todayCount": 0,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 78
+      "count": 16
     },
     {
       "id": "onair",
       "label": "放送・配信",
-      "count": 97
+      "count": 23
     },
     {
       "id": "pv",
       "label": "PV・ビジュアル",
-      "count": 37
+      "count": 13
     },
     {
       "id": "cast2",
       "label": "キャスト",
-      "count": 43
+      "count": 10
     },
     {
       "id": "music2",
       "label": "音楽",
-      "count": 19
+      "count": 3
     },
     {
       "id": "movie2",
       "label": "劇場版",
-      "count": 56
+      "count": 11
     },
     {
       "id": "goods2",
       "label": "グッズ・イベント",
-      "count": 14
+      "count": 5
     },
     {
       "id": "manga",
       "label": "原作・漫画",
-      "count": 15
+      "count": 3
     },
     {
       "id": "biz2",
       "label": "業界・記録",
-      "count": 4
+      "count": 0
     },
     {
       "id": "other",
       "label": "その他",
-      "count": 19
+      "count": 2
     }
   ],
   "series": [
     {
       "id": "tv",
       "label": "TVアニメ",
-      "count": 100
+      "count": 19
     },
     {
       "id": "movie",
       "label": "劇場版・映画",
-      "count": 94
+      "count": 26
     },
     {
       "id": "cast",
       "label": "声優・キャスト",
-      "count": 56
+      "count": 13
     },
     {
       "id": "music",
       "label": "主題歌・音楽",
-      "count": 28
+      "count": 5
     },
     {
       "id": "adapt",
       "label": "アニメ化・続編",
-      "count": 54
+      "count": 7
     },
     {
       "id": "goods",
       "label": "グッズ・イベント",
-      "count": 21
+      "count": 8
     },
     {
       "id": "stream",
       "label": "配信",
-      "count": 40
+      "count": 14
     }
   ],
   "weapons": [],
   "sources": [
     {
-      "name": "山陽新聞",
-      "count": 33
-    },
-    {
-      "name": "Yahoo!ニュース",
-      "count": 31
-    },
-    {
       "name": "アニメ！アニメ！",
-      "count": 26
+      "count": 27
     },
     {
       "name": "電ファミニコゲーマー",
-      "count": 21
-    },
-    {
-      "name": "アットエス",
-      "count": 15
-    },
-    {
-      "name": "eeo",
-      "count": 9
-    },
-    {
-      "name": "にじめん",
-      "count": 9
-    },
-    {
-      "name": "オリコンニュース",
-      "count": 7
-    },
-    {
-      "name": "ナタリー",
-      "count": 7
+      "count": 19
     },
     {
       "name": "インサイド",
       "count": 5
     },
     {
-      "name": "ABEMA TIMES",
-      "count": 4
-    },
-    {
-      "name": "アニメハック",
-      "count": 4
-    },
-    {
-      "name": "TRILL",
-      "count": 4
-    },
-    {
-      "name": "ファミ通",
-      "count": 3
-    },
-    {
-      "name": "WEBザテレビジョン",
-      "count": 3
-    },
-    {
-      "name": "MANTAN WEB",
-      "count": 3
-    },
-    {
-      "name": "PONY CANYON NEWS",
-      "count": 3
-    },
-    {
-      "name": "ファッションプレス",
-      "count": 3
-    },
-    {
-      "name": "激ロック",
-      "count": 2
-    },
-    {
-      "name": "リアルサウンド",
-      "count": 2
-    },
-    {
-      "name": "uzurea.net",
-      "count": 2
-    },
-    {
-      "name": "TVer",
-      "count": 2
-    },
-    {
-      "name": "PASH! PLUS",
-      "count": 2
-    },
-    {
-      "name": "AppBank",
-      "count": 2
-    },
-    {
-      "name": "BARKS",
-      "count": 1
-    },
-    {
-      "name": "エンタメ特化型情報メディア スパイス",
-      "count": 1
-    },
-    {
-      "name": "MOVIE WALKER PRESS",
-      "count": 1
-    },
-    {
-      "name": "NHK",
-      "count": 1
-    },
-    {
-      "name": "avex.jp",
-      "count": 1
-    },
-    {
-      "name": "USENの音楽情報サイト",
-      "count": 1
-    },
-    {
-      "name": "ウォーカープラス",
-      "count": 1
-    },
-    {
-      "name": "au Webポータル",
-      "count": 1
-    },
-    {
-      "name": "電撃オンライン",
-      "count": 1
-    },
-    {
-      "name": "PR TIMES",
-      "count": 1
-    },
-    {
-      "name": "SmartNews",
-      "count": 1
-    },
-    {
-      "name": "TBS NEWS DIG",
-      "count": 1
-    },
-    {
-      "name": "KING RECORDS TODAY",
-      "count": 1
-    },
-    {
-      "name": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
-      "count": 1
-    },
-    {
-      "name": "テレ朝NEWS",
-      "count": 1
-    },
-    {
-      "name": "ゴゴ通信",
-      "count": 1
-    },
-    {
-      "name": "Dellows News",
-      "count": 1
-    },
-    {
-      "name": "Lemino",
-      "count": 1
-    },
-    {
-      "name": "ニコニコニュース",
-      "count": 1
-    },
-    {
-      "name": "AGARA 紀伊民報",
-      "count": 1
-    },
-    {
-      "name": "www.tv-tokyo.co.jp",
-      "count": 1
-    },
-    {
-      "name": "CINEMAS＋ -",
-      "count": 1
-    },
-    {
-      "name": "https://mediadogs.jp/",
-      "count": 1
-    },
-    {
-      "name": "オタク総研",
-      "count": 1
-    },
-    {
-      "name": "TOKYO FM",
-      "count": 1
-    },
-    {
-      "name": "Goal.com",
-      "count": 1
-    },
-    {
-      "name": "映画.com",
-      "count": 1
-    },
-    {
-      "name": "Brand New Creativity",
-      "count": 1
-    },
-    {
-      "name": "はてなブログ",
-      "count": 1
-    },
-    {
-      "name": "玩具人 TOY PEOPLE",
-      "count": 1
-    },
-    {
-      "name": "日刊エンタメクリップ",
-      "count": 1
-    },
-    {
-      "name": "ライブドアニュース",
-      "count": 1
-    },
-    {
-      "name": "クランクイン！",
-      "count": 1
-    },
-    {
-      "name": "Howl.link",
-      "count": 1
-    },
-    {
-      "name": "4Gamer.net",
-      "count": 1
-    },
-    {
-      "name": "KAI-YOU",
-      "count": 1
-    },
-    {
-      "name": "マイナビニュース",
+      "name": "電撃ホビーウェブ",
       "count": 1
     }
   ],
   "topics": [
     {
-      "id": "ed4eae050ecd",
-      "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
-      "summary": "TVアニメ『機動戦士ガンダムRG XARX-ZERO（アレックスゼロ）』が2027年4月より、フジテレビにて放送されることがわかった。これにあわせてキャスト情報も公開。中村悠一、佐倉綾音、石川由依の出演が明らかになった。",
-      "url": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "image": "https://animeanime.jp/imgs/rss/973890.jpg",
+      "id": "fafca1b56766",
+      "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
+      "summary": "円谷プロダクションは、完全新作アニメーションプロジェクト「NEXT GRIDMAN PROJECT」の制作決定を発表した。コンセプトビジュアルを用いた制作決定PVが配信され、前作『GRIDMAN UNIVERSE』シリーズの雨宮哲監督による応援コメントも公開された。",
+      "url": "https://animeanime.jp/article/2026/12/28/106044.html",
+      "image": "https://animeanime.jp/imgs/rss/973900.jpg",
       "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-26T13:30:03.000Z",
-      "sourceCount": 7,
-      "articleCount": 9,
+      "publishedAt": "2026-12-28T12:37:38.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
       "categories": [
-        "onair",
-        "cast2"
+        "new",
+        "pv"
       ],
       "keywords": [
-        "ガンダム",
-        "新作",
-        "xarx-zero"
+        "next",
+        "gridman",
+        "project"
       ],
       "articles": [
         {
-          "title": "フジで27年ぶりガンダム新作アニメ放送 『RG XARX-ZERO』が来年4月からスタート…中村悠一らの出演決定（ENCOUNT）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96dFFLdXZWMk5LRGxqTTM5bGowNFZMOEhfTjZ5VzA4TXc2RUx3VWlkOThESnpYeThSc2JXMmVhbEEzcXl0b3FURTd3M29Pd2Utb1JVZkZRYkxMTUpjUkNzOTJXOXFicDI1aklkOE9JVHpyUnloWFNaMi04WlVwSzg?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "機動戦士ガンダムRG XARX-ZERO＞ガンダム新作テレビアニメ 27年ぶりフジテレビ放送 2027年4月スタート 中村悠一、佐倉綾音、石川由依出演（MANTANWEB）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kZ1VVWEE4YnRzU0Q5c0hXTlZjbHhQYTYtRUtaeUdKRUc0UHJvSXdWaExDbndPTDJaaDZtNlA5QkFtYnAtd0FBWXNzc0F0WGZVUlk1SXd1OE16Ym9GTlpiNmt6SVNPVFRCVU5FRTNTM2ZwY2dyYnNpbjNZSHQwWmc?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "フジで27年ぶり「ガンダム」シリーズTVアニメ放送 完全新作『機動戦士ガンダムRG XARX-ZERO』来年4月放送開始",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tYnRjWVdVSWd5NTVFYms5bUY2ckxyMEcwNXc3QV90d2lrcTNrVnBzSkk1Mk96a1JoQnMzeng0dVhEaHhhWEVTT3AyTTh2eFRFbVFJTFFrbC1SaUtpOXpSYmRlQkRQVG1KdC1zYkYzbEVJeV81LTFFbG5xU3Bjc2s?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ガンダム』新作、フジで27年ぶり放送 『ガンダムRG XARX-ZERO』来年4月放送開始で映像公開",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vV2Z2bVBRQ3BTTzAtTEJmMm13VXMxc1p4Y0NaYU9vM2NKN3VqVzFWdXJ3eWM5bDJ3NlB4QVB2MDhLNVR3VmthOGNGUkxTQXBYNmtNd1RB?oc=5",
-          "source": "オリコンニュース",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "TVアニメ「機動戦士ガンダムRG XARX-ZERO」，2027年4月放送開始。新作ゲーム「GUNDAM ROGUE ORBIT」と世界観を共有する“RGプロジェクト”の一環",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WTB0cS1fdWF1SFhjYm9ONlh5cXFwSlc1ZVE0ZUxRMXNfR3A2MGE1S2VoSi1lVFEwbkViSk53Q2FubDZjWkNicWtETUhsZzRjMnhIMmtReC03a1d6eEtmNEJJUQ?oc=5",
-          "source": "4Gamer.net",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ガンダム完全新作、フジテレビで27年ぶり放送へ 神山健治×円城塔『アレックスゼロ』 - KAI-YOU",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuclV6ZjRMaGotNUg2Y18yX3RvOHdicURxZ2s3YURQZXVMVDlnX2xUbThPREdfVkcyS24wWXg3VkpkN2tmamhtbw?oc=5",
-          "source": "KAI-YOU",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ガンダム新作『RG XARX-ZERO』2027年4月フジテレビで放送決定 - 中村悠一、佐倉綾音、石川由依が出演",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QdmpXWHVfYjQ2eUl2MVZJeFNoemNrdUV3M2d5d3dBQXRIMi1haVl2OTVGRW4tUVZzblBtd0lmSWRsM0llM3pGUWF2UzVTcDc4RWZfTWVjVGdqWk5M?oc=5",
-          "source": "マイナビニュース",
-          "publishedAt": "2026-12-26T13:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『機動戦士ガンダムRG XARX-ZERO』が、2027年4月に「フジテレビ」系全国ネットで放送開始。新たなキャラクターやメカ、キャスト情報、最新映像を収録したPV第2弾が一挙解禁",
-          "url": "https://news.denfaminicogamer.jp/news/2612262r",
+          "title": "『グリッドマン』シリーズの完全新作アニメプロジェクト「NEXT_GRIDMAN PROJECT」発表！",
+          "url": "https://news.denfaminicogamer.jp/news/261228w",
           "source": "電ファミニコゲーマー",
-          "publishedAt": "2026-12-26T11:24:21.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "db3b69497d69",
-      "title": "TVアニメ『ルリドラゴン』2027年秋に放送決定！ティザーPV第1弾が公開。主人公「青木ルリ」役は小見川千明さん、監督はアニメ『ツルネ』シリーズの山村卓也氏に",
-      "summary": "監督：山村卓也 シリーズ構成・脚本：樋口七海 キャラクターデザイン・総作画監督：門脇未来 音楽：Tomggg アニメ制作：京都アニメーション",
-      "url": "https://news.denfaminicogamer.jp/news/261228r",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/e50a0a9a41d1739e4bccbf9f73b734bb-724x1024.jpg",
-      "leadSource": "電ファミニコゲーマー",
-      "publishedAt": "2026-12-28T11:07:17.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "keywords": [
-        "ルリドラゴン",
-        "年秋",
-        "小見川千明"
-      ],
-      "articles": [
-        {
-          "title": "TVアニメ『ルリドラゴン』2027年秋に全国ネット放送 主人公・青木ルリ役は小見川千明",
-          "url": "https://www.at-s.com/media/articles/anime/ruri-dragon-tv-anime-2027-autumn/",
-          "source": "アットエス",
-          "publishedAt": "2026-12-28T11:07:17.000Z",
+          "publishedAt": "2026-12-28T12:37:38.000Z",
           "isPR": false
         },
         {
-          "title": "『ルリドラゴン』2027年秋放送でティザー公開 主人公・青木ルリ役は小見川千明",
-          "url": "https://www.oricon.co.jp/news/2503093/photo/8/",
-          "source": "オリコンニュース",
-          "publishedAt": "2026-12-28T10:49:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "京アニ制作のTVアニメ「ルリドラゴン」2027年秋に放送 ルリ役は小見川千明が続投（動画あり / コメントあり）",
-          "url": "https://natalie.mu/comic/news/705340",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-28T10:44:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "アニメ『ルリドラゴン』主人公ルリ役は小見川千明。ボイコミ版と同じくアニメも担当。2027年秋に放送",
-          "url": "https://www.famitsu.com/article/202612/98815",
-          "source": "ファミ通",
-          "publishedAt": "2026-12-28T10:22:00.000Z",
+          "title": "今度の主役は女の子？グリッドマンシリーズ完全新作アニメーション「NEXT GRIDMAN PROJECT」が始動！コンセプトビジュアルとPVが公開、雨宮哲さんからの応援コメントも！",
+          "url": "https://hobby.dengeki.com/news/3282401/",
+          "source": "電撃ホビーウェブ",
+          "publishedAt": "2026-12-28T12:30:00.000Z",
           "isPR": false
         }
       ]
@@ -481,151 +161,51 @@
       "image": "https://animeanime.jp/imgs/rss/974207.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-28T09:30:03.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
+      "sourceCount": 2,
+      "articleCount": 2,
       "categories": [
         "new",
         "pv"
       ],
       "keywords": [
-        "制作決定",
         "TVアニメ",
-        "season3"
+        "制作決定"
       ],
       "articles": [
-        {
-          "title": "TVアニメ『アオのハコ』Season3制作決定！PV＆ビジュアル解禁、新キャストに小林裕介・小原好美",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TSEliV3d4QXNaTTJFQXplTkFLRmg4NXVpaGtUZXk2UmE2TkdEanhTTW1GUUJUeGhmWktQX3dMMGVGbXVGbzN5N1dB?oc=5",
-          "source": "ゴゴ通信",
-          "publishedAt": "2026-12-28T02:05:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "TVアニメ『アオのハコ』Season3制作決定！新一年生役に小林裕介＆小原好美",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tNGIzeTBST043RzR3aFUzYVZ1bkYzWXl4d0xqWVlYODY3TUNZSkh3Zk1yLUZOSWV6NFptQWxJUzJlVDEyYUk3OGk0TVpuWDVaUGdCeGl0bFZDaW82UWRsbWtMeXZ0Z25vOHh4Qk5NdnJsVGkyQWtQUUpQdw?oc=5",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-12-28T00:18:21.000Z",
-          "isPR": false
-        },
         {
           "title": "TVアニメ『アオのハコ』シーズン3が制作決定！キャラデザ・総作画監督の谷野美穂氏による描き下ろしビジュアルを使用したPVが公開",
           "url": "https://news.denfaminicogamer.jp/news/261227j",
           "source": "電ファミニコゲーマー",
           "publishedAt": "2026-12-27T13:21:16.000Z",
           "isPR": false
-        },
-        {
-          "title": "「アオのハコ」Season3制作決定 新キャストに小林裕介＆小原好美（動画あり / コメントあり）",
-          "url": "https://natalie.mu/comic/news/705122",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-27T08:00:00.000Z",
-          "isPR": false
         }
       ]
     },
     {
-      "id": "6e342ce0761b",
-      "title": "高山みなみ＆山口勝平が劇場版「名探偵コナン」5作を選出！「天国へのカウントダウン」などTOHOシネマズで期間限定上映♪",
-      "summary": "劇場版『名探偵コナン』の30周年記念作品となる『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。このたび本作と、同じく2027年に30周年を迎えるTOHOシネマズとのコラボ企画として「名探偵コナン×TOHOシネマズ30周年記念 スペシャル・セレクション上映」が実施されることがわかっ…",
-      "url": "https://animeanime.jp/article/2026/12/28/106025.html",
-      "image": "https://animeanime.jp/imgs/rss/974203.jpg",
+      "id": "ed4eae050ecd",
+      "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
+      "summary": "TVアニメ『機動戦士ガンダムRG XARX-ZERO（アレックスゼロ）』が2027年4月より、フジテレビにて放送されることがわかった。これにあわせてキャスト情報も公開。中村悠一、佐倉綾音、石川由依の出演が明らかになった。",
+      "url": "https://animeanime.jp/article/2026/12/26/105997.html",
+      "image": "https://animeanime.jp/imgs/rss/973890.jpg",
       "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-28T07:45:03.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
+      "publishedAt": "2026-12-26T13:30:03.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
       "categories": [
-        "movie2",
-        "goods2"
+        "onair",
+        "cast2"
       ],
       "keywords": [
-        "劇場版",
-        "コナン",
-        "名探偵"
+        "ガンダム",
+        "フジテレビ",
+        "キャスト"
       ],
       "articles": [
         {
-          "title": "劇場版『名探偵コナン』歴代5作品の週替わり上映『黒鉄の魚影』『天国へのカウントダウン』など",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yXzJVVC1zYURSYXY2X25hZGJXd2xja1dWend0U2J2VkxzbXAyQVp0dDBPTmhhcTJaSjg4WW9zTGM5WXFqNTZ3V19JcEo1LVZNNy1J?oc=5",
-          "source": "ファッションプレス",
-          "publishedAt": "2026-12-28T02:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "劇場版『名探偵コナン』5作品がTOHOシネマズで週替わり上映 高山みなみ＆山口勝平が選出",
-          "url": "https://realsound.jp/movie/2026/12/post-2630326.html",
-          "source": "リアルサウンド",
-          "publishedAt": "2026-12-28T01:30:58.000Z",
-          "isPR": false
-        },
-        {
-          "title": "劇場版『名探偵コナン』30周年記念、過去5作品を劇場上映 高山みなみ＆山口勝平が思い出深い作品をセレクト",
-          "url": "https://www.agara.co.jp/article/732505?top",
-          "source": "AGARA 紀伊民報",
-          "publishedAt": "2026-12-27T23:49:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "劇場版『名探偵コナン ハイウェイの堕天使』、「週間映像」で2冠【オリコンランキング】",
-          "url": "https://www.sanyonews.jp/article/2031402",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-27T17:04:02.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "1e612027bba8",
-      "title": "【週末アニメ映画ランキング】「劇場版 薬屋のひとりごと」3位 累計動員191万人、興収28億円 : ニュース",
-      "summary": "",
-      "url": "https://anime.eiga.com/news/column/eiga_ranking/128239/",
-      "image": "https://media.eiga.com/images/anime/news/128239/photo/d1d354489f816fe1/640.jpg",
-      "leadSource": "アニメハック",
-      "publishedAt": "2026-12-28T10:30:00.000Z",
-      "sourceCount": 4,
-      "articleCount": 6,
-      "categories": [
-        "movie2",
-        "biz2"
-      ],
-      "keywords": [
-        "劇場版",
-        "薬屋",
-        "億円"
-      ],
-      "articles": [
-        {
-          "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：興収28億円突破 191万人動員の大ヒット",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2azhPUk5fOTJvVmRhYkZaZ2paLXUyX0NQaVRKdE5oX1NhWTJYTC1aN1V4LU8zMXRqWmpPZnk2UE5wTk9vSEppVDdKc0dfNzZIR3lSMVIzZUdMMHhLbXZ4M3hIVVFtUUxrSlNJ?oc=5",
-          "source": "MANTAN WEB",
-          "publishedAt": "2026-12-28T07:10:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『薬屋のひとりごと』劇場版の小説が発売直後に重版決定 映画は10日間で興行収入21億円突破の大ヒット",
-          "url": "https://www.sanyonews.jp/article/2044823",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-28T06:08:08.000Z",
-          "isPR": false
-        },
-        {
-          "title": "劇場版『薬屋のひとりごと』入場者特典は原作者書き下ろし小説 猫猫＆壬氏の“その後”描く",
-          "url": "https://www.sanyonews.jp/article/2009127?kw",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-27T23:38:19.000Z",
-          "isPR": false
-        },
-        {
-          "title": "＜アニメ1週間＞ガンダム新作テレビアニメは27年ぶりフジテレビ放送 「劇場版 薬屋のひとりごと」興収21.4億円突破",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEx0T0NLNHBaRk9NOFp0dDJPMVVqY2hIQkJ5blhsZWdDRkNqREFNQXZJZWRha3p3WXV1RFFXWV9WYVBlNFJ6WW1Fci1NQlFlOWU2bGpaNV94WlFObmhOWVM3eFdBMTRRY0lLUXNoYjBRMVl0b3ZZWFVlWTVxcmQtNVBWclZRblBlNkNpNHVB?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-27T10:05:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "アニメ1週間：ガンダム新作テレビアニメは27年ぶりフジテレビ放送 「劇場版 薬屋のひとりごと」興収21.4億円突破",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY3c4d0FvRzRfMEpPQzJLNVhvaDMwNUlYQXVEc3BRcUxJUGdCMlNBVWFCdkFZU0lOM3E4NHBLT01wZ1pHOVZzbWhaOGpYeFlSUFV0eFBLZ2FMMGtmVjd1TUhwRnB2SlcwR3Mw?oc=5",
-          "source": "MANTAN WEB",
-          "publishedAt": "2026-12-27T10:01:00.000Z",
+          "title": "『機動戦士ガンダムRG XARX-ZERO』が、2027年4月に「フジテレビ」系全国ネットで放送開始。新たなキャラクターやメカ、キャスト情報、最新映像を収録したPV第2弾が一挙解禁",
+          "url": "https://news.denfaminicogamer.jp/news/2612262r",
+          "source": "電ファミニコゲーマー",
+          "publishedAt": "2026-12-26T11:24:21.000Z",
           "isPR": false
         }
       ]
@@ -638,335 +218,70 @@
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/3bb0277835388f52dc8c868269b92093-1024x576.jpg",
       "leadSource": "電ファミニコゲーマー",
       "publishedAt": "2026-12-26T13:00:23.000Z",
-      "sourceCount": 4,
-      "articleCount": 5,
+      "sourceCount": 2,
+      "articleCount": 2,
       "categories": [
         "goods2",
         "pv"
       ],
       "keywords": [
-        "ライブ",
-        "大新情報",
-        "開催"
+        "リアルライブ",
+        "ライブ"
       ],
       "articles": [
-        {
-          "title": "「超かぐや姫！」Kアリーナで2DAYSライブ開催、スピンオフのアニメ化など5大新情報（映画ナタリー）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84WGV0ZzE1TF9yd0JUR29KeHZPTzM2Z2JjZ3E3Uk5WZDVFRGdaX0daZmFQSzZUaUZqYWtEX004RzFma01TRXE4c0RHSklCMGE5WlM4ZU5nSXE3Z2VUNlNpSmR3WjhXTVJJaTlpWWN1VjBmcVkxeGxIZ1RtN2x5ODg?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-26T13:00:11.000Z",
-          "isPR": false
-        },
         {
           "title": "「超かぐや姫！」リアルライブ開催決定！Kアリーナ横浜で2DAYS 「超かぐやメシ！」もアニメ化",
           "url": "https://animeanime.jp/article/2026/12/26/105996.html",
           "source": "アニメ！アニメ！",
           "publishedAt": "2026-12-26T13:00:03.000Z",
           "isPR": false
-        },
-        {
-          "title": "「超かぐや姫！」スピンオフ漫画「超かぐやメシ！」アニメ化決定 2DAYSライブや展示会の開催も発表",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxandTbXkzcHdXTEZ5LThGSFhWNC1SUDctTjRNOElfSmFudmNKdW9YWWJSQ3RIZnh4TmdQcXFDZFJPRUIzaGNVR2Q5QQ?oc=5",
-          "source": "アニメハック",
-          "publishedAt": "2026-12-26T13:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『超かぐやメシ！』アニメ化といった特大情報が一挙に解禁、2027年以降に展開する『超かぐや姫！』5大新情報まとめ",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTDNHdlcwNExfMjNXWVlOazNBakhsbmdvZFFxbU5ZOFAtNy1QXzFZSmhieVJTd3R0Q0ttMTZDT3A5dXh2VkxEWEs5WDRtcHBlUTdiem51RVY3dw?oc=5",
-          "source": "電ファミニコゲーマー",
-          "publishedAt": "2026-12-26T13:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "bec3526d6459",
-      "title": "『超かぐやメシ！』のアニメ化が決定！ かぐやたちが映画の10年後を舞台に美味しいものを食べまくるグルメコメディが早くも映像化",
-      "summary": "",
-      "url": "https://eeo.today/media/2026/12/28/425774/",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1228kaguya2.jpg",
-      "leadSource": "eeo",
-      "publishedAt": "2026-12-28T09:00:55.000Z",
-      "sourceCount": 4,
-      "articleCount": 4,
-      "categories": [
-        "pv",
-        "movie2"
-      ],
-      "keywords": [
-        "年後",
-        "化決定",
-        "グルメコメディ"
-      ],
-      "articles": [
-        {
-          "title": "Netflix映画『超かぐや姫！』公式スピンオフ『超かぐやメシ！』がアニメ化決定 映画の10年後を描くグルメコメディ",
-          "url": "https://uzurea.net/cho-kaguya-meshi-anime-announced/",
-          "source": "uzurea.net",
-          "publishedAt": "2026-12-27T21:55:14.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ぼくの好きな人が好きな人』アニメ化決定 お祝いイラスト公開",
-          "url": "https://www.sanyonews.jp/article/1979350?rct",
-          "source": "山陽新聞",
-          "publishedAt": "2026-12-27T17:32:07.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『超かぐやメシ！』アニメ化決定、『超かぐや姫！』の10年後を描く公式スピンオフ",
-          "url": "https://www.appbank.net/2026/12/27/entertainment/anime/3217384.php",
-          "source": "AppBank",
-          "publishedAt": "2026-12-27T12:10:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "5cad3e13db9b",
-      "title": "『ブラッククローバー』Final Season制作決定！和装のアスタが「日ノ国」に佇むティザービジュアル解禁",
-      "summary": "",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693328",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MATHEBYN3JKZF5ETSHDF8HHG.png",
-      "leadSource": "にじめん",
-      "publishedAt": "2026-12-27T01:23:39.000Z",
-      "sourceCount": 4,
-      "articleCount": 4,
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "keywords": [
-        "制作決定",
-        "final",
-        "season"
-      ],
-      "articles": [
-        {
-          "title": "アニメ『ブラッククローバー』Final Season制作決定！ 最強の魔法帝との最終決戦へ",
-          "url": "https://www.toy-people.com/jp/?p",
-          "source": "玩具人 TOY PEOPLE",
-          "publishedAt": "2026-12-26T23:21:30.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ブラクロ】アニメ『ブラッククローバー』Final Season制作決定！ キャスト9名の直筆コメントとED主題歌＆感動名場面で彩るスペシャルサンクスムービーも公開",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yX0M2cXRHQmhGQVN3cGpiMXB6X1hFUFZrNmJnb3RlaVluVXJienYzMkFSa01keHNRVXJ6aU5YVWZTN29zQ2V0SDlkZXQzdw?oc=5",
-          "source": "PASH! PLUS",
-          "publishedAt": "2026-12-26T15:04:54.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「ブラッククローバー」Final Season制作決定、スペシャルサンクスムービーも公開（コメントあり / 動画あり）",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fRGRaS2pPN0NyaVVWQXlndXFUZEdFaGwxWHBLaWZkV2NjaGxYWGhMY2tmRllsZFFjWk93c0dhTC1scDFKLVpnTEloYTE?oc=5",
-          "source": "ナタリー",
-          "publishedAt": "2026-12-26T14:50:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "afddc0bcb3ae",
-      "title": "i☆Ris、B小町、FLOWらライブに大興奮！上坂すみれ、徳井青空、関智一らトークも…ABEMA「日本アニメトレンド大賞」【レポ】",
-      "summary": "国内最大級のアニメアワード『日本アニメトレンド大賞2026』が、新しい未来のテレビ「ABEMA」の「アニメSPECIALチャンネル」にて2026年12月26日19時より無料で生放送された。",
-      "url": "https://animeanime.jp/article/2026/12/28/106040.html",
-      "image": "https://animeanime.jp/imgs/rss/974289.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-28T10:45:03.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
-      "categories": [
-        "onair",
-        "music2"
-      ],
-      "keywords": [
-        "アニメトレンド",
-        "日本",
-        "大賞"
-      ],
-      "articles": [
-        {
-          "title": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
-          "url": "https://animeanime.jp/article/2026/12/28/106030.html",
-          "source": "アニメ！アニメ！",
-          "publishedAt": "2026-12-28T08:45:03.000Z",
-          "isPR": false
-        },
-        {
-          "title": "日本アニメトレンド大賞2026開催！2026年最も輝いたアニメは…",
-          "url": "https://article.auone.jp/fabce1e9-31a5-4700-b82a-3cfdbe47f235",
-          "source": "au Webポータル",
-          "publishedAt": "2026-12-28T06:27:29.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『日本アニメトレンド大賞2026』上坂すみれが恋人にしたいキャラ告白「この人の人生を見たい」",
-          "url": "https://www.at-s.com/media/articles/anime/nihon-anime-trend-awards-2026-sumire-uesaka/",
-          "source": "アットエス",
-          "publishedAt": "2026-12-27T03:57:50.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "57fcd337fc68",
-      "title": "アニメ「カリスマ」放送当日に声優全員集合!! メインPVやYouTube生配信情報お披露目☆",
-      "summary": "TVアニメ『カリスマ』より、メインPVが公開。配信情報や、U-NEXTでの先行配信企画、放送当日の生配信情報も明らかになった。",
-      "url": "https://animeanime.jp/article/2026/12/28/106035.html",
-      "image": "https://animeanime.jp/imgs/rss/974202.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-28T10:50:25.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "onair",
-        "pv"
-      ],
-      "keywords": [
-        "カリスマ",
-        "メイン",
-        "声優"
-      ],
-      "articles": [
-        {
-          "title": "TVアニメ『カリスマ』メインPV公開！放送当日の1月7日は声優7人が全員集合する生配信も",
-          "url": "https://nijimen.kusuguru.co.jp/articles/693418",
-          "source": "にじめん",
-          "publishedAt": "2026-12-28T10:50:25.000Z",
-          "isPR": false
-        },
-        {
-          "title": "TVアニメ『カリスマ』1月7日放送開始、メインPV公開＆声優陣による生配信も決定",
-          "url": "https://news.kingrecords.co.jp/2026/12/62049/",
-          "source": "KING RECORDS TODAY",
-          "publishedAt": "2026-12-28T03:01:39.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "cd4431785bc3",
-      "title": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─ 先行カット公開",
-      "summary": "冬アニメ『スピリットサークル』より、2026年12月27日（日）から年末3時間スペシャルとして一挙放送される初回（第1話～第7話）のあらすじと先行場面カットが公開された。",
-      "url": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "image": "https://animeanime.jp/imgs/rss/972566.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-28T06:45:35.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "keywords": [
-        "出会",
-        "カット",
-        "先行"
-      ],
-      "articles": [
-        {
-          "title": "TVアニメ「赤ずきん、旅の途中で死体と出会う。」、第1話「ガラスの靴はひみつ」あらすじ・先行カット公開！",
-          "url": "https://news.ponycanyon.co.jp/2026/12/129433",
-          "source": "PONY CANYON NEWS",
-          "publishedAt": "2026-12-28T06:45:35.000Z",
-          "isPR": false
-        },
-        {
-          "title": "2026年、出会えてよかった“神アニメ”4選！ 「終わってほしくない」と本気で思った作品たち",
-          "url": "https://www.crank-in.net/video/column/196762/1",
-          "source": "クランクイン！",
-          "publishedAt": "2026-12-26T22:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "9ec42748bcc3",
-      "title": "「アイマス」「ウマ娘」声優・青木瑠璃子が結婚を報告！ 三宅麻理恵、中島由貴ら声優仲間からも祝福の声続々♪",
-      "summary": "『アイドルマスター シンデレラガールズ』の多田李衣菜役や『ウマ娘 プリティーダービー』のエアグルーヴ役などで知られる声優・青木瑠璃子さんが、2026年12月28日に自身のXを更新。結婚したことを報告した。ファンはもちろん、声優仲間からも祝福の声が寄せられている。",
-      "url": "https://animeanime.jp/article/2026/12/28/106023.html",
-      "image": "https://animeanime.jp/imgs/rss/974284.jpg",
-      "leadSource": "アニメ！アニメ！",
-      "publishedAt": "2026-12-28T06:18:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 7,
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "keywords": [
-        "声優",
-        "青木瑠璃子",
-        "結婚"
-      ],
-      "articles": [
-        {
-          "title": "声優・青木瑠璃子、結婚を発表 『ウマ娘 プリティーダービー』『俺だけレベルアップな件』などで活躍（日テレNEWS NNN）",
-          "url": "https://news.yahoo.co.jp/articles/31cf8c6f4a78206619cff3b4e5815abeb8e9bc8b",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-28T06:18:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「100点の結婚報告でありがとう」『ウマ娘』声優・青木瑠璃子、結婚を発表！ 「模範的な業務連絡」（All About）",
-          "url": "https://news.yahoo.co.jp/articles/5e2bda2f9f9a2f84505c5a4a6b06860cbed85c38",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-28T04:15:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "アイマス声優 青木瑠璃子が結婚",
-          "url": "https://news.yahoo.co.jp/pickup/6607903",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-28T04:04:01.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「アイマス」「ウマ娘」声優・青木瑠璃子、結婚を発表「役者としてより一層精進してまいります」（モデルプレス）",
-          "url": "https://news.yahoo.co.jp/articles/40e883c85af98f40917cfcbbe989732798ad26c6",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-28T01:18:48.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「アイマス」「ウマ娘」出演の声優・青木瑠璃子、結婚を発表「役者としてより一層精進してまいります」 (モデルプレス)",
-          "url": "https://news.yahoo.co.jp/articles/40e883c85af98f40917cfcbbe989732798ad26c6/images/000",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-28T01:18:48.000Z",
-          "isPR": false
-        },
-        {
-          "title": "声優・青木瑠璃子、結婚を発表 『アイドルマスターシンデレラガールズ』『ウマ娘 プリティーダービー』など出演 (オリコン)",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3Z0enc2YXAzTEVUVmlUVFlxQTBIcy1rZHAxaHRUU2tuWkc2VTdndFQxUmRySnhWY2JOT2VFQktvOW03dmE4NjNKOGcwSlNTdWt3Mk5vVXRXUUk2N0c2RGhvdDAza3lubjRTWlQ2RVM5Yl9xbERaOC11c0FaX0hDNXZhSGJpSlFYZmd1U2Zn?oc=5",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-28T01:04:54.000Z",
-          "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-28T03:26:25.134Z",
-    "previousCount": 243,
-    "newCount": 110
+    "previousAt": "2026-12-28T12:10:45.200Z",
+    "previousCount": 239,
+    "newCount": 3
   },
   "updateGapMin": 262,
-  "nextUpdateAt": "2026-12-28T16:32:45.200Z",
+  "nextUpdateAt": "2026-12-29T02:50:41.212Z",
   "items": [
     {
-      "id": "7c6aae97feb4",
-      "title": "バンドリのアニメの見る順番と配信はどこ？MyGOの相関図",
-      "url": "https://www.at-s.com/media/articles/anime/bang-dream-junban-haishin/",
-      "host": "at-s.com",
-      "source": "アットエス",
+      "id": "cc74b496c5a6",
+      "title": "『グリッドマン』シリーズの完全新作アニメプロジェクト「NEXT_GRIDMAN PROJECT」発表！",
+      "url": "https://news.denfaminicogamer.jp/news/261228w",
+      "host": "news.denfaminicogamer.jp",
+      "source": "電ファミニコゲーマー",
       "summary": "",
-      "publishedAt": "2026-12-28T12:05:25.000Z",
-      "image": "",
+      "publishedAt": "2026-12-28T12:37:38.000Z",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaoFBGWacAA78kA-1024x576.jpg",
       "categories": [
-        "onair"
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "fafca1b56766",
+      "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
+      "url": "https://animeanime.jp/article/2026/12/28/106044.html",
+      "host": "animeanime.jp",
+      "source": "アニメ！アニメ！",
+      "summary": "円谷プロダクションは、完全新作アニメーションプロジェクト「NEXT GRIDMAN PROJECT」の制作決定を発表した。コンセプトビジュアルを用いた制作決定PVが配信され、前作『GRIDMAN UNIVERSE』シリーズの雨宮哲監督による応援コメントも公開された。",
+      "publishedAt": "2026-12-28T12:30:03.000Z",
+      "image": "https://animeanime.jp/imgs/rss/973900.jpg",
+      "categories": [
+        "new",
+        "pv"
       ],
       "series": [
+        "movie",
+        "adapt",
         "stream"
       ],
       "isOfficial": false,
@@ -976,20 +291,21 @@
       "isNew": true
     },
     {
-      "id": "8e72fc56c7f5",
-      "title": "数分間のエールをの配信はどこ？あらすじと相関図・元日の放送",
-      "url": "https://www.at-s.com/media/articles/movie/yell-for-minutes-haishin/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:50:41.000Z",
-      "image": "",
+      "id": "900f8d243bb0",
+      "title": "今度の主役は女の子？グリッドマンシリーズ完全新作アニメーション「NEXT GRIDMAN PROJECT」が始動！コンセプトビジュアルとPVが公開、雨宮哲さんからの応援コメントも！",
+      "url": "https://hobby.dengeki.com/news/3282401/",
+      "host": "hobby.dengeki.com",
+      "source": "電撃ホビーウェブ",
+      "summary": "グリッドマンシリーズの完全新作アニメーションを生み出すプロジェクト「NEXT GRIDMAN PROJECT」が始動！コンセプトビジュアルや制作決定PVなどが公開！ #GRIDMAN_UNIVERSE #グリッドマン",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "image": "https://hobby.dengeki.com/ss/hobby/2026/12/main_Qm9_1lWcoZhuoo2rj1BQtBB7oMUjvvYZ_EoZXOfXn2W8buonSSci0siZOORGapdEf-scaled-e1798178286383.jpg",
       "categories": [
-        "onair"
+        "new",
+        "pv"
       ],
       "series": [
-        "tv",
-        "stream"
+        "movie",
+        "adapt"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1016,207 +332,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c1c1d4fa1b64",
-      "title": "TVアニメ『ルリドラゴン』2027年秋に全国ネット放送 主人公・青木ルリ役は小見川千明",
-      "url": "https://www.at-s.com/media/articles/anime/ruri-dragon-tv-anime-2027-autumn/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:07:17.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b9f0c3538107",
-      "title": "TVアニメ『ゾンビのあふれた世界で俺だけが襲われない』第1話のあらすじ公開！ 雄介は、自分だけがゾンビに襲われない事実に気づき…",
-      "url": "https://eeo.today/media/2026/12/25/425042/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:02:42.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1224zonore6.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ff9e66b68454",
-      "title": "「サンリオ」シナモロールやポムポムプリンをラムネと一緒に瓶詰め♪ 新作の食玩ビーズチャーム登場（アニメ！アニメ！）",
-      "url": "https://news.yahoo.co.jp/articles/2d6557d6b4db099186e814310f7712ede9d37c2a",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:00:03.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000026-anmanmv-000-1-view.jpg?exp=10800",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "99c7797f20c2",
-      "title": "映画『超かぐや姫！』の続編を描く『超かぐやメシ！』がアニメ化 夏吉ゆうこ・永瀬アンナ・早見沙織の新規ボイス入りPV公開",
-      "url": "https://times.abema.tv/articles/-/10301329",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "image": "https://times-abema.ismcdn.jp/mwimgs/b/d/1200w/img_bd552d75e0c9ad88d4d16c24a88bc2912421126.png",
-      "categories": [
-        "movie2",
-        "pv"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b0c84067ecdb",
-      "title": "East Of Eden、TBS系TVアニメ\"欠けた月のメルセデス\"OPテーマの新曲「Vollmond」3/3 CDリリース決定！ジャケ写＆収録内容も発表！",
-      "url": "https://gekirock.com/news/2026/12/east_of_eden_vollmond_cd.php",
-      "host": "gekirock.com",
-      "source": "激ロック",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "image": "https://gekirock.com/news/files/img/2026/12/28184523_293a7d7f44ee.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "tv",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c00d4306ad15",
-      "title": "East Of Eden、TVアニメ『欠けた月のメルセデス』OPテーマ「Vollmond」が3月にCDリリース",
-      "url": "https://barks.jp/news/1112917",
-      "host": "barks.jp",
-      "source": "BARKS",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "image": "https://new-img.barks.jp/wp-content/uploads/2026/12/28193848/1024-42.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tv",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "3191bce23e1d",
-      "title": "「チー付与」半グレ編が製作決定 記念ビジュアル公開、原作者・スタッフ陣のコメント発表（映画.com）",
-      "url": "https://news.yahoo.co.jp/articles/4788ac0cac29ad23798678bffb8293b8860434fa",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000017-eiga-000-1-view.jpg?exp=10800",
-      "categories": [
-        "movie2",
-        "new"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "717bdb91d6ec",
-      "title": "TVアニメ『カリスマ』メインPV公開！放送当日の1月7日は声優7人が全員集合する生配信も",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693418",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:50:25.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MAY48KRP34D2ET55T743FECM.jpg",
-      "categories": [
-        "onair",
-        "pv"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "cast",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ebc13de3b5b6",
-      "title": "『ルリドラゴン』2027年秋放送でティザー公開 主人公・青木ルリ役は小見川千明",
-      "url": "https://www.oricon.co.jp/news/2503093/photo/8/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:49:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "afddc0bcb3ae",
@@ -1240,184 +356,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "28d6a0f1cc24",
-      "title": "京アニ制作のTVアニメ「ルリドラゴン」2027年秋に放送 ルリ役は小見川千明が続投（動画あり / コメントあり）",
-      "url": "https://natalie.mu/comic/news/705340",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:44:00.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f1230fc093aa",
-      "title": "「ヘタリア World★Stars」20周年イベントBlu-ray BOXの展開図が解禁！ キービジュアルのイラストブロマイドも封入",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693417",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:42:08.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MAY3SYMVC24FTBP7WQ8CZ6WV.png",
-      "categories": [
-        "pv",
-        "goods2"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "a21f93718be5",
-      "title": "キットゥン希美の「2026年 年間ベストアニメTOP10」 次世代作家の台頭と大御所の挑戦｜Real Sound",
-      "url": "https://realsound.jp/movie/2026/12/post-2628851.html",
-      "host": "realsound.jp",
-      "source": "リアルサウンド",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:30:28.000Z",
-      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261225-kittun-99.jpeg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "1e612027bba8",
-      "title": "【週末アニメ映画ランキング】「劇場版 薬屋のひとりごと」3位 累計動員191万人、興収28億円 : ニュース",
-      "url": "https://anime.eiga.com/news/column/eiga_ranking/128239/",
-      "host": "anime.eiga.com",
-      "source": "アニメハック",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:30:00.000Z",
-      "image": "https://media.eiga.com/images/anime/news/128239/photo/d1d354489f816fe1/640.jpg",
-      "categories": [
-        "movie2",
-        "biz2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "fa6665567f0a",
-      "title": "『ケロロ軍曹のラジオであります！』映像付き新年特別回が1月2日に配信決定！キャスト4名で第1クールを振り返り",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693416",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:26:45.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MAY2Y1WEP7WQ7Z53Q93TW0MF.jpg",
-      "categories": [
-        "onair",
-        "pv"
-      ],
-      "series": [
-        "tv",
-        "cast",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "9c57bf715add",
-      "title": "アニメ 劇場版 どうぶつの森はどこで見られる？Hulu・バンダイチャンネルで見放題配信",
-      "url": "https://uzurea.net/vc/366610/",
-      "host": "uzurea.net",
-      "source": "uzurea.net",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:25:43.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ce9c89a431a2",
-      "title": "アニメ『ルリドラゴン』主人公ルリ役は小見川千明。ボイコミ版と同じくアニメも担当。2027年秋に放送",
-      "url": "https://www.famitsu.com/article/202612/98815",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:22:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/98815/thumbnail_IWte.jpg?x=1280",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "1293c2b3f879",
-      "title": "TVアニメ『雑用付与術師が自分の最強に気付くまで』第1話「最悪の門出」のあらすじと場面写真が公開 2027年1月4日22時から放送開始",
-      "url": "https://www.at-s.com/media/articles/anime/zatsuyofuyo-episode1-synopsis-scene/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:07:10.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "db3b69497d69",
@@ -1440,7 +379,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "de7a3a86a6d9",
@@ -1455,75 +394,6 @@
         "new"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "8297ae3f1f3d",
-      "title": "TVアニメ『俺が100日で王になる』追加キャストに松岡禎丞、井上喜久子、濱野大輝、狩野翔決定！第1話場面写真＆あらすじ解禁",
-      "url": "https://spice.eplus.jp/articles/351607",
-      "host": "spice.eplus.jp",
-      "source": "エンタメ特化型情報メディア スパイス",
-      "summary": "",
-      "publishedAt": "2026-12-28T10:03:50.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "cast2"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c4e67f77ff53",
-      "title": "TVアニメ『ダイヤのA actⅡ -Second Season-』最終話のあらすじと場面写真を公開 12月27日に逢坂良太らのコメンタリーを同時配信",
-      "url": "https://www.at-s.com/media/articles/anime/diaace-act2-second-season-final-episode-commentary/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:52:50.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3a90c200b1b5",
-      "title": "結界師 2007年放送 第38話 それぞれの鎮魂｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題",
-      "url": "https://tver.jp/episodes/epn2kkj5ig",
-      "host": "tver.jp",
-      "source": "TVer",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:51:04.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1553,51 +423,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f2857eefb36c",
-      "title": "「もうこんなに大きく」女性声優、“一歳8ヶ月”双子の姿公開「まじで天使すぎるだろ…」 2022年結婚発表の飯田里穂（All About）",
-      "url": "https://news.yahoo.co.jp/articles/6b5e8924b6162f153165a367291a34f7fd041190",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:45:01.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00149823-nallabout-000-1-view.jpg?exp=10800",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "movie",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "fc3ded7b249b",
-      "title": "劇場アニメーション「魔法使いの夜」：映画作品情報・あらすじ・評価",
-      "url": "https://press.moviewalker.jp/mv92511/",
-      "host": "press.moviewalker.jp",
-      "source": "MOVIE WALKER PRESS",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:41:08.000Z",
-      "image": "https://press.moviewalker.jp/api/resizeimage/content/main/mv92511_241780577920b36302276df9af0012cd21d0c3.jpg?w=1200",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5c2acdb29d69",
@@ -1622,73 +448,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "331d73f4dd5d",
-      "title": "冬休み映画祭り！劇場版「忍たま乱太郎」「おしりたんてい」「ひつじのショーン」などNHK総合Eテレ9選",
-      "url": "https://www.nhk.jp/g/pr/blog/k6l85019imyq/",
-      "host": "nhk.jp",
-      "source": "NHK",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:19:00.000Z",
-      "image": "https://g-img.nhk.jp/assets/dfd470c2eaaf4f90a547bdabbb16d678/7e3af016426f41c79c8d5b561d5a0ea4/kodomo_movie_main_v2.jpg?w=1280",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "b0f3717bcc76",
-      "title": "日本発の新たなアジア巡回型アニメ・ゲーム音楽フェス「WOW COOL! ANIFES」が始動！2027年1月30日台北にて開催決定！日本人気アーティスト5組が夢の共演！",
-      "url": "http://www.oricon.co.jp/pressrelease/3155677/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:16:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "music2"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "3d45ff05c596",
-      "title": "雑誌『Scene0 vol.10』発売記念イベントへの出演が決定いたしました！ - NEWS | 声優 安野希世乃オフィシャルサイト",
-      "url": "https://avex.jp/kiyono-yasuno/news/detail.php?id",
-      "host": "avex.jp",
-      "source": "avex.jp",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:15:23.000Z",
-      "image": "http://avex.jp/kiyono-yasuno/assets/img/ogp.jpg?202509",
-      "categories": [
-        "cast2",
-        "goods2"
-      ],
-      "series": [
-        "cast",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "ebb26b56d9d2",
@@ -1707,75 +467,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "82af21387359",
-      "title": "ひつじのショーン映画の配信はどこ？見る順番と相関図・元日の放送",
-      "url": "https://www.at-s.com/media/articles/movie/shaun-movie-haishin/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:09:04.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "eb009c7535ef",
-      "title": "TVアニメ『ゴールデンカムイ』第一期を錦鯉と振り返る実況動画、YouTube無料配信とTOKYO MX放送",
-      "url": "https://www.at-s.com/media/articles/anime/golden-kamuy-season-one-nishikoi-stream/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:09:03.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "57a7dd8ac262",
-      "title": "『リコリス・リコイル』などヒロイン活躍のアニメ3作品、ABEMAで1月1日から全話無料一挙放送",
-      "url": "https://www.at-s.com/media/articles/anime/abema-heroine-anime-free-marathon-2027/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:09:02.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8a6c5b71c014",
@@ -1797,55 +489,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "60ccc9205617",
-      "title": "TVアニメ『スピリットサークル』新たなキャラクター＆キャスト情報が公開！「スピリットサークル」が形づくられていくノンクレジットED映像も解禁",
-      "url": "https://eeo.today/media/2026/12/28/425746/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:01:19.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1228supisa2.jpg",
-      "categories": [
-        "pv",
-        "cast2"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "cast",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "bec3526d6459",
-      "title": "『超かぐやメシ！』のアニメ化が決定！ かぐやたちが映画の10年後を舞台に美味しいものを食べまくるグルメコメディが早くも映像化",
-      "url": "https://eeo.today/media/2026/12/28/425774/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:00:55.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/1228kaguya2.jpg",
-      "categories": [
-        "pv",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "48bb955aa93a",
@@ -1866,97 +510,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "bd4a4db1d923",
-      "title": "『BYE BYE LOVE 探偵はBARにいる』主題歌特別映像が解禁 サカナクション「グッドバイ」が切ない物語とリンク",
-      "url": "https://www.sanyonews.jp/article/2046010",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-28T09:00:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/9/8/d/8/98d885becd15096e8c4f2b79778a0976_1.jpg",
-      "categories": [
-        "pv",
-        "music2"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c0809b6dea45",
-      "title": "TVアニメ『すみだペンギン恋愛白書』2027年4月に放送決定！ すみだ水族館の全面協力のもと“すみペン”たちの恋愛模様を描く",
-      "url": "https://eeo.today/media/2026/12/28/425980/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:58:27.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/main-36.jpg",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "74699cb9083f",
-      "title": "TVアニメ『いせれべ』第2期のキービジュアル第2弾が公開！ 天上優夜たちとアヴィス、クアロの激闘を予感させるビジュアルに",
-      "url": "https://eeo.today/media/2026/12/28/425699/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:58:27.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/islv2_KV2_fx_short.jpg",
-      "categories": [
-        "pv",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ef3c6c68747d",
-      "title": "『ガンダムRG アレックスゼロ』2027年4月からフジテレビ系で放送開始！ 新キャラのアクセル・シャキールたちが登場するPV第2弾も公開",
-      "url": "https://eeo.today/media/2026/12/28/425636/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:58:27.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/★03.jpg",
-      "categories": [
-        "onair",
-        "pv"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fa2bdb57e251",
@@ -1979,7 +533,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3eb54fc2399f",
@@ -2001,75 +555,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b4151f9b325f",
-      "title": "go!go!vanillas、TVアニメ『東京リベンジャーズ』三天戦争編クライマックス直前！最新曲「トリックスター」スペシャルMV公開！",
-      "url": "https://e.usen.com/news/news-release/gogovanillastvmv.html",
-      "host": "e.usen.com",
-      "source": "USENの音楽情報サイト",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:37:30.000Z",
-      "image": "https://e.usen.com/image/36e5c9cecb7c9d64df6310a0189d64b1da231571.jpg",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b0605e802be9",
-      "title": "TVアニメ『鍋に弾丸を受けながら』初回放送（#01）のあらすじ公開！ 旅好きで料理好きのジュンタローはメキシコで…",
-      "url": "https://eeo.today/media/2026/12/28/425827/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:37:17.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261228_nabe_01_main.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "daa80e788e1e",
-      "title": "「シャア枠中村悠一か！！」2027年4月放送アニメ『機動戦士ガンダムRG XARX-ZERO』追加キャスト＆MS解禁に反響",
-      "url": "https://news.yahoo.co.jp/articles/72b804d63350c9749d777d6c9566b4c7d7d7d740",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:33:15.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-10301300-abemad-000-1-view.jpg?exp=10800",
-      "categories": [
-        "onair",
-        "cast2"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d151e5519e3c",
@@ -2088,151 +574,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "6e8e0318af27",
-      "title": "セクシー天使がずらり！「そらのおとしもの」劇場版第2弾が公開決定",
-      "url": "https://www.walkerplus.com/article/42032/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:19:54.000Z",
-      "image": "https://news.walkerplus.com/article/42032/219784_615.jpg",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "9eacc31d4ca5",
-      "title": "TVアニメ『春の嵐とモンスター』春野嵐子役は上田麗奈さん、天峰栢役は内山昂輝さんに決定！",
-      "url": "https://eeo.today/media/2026/12/28/425880/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:18:08.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/harumon_anime_-ultrateaser_RGB.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "5e46641de419",
-      "title": "金田一少年の事件簿アニメの配信はどこ？見る順番と相関図",
-      "url": "https://www.at-s.com/media/articles/anime/kindaichi-anime-haishin/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:10:54.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "56ef22e1a2ab",
-      "title": "ポピーザぱフォーマーの配信はどこ？全39話の一挙放送と順番",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6d1c3bVFrV19xWXAtU0o3dWFMbk44bEtuLTIyYnp4NFFjbjNvYnZuVVZGQzVYZ1NyZFk4QllXTzk4VE1NRmxFeU1pYm40UzI5Q2JCUlZHZmMyamg2RG9EYkktSnQyWUk?oc=5",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:10:54.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "d88e547ef9ac",
-      "title": "【2026アニメ総括】尖りまくったキャラや奇抜すぎる設定に騒然…2026年を代表する「やりたい放題」の異色作（ふたまん＋）",
-      "url": "https://news.yahoo.co.jp/articles/e5c5668e0825676d635ffc04544ac770daca4735",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:00:36.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00133037-futaman-000-1-view.jpg?exp=10800",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "99009a2bb19e",
-      "title": "“カッパ捕獲許可証”を持つ声優・加隈亜衣、“金田朋子の捕獲”に失敗「マジで速かった」＜声優と夜あそび",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ERjdOZXh0S2FkNWxNVkNMNDdoSEFvTVpUTGJKOXRsalBpeW9lRmxlMWRSekRRX2hlR2xfYUpiclZfZWROSVRUSUU5S1Vjdw?oc=5",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
-      "summary": "",
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "image": "",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "13e7ce040ccb",
-      "title": "『ヒストリエ』作者・岩明均氏とは？年齢は何歳？代表作を紹介 | コミック | アニメフリークス",
-      "url": "https://times.abema.tv/articles/-/10301309",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-28T07:51:00.000Z",
-      "image": "https://times-abema.ismcdn.jp/mwimgs/f/a/1200w/img_fa2e84edeffe7cb72d4fc66e84a9ded81265396.jpg",
-      "categories": [
-        "manga"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "be2677c463c6",
@@ -2253,7 +595,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6e342ce0761b",
@@ -2276,7 +618,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d080db9607cc",
@@ -2299,113 +641,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "14d628cc305b",
-      "title": "【写真・画像】アニメ『ヒストリエ』主題歌一覧｜OPはヨルシカ、EDはレトロリロンが担当 1枚目 | アニメニュース | アニメフリークス",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVMUJMV202Q0RUbE94S080WUVwSF80dXlOYkJ6R0tlTnYyeGxzb0FRdEc3NmJOcWxqMHkzMEVzNkRVSW1zbzRnM0dEemloQXBTWWQya3BCamRudw?oc=5",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-28T07:30:00.000Z",
-      "image": "",
-      "categories": [
-        "music2"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "fd52ae0542bb",
-      "title": "アニメ『ヒストリエ』主題歌一覧｜OPはヨルシカ、EDはレトロリロンが担当 | アニメニュース | アニメフリークス",
-      "url": "https://times.abema.tv/articles/-/10301303",
-      "host": "times.abema.tv",
-      "source": "ABEMA TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-28T07:30:00.000Z",
-      "image": "https://times-abema.ismcdn.jp/mwimgs/9/c/1200w/img_9c7eeabf73bcd9150cae4400086679228726569.jpg",
-      "categories": [
-        "music2"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "4508a9909dcf",
-      "title": "『金田一少年の事件簿』全148話、12月31日夜10時からABEMAで年越し無料一挙放送",
-      "url": "https://www.at-s.com/media/articles/anime/kindaichi-shonen-no-jikenbo-new-year-abema/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T07:12:45.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "80e030f76b07",
-      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝：興収28億円突破 191万人動員の大ヒット",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2azhPUk5fOTJvVmRhYkZaZ2paLXUyX0NQaVRKdE5oX1NhWTJYTC1aN1V4LU8zMXRqWmpPZnk2UE5wTk9vSEppVDdKc0dfNzZIR3lSMVIzZUdMMHhLbXZ4M3hIVVFtUUxrSlNJ?oc=5",
-      "host": "mantan-web.jp",
-      "source": "MANTAN WEB",
-      "summary": "",
-      "publishedAt": "2026-12-28T07:10:00.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "0b5d5b1921df",
-      "title": "『呪術廻戦』「死滅回游」おさらいフェア Part2が1月16日からアニメイトで開催！虎杖・乙骨ら7人の描き下ろしグッズが登場",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693399",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-28T07:03:51.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MAXQA155Y3AV2GMGGH45F7G2.png",
-      "categories": [
-        "goods2"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "76640621c766",
@@ -2427,202 +663,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "72a12b19d77e",
-      "title": "TVアニメ「赤ずきん、旅の途中で死体と出会う。」、第1話「ガラスの靴はひみつ」あらすじ・先行カット公開！",
-      "url": "https://news.ponycanyon.co.jp/2026/12/129433",
-      "host": "news.ponycanyon.co.jp",
-      "source": "PONY CANYON NEWS",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:45:35.000Z",
-      "image": "https://news.ponycanyon.co.jp/wp/wp-content/uploads/2026/12/akazukin_KV2-411x580.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "39fdef8e6943",
-      "title": "TVアニメ『ダイヤのA』、約13年の放送を振り返るイベント「大感謝祭2027」が2027年4月25日、東京ガーデンシアターにて開催決定！",
-      "url": "https://news.ponycanyon.co.jp/2026/12/129425",
-      "host": "news.ponycanyon.co.jp",
-      "source": "PONY CANYON NEWS",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:33:45.000Z",
-      "image": "https://news.ponycanyon.co.jp/wp/wp-content/uploads/2026/12/2_dia2_2クールKV_logR2-410x580.jpg",
-      "categories": [
-        "onair",
-        "goods2"
-      ],
-      "series": [
-        "tv",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f69de2486110",
-      "title": "日本アニメトレンド大賞2026開催！2026年最も輝いたアニメは…",
-      "url": "https://article.auone.jp/fabce1e9-31a5-4700-b82a-3cfdbe47f235",
-      "host": "article.auone.jp",
-      "source": "au Webポータル",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:27:29.000Z",
-      "image": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510167753586262852_w500.webp",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "7f7fb69ad561",
-      "title": "声優・青木瑠璃子、結婚を発表 『ウマ娘 プリティーダービー』『俺だけレベルアップな件』などで活躍（日テレNEWS NNN）",
-      "url": "https://news.yahoo.co.jp/articles/31cf8c6f4a78206619cff3b4e5815abeb8e9bc8b",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:18:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "8faccb294552",
-      "title": "【1月9日放送】TVアニメ『ペンと手錠と事実婚』第1話あらすじ&場面カット解禁。おじさん警部補と無口な美少女との……結婚!? それってもう“事件”だろ！",
-      "url": "https://dengekionline.com/article/202612/98787",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:09:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/98787/ogp_tZBK.jpg?x=1280",
-      "categories": [
-        "onair",
-        "pv"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "56cd7fc6f83f",
-      "title": "『薬屋のひとりごと』劇場版の小説が発売直後に重版決定 映画は10日間で興行収入21億円突破の大ヒット",
-      "url": "https://www.sanyonews.jp/article/2044823",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:08:08.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/f/3/0/6/f306cb161a436541c684859114720a72_1.jpg",
-      "categories": [
-        "movie2",
-        "manga"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ce095f236552",
-      "title": "『薬屋のひとりごと』猫猫＆壬氏が表紙を飾る『CanCam』2月号スペシャル版が重版決定!! アニメコラボ表紙では初快挙!!",
-      "url": "https://prtimes.com/main/html/rd/p/000004053.000013640.html",
-      "host": "prtimes.com",
-      "source": "PR TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:00:01.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/13640/4053/13640-4053-034a281afdc732c102159eec17ef63e2-2109x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "categories": [
-        "goods2"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": true,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "31c89761160f",
-      "title": "アニメ『ハルとゲン ～70歳、はじめての子育て～』声優・キャスト一覧｜キャラクター・登場人物【2027年冬アニメ】",
-      "url": "https://www.oricon.co.jp/anime/1440/cast/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:00:00.000Z",
-      "image": "",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f0bc1875158f",
-      "title": "【薬屋のひとりごと】表紙『CanCam』異例の重版 漫画・アニメコラボ表紙では同誌史上初の快挙",
-      "url": "https://www.sanyonews.jp/article/2045845",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-28T06:00:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/a/9/8/6a9895ffe323b6c6198eb88cd9898008_1.jpg",
-      "categories": [
-        "goods2",
-        "manga"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9ec42748bcc3",
@@ -2643,137 +684,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "84595fb2634a",
-      "title": "声優の青木瑠璃子がSNSで結婚発表 相手は明かさず | スマートニュース",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOOWRZSERBdFJpUXVXeWhDY0F3elBSendLeUJRa0pTTkNLWlJNVkR1dXNIT1RtdDJmZjVrR1R4SkZRRWJXalgtRDJleEs3LUdGUExLekZVTkc1OWhOU0JmOVB6Wk1mQ3pvNHpHcExkbVh4dEh4a3o3dzFGOVlYbncwejYyY3BTdlFzWXN5U0pCVmhrNUlvM29fZk5SZ2loTUFjODFaTzVPSVlWc2RscEhRNU41SkJZUUFYcE5IYmRQYzdJSFZCaVoyRXJIaUVtaGFZN3dOUnpoa21uMklhZDFCQXE1MGJ6ZU55bkNsdTNyaVk4OTRMUXRnekFpWHlNQjZ4OTlydHV1MkpNSUdsVDJ1Y2xMMGlGMXNObDEtV1Z6MjZETllyTFBvS3FxS1BwVC03TUZsMnMwNy13Qy1DcExJUjVIWERuNXBkdnlHbUNHN0VscmNxMm11S3UyY2tYc1ZuOTBYNXFOUVdiRE4wbFJ2NDJuRXNSamc?oc=5",
-      "host": "smartnews.com",
-      "source": "SmartNews",
-      "summary": "",
-      "publishedAt": "2026-12-28T05:21:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "6507e9685e5d",
-      "title": "【 ALS闘病 】声優・津久井教生さん クリスマスに赤ワイン「ホロ酔いの感覚になりました」【ニャンちゅう】",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBNVY5bm5sWWFWdEZ5YVY1LVRiWHFfVWpiZEdsSEhJbnZsQ0VHYXFjT3gyQTNUNUxyMzJaa1ljQWw4dFZTcnNLWlVDaHg1TUR5ZUwwNlZkY0NQalpkc1BJ?oc=5",
-      "host": "newsdig.tbs.co.jp",
-      "source": "TBS NEWS DIG",
-      "summary": "",
-      "publishedAt": "2026-12-28T04:46:47.000Z",
-      "image": "",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "1d3f9513622f",
-      "title": "結界師 2007年放送 第39話 烏森の謎｜アニメ／ヒーロー｜見逃し無料配信はTVer！人気の動画見放題",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DbHNqVUlCR240TW5UaDlKaGZ6RjMtRTExT3FzdVQwTkpqQnk4aHd0aWZvWkdSVC13RGhVWFdzQ00wRHg1Um9yUFlVSQ?oc=5",
-      "host": "tver.jp",
-      "source": "TVer",
-      "summary": "",
-      "publishedAt": "2026-12-28T04:21:12.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "1f5ed8a2d319",
-      "title": "「100点の結婚報告でありがとう」『ウマ娘』声優・青木瑠璃子、結婚を発表！ 「模範的な業務連絡」（All About）",
-      "url": "https://news.yahoo.co.jp/articles/5e2bda2f9f9a2f84505c5a4a6b06860cbed85c38",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T04:15:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00149724-nallabout-000-1-view.jpg?exp=10800",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "fa802124a45b",
-      "title": "【年末に結婚ラッシュ】サンシャイン池崎・声優 青木瑠璃子・「あいの里2」ニノ＆隊長も＜発表まとめ＞ (モデルプレス)",
-      "url": "https://news.yahoo.co.jp/articles/ae58fc508bb47a74d69630536d2d4009f052c6a9/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T04:05:07.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ42565KEFY7NymMqVDh9tvFbaZaav6G0OymlL4MGjOIbh4vo18hhErR9fqsE1qYFnYhhLAqsMgZdtnzjb5gAYY51QW8nzpa_WJyOqb-TdVK7i",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "a48c278ed714",
-      "title": "アイマス声優 青木瑠璃子が結婚",
-      "url": "https://news.yahoo.co.jp/pickup/6607903",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T04:04:01.000Z",
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/0a03876ea6314839995043dc9b7d77f2893d745ff222a2b3b8f64309e9eca7b7.jpg",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e46889adf49d",
@@ -2791,96 +702,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "85837f0f23c1",
-      "title": "『ちいかわ』新作アニメ1月5日放送再開へ 新作エピソード初回は「甘酒／酒まんじゅう回」",
-      "url": "https://www.sanyonews.jp/article/2044248",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:41:50.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/5/0/c/e/50cee45856950959a2e64b5e5ac42998_1.jpg",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7900401305b6",
-      "title": "ウマ娘声優・青木瑠璃子 結婚発表「これからも役者としてより一層精進してまいります」 (スポニチアネックス)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVM2U1cwMHdWN3dtUWhqeldsNTRhYWxYcFRoYm16VWFZUXl3SEdHbklOc2VLOWE3N1c5NU1ySUVMZ0VGN2hZejRWWXg0UUJ3Y0Nna192VmJheHo4WVFhWmhQVjc4d1h6SFR2RXB2cW40dXQtbkt4Y3ZpdUdlZGRjVThvQlhZU0QtZFBvUGdn?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:31:46.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "d817cb6ac488",
-      "title": "アニメ「〈物語〉シリーズ」新作 「業物語 かれんオウガ」大晦日にABEMAで無料放送決定（WEBザテレビジョン）",
-      "url": "https://news.yahoo.co.jp/articles/ae49726ca902f33fddda46f0963f5445cdb56f46",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:30:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-01472663-the_tv-000-1-view.jpg?exp=10800",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "1c95dc2593dc",
-      "title": "『劇場版 仮面ライダー電王』ファイナルカット版の地上波初放送が決定！ 2027年1月2日午前10時からTOKYO MXでスタート",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zaXFxcUVYT1ZTVVpmR3hBYjM3REVCMlJNRi1UcEVfV3MzZ3Z1am90dVNuV25DSnNSM2JQRmx2TzBBdmhtZVBYLW9aWU9saEdqU2laYg?oc=5",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:16:43.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -2950,31 +771,6 @@
       "isNew": false
     },
     {
-      "id": "8a371b4bf586",
-      "title": "TVアニメ『カリスマ』1月7日放送開始、メインPV公開＆声優陣による生配信も決定",
-      "url": "https://news.kingrecords.co.jp/2026/12/62049/",
-      "host": "news.kingrecords.co.jp",
-      "source": "KING RECORDS TODAY",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:01:39.000Z",
-      "image": "https://news.kingrecords.co.jp/wp/wp-content/uploads/2026/12/7ddd6efcb5042673196ea5644872efee.jpg",
-      "categories": [
-        "onair",
-        "pv"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "cast",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "4a520a39c76a",
       "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
       "url": "https://animeanime.jp/article/2026/12/28/106019.html",
@@ -2996,163 +792,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "252660160c0f",
-      "title": "1年半の超スピードでアニメ化！ ドリコム事業のキーパーソン5人が明かす、メディアミックスの舞台裏",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZMTJCdUg2SEdhUXUybGk5Yjc3OV84OUE1LUlLWV80Z0tOQ0lUcDRiZlVPNFp0WldwVDBrY20yNFNXeXNJQ1ZYdDYydGdTY2FmT0NDZklDbw?oc=5",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "f7b35c941cd2",
-      "title": "声優 小笠原仁×GEKIROCK CLOTHINGのスペシャル・コラボ・アイテム好評予約受付中！4/4（日）購入者限定特典会開催！レディース着用イメージ公開！",
-      "url": "https://gekirock.com/news/2026/12/ogasawara_jin_gekirockclothing_middle.php",
-      "host": "gekirock.com",
-      "source": "激ロック",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "image": "https://gekirock.com/news/assets_c/2026/12/ogasawara-jin_design_banner_middle-thumb-1200xauto-138891.jpg",
-      "categories": [
-        "cast2",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "cast",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "8597917bf4c4",
-      "title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」12月30日にテレビ初放送 「軍師」セレクション放送も",
-      "url": "https://anime.eiga.com/news/128101/",
-      "host": "anime.eiga.com",
-      "source": "アニメハック",
-      "summary": "",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "image": "https://media.eiga.com/images/anime/news/128101/photo/f5d48403d5004714/640.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "96305046a2ce",
-      "title": "ギャップを抱えた二人が織りなす、“秘密”から始まるラブストーリー 卯月ココによる人気漫画が待望のアニメ化！『恋せよまやかし天使ども』Netflixにて配信",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SWk9LY3NuSXNEWmh6bk1TTEExMUViZDFmbG9JYjQ1alR5NVR2S2toTU9fdUk4NGlqYjVuVTlQZzhoVHFfSW4tTmFB?oc=5",
-      "host": "banger.jp",
-      "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:51:55.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "manga"
-      ],
-      "series": [
-        "adapt",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c20099174640",
-      "title": "「ウマ娘」「アイマス」声優が結婚発表「これからも役者として」 (日刊スポーツ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTU0YVNlNUdodmpsUjZ0VDU2UVJOQnB0VmhxYk9OdU1IdnJtSlZMOFBQenA2azRvdGtJOVNmT1JxS0FJVWs5RHZScE5wUG9fSTN0aWpZQzBKbXEta2RfdHBjczZ0TXdYRFBfWDZ3Qk5TelRtUjZPU2ZTTkE2eElkdmdDTS05TFkyT2xyWldn?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:33:47.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "54bba3fa27ee",
-      "title": "声優・青木瑠璃子、結婚発表「これからも役者としてより一層精進してまいります」（テレビ朝日系（ANN））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oS1pLdXhfQlZYSTRrU3RqU2FiNkxXZEtwX3kwbmlsOWV0aTFmX1ZVc3l4dUFSVFBjbGlrMVVYc09ReHdPVXcwTFQtbHpOUHFjb0tjdzVJRjlMQTFIa19CTW1sNmQwZ0xDNlIyYTBxbEZQSVFrM1RTRVllZ255Qmc?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:33:16.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8337703001fe",
-      "title": "声優・青木瑠璃子、結婚発表「これからも役者としてより一層精進してまいります」",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tdC10Q1RTTVZWUjRuVm9GdTVRSjd5WjVKMVVnRXF1YjlBaEFZVnkwT1JTbkVRVDlzMXBPTjhLbHc1Z2kzZURKVWFPNlZ2NVkzS09pVXhENVFfelA1T25iN1NLckp3V0JUNlE0di1PS0Y?oc=5",
-      "host": "news.tv-asahi.co.jp",
-      "source": "テレ朝NEWS",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:33:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "288ed88e6c47",
@@ -3179,97 +818,6 @@
       "isNew": false
     },
     {
-      "id": "786799bc3ed1",
-      "title": "「GAレーベル」の作品が集結する「GA FES 2027」ABEMAで独占無料放送 安元洋貴、井口裕香、本渡楓、小原好美ら声優陣出演（WEBザテレビジョン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41NXNVQnp2WkhrUFVxbjgwcXNfZ1pYQXBTak9pWWFiaTM4SXVobnRmX1hGcjhUMkRIYVQtdWhiTTFlXzYtRmVKSk44a3NTTE03T0Zrc3FYbEl4Wm9WVWRfUWF1VWRFOV9Ddm1IS2xjYXlkc0FMM25DNktDdEFDOFU?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:30:00.000Z",
-      "image": "",
-      "categories": [
-        "cast2",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "cast",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8dc7295f257a",
-      "title": "2027年公開予定「注目映画」一覧｜マーベル・ディズニーから邦画・洋画、人気原作の実写化やアニメも [ページ3 / 全3ページ]",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGLXhHZFMzdGVabVFjd0lHQlpQWE9nT2dSZDlESFdoRGtWTTFXMkFwOVNuUTlkeVcxdHA5NjNLaU82QVVSSUpMOXU3MEZKVTdOZFhnWTl3?oc=5",
-      "host": "fashion-press.net",
-      "source": "ファッションプレス",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:06:19.000Z",
-      "image": "",
-      "categories": [
-        "movie2",
-        "manga"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "eb8d1ce37f06",
-      "title": "『ますだおかだのどこ住む？トラベル！2026』12月28日放送 ますだおかだと松嶋尚美が小樽で“第2の人生”のすみかを探す",
-      "url": "https://www.at-s.com/media/articles/variety/masudaokada-dokosumu-travel-2026-otaru/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:05:50.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ae3da749a675",
-      "title": "TVアニメ『アオのハコ』Season3制作決定！PV＆ビジュアル解禁、新キャストに小林裕介・小原好美",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TSEliV3d4QXNaTTJFQXplTkFLRmg4NXVpaGtUZXk2UmE2TkdEanhTTW1GUUJUeGhmWktQX3dMMGVGbXVGbzN5N1dB?oc=5",
-      "host": "gogotsu.com",
-      "source": "ゴゴ通信",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:05:00.000Z",
-      "image": "",
-      "categories": [
-        "pv",
-        "new"
-      ],
-      "series": [
-        "tv",
-        "cast",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "ec0311ceb43e",
       "title": "サンシャイン池崎の結婚を、「To LOVEる」矢吹健太郎先生がイラストでお祝い！古手川唯が「じゃっ ジャスティス!!」",
       "url": "https://www.inside-games.jp/article/2026/12/28/193438.html",
@@ -3283,803 +831,6 @@
       ],
       "series": [
         "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7e6fb0d0b5e7",
-      "title": "劇場版『名探偵コナン』歴代5作品の週替わり上映『黒鉄の魚影』『天国へのカウントダウン』など",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yXzJVVC1zYURSYXY2X25hZGJXd2xja1dWend0U2J2VkxzbXAyQVp0dDBPTmhhcTJaSjg4WW9zTGM5WXFqNTZ3V19JcEo1LVZNNy1J?oc=5",
-      "host": "fashion-press.net",
-      "source": "ファッションプレス",
-      "summary": "",
-      "publishedAt": "2026-12-28T02:00:00.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d31119cff774",
-      "title": "アニメ東京ステーション、1月31日に「アニソンづくりの現在地」開催",
-      "url": "https://news.dellows.jp/1857747/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-28T01:32:59.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1857747_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "51aa2754a582",
-      "title": "劇場版『名探偵コナン』5作品がTOHOシネマズで週替わり上映 高山みなみ＆山口勝平が選出",
-      "url": "https://realsound.jp/movie/2026/12/post-2630326.html",
-      "host": "realsound.jp",
-      "source": "リアルサウンド",
-      "summary": "",
-      "publishedAt": "2026-12-28T01:30:58.000Z",
-      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261228-conan-01.jpg",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "8955d9b6751d",
-      "title": "「アイマス」「ウマ娘」声優・青木瑠璃子、結婚を発表「役者としてより一層精進してまいります」（モデルプレス）",
-      "url": "https://news.yahoo.co.jp/articles/40e883c85af98f40917cfcbbe989732798ad26c6",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T01:18:48.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-04901837-mdpr-000-7-view.jpg?exp=10800",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "e553a9b8ff1a",
-      "title": "「アイマス」「ウマ娘」出演の声優・青木瑠璃子、結婚を発表「役者としてより一層精進してまいります」 (モデルプレス)",
-      "url": "https://news.yahoo.co.jp/articles/40e883c85af98f40917cfcbbe989732798ad26c6/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T01:18:48.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4wTYlj_Egs7lM5NQVJJqNx2Xt8VSCm39Z8Z5fUiXvVhF8VR3so0tV6O1zWEL2hIo8eZwAZlEDRbxP3A_18SA9BH9NimzgsTq1BwMay-nGyWS",
-      "categories": [
-        "cast2",
-        "new"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d69f569609e3",
-      "title": "声優・青木瑠璃子、結婚を発表 『アイドルマスターシンデレラガールズ』『ウマ娘 プリティーダービー』など出演 (オリコン)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3Z0enc2YXAzTEVUVmlUVFlxQTBIcy1rZHAxaHRUU2tuWkc2VTdndFQxUmRySnhWY2JOT2VFQktvOW03dmE4NjNKOGcwSlNTdWt3Mk5vVXRXUUk2N0c2RGhvdDAza3lubjRTWlQ2RVM5Yl9xbERaOC11c0FaX0hDNXZhSGJpSlFYZmd1U2Zn?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T01:04:54.000Z",
-      "image": "",
-      "categories": [
-        "cast2",
-        "new"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "873d39bf2085",
-      "title": "TVアニメ『メダリスト』はどこで見れる？配信視聴方法・ あらすじ・2027年公開の劇場版について紹介",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NQko1TzB1UE96UUVlQVp6aVZJdEx4TExtTkQ4ejdWQnJyQWF2dWNnNkVLQ1JOZTg5aWxFS19vZHZIckR5SUl5dzJNbDdWS1NrTDNPbHp3MmoycWdRRzNMQTJ6Q1plb3RVYXdOSnpsRE1fbkpNZGw1Nw?oc=5",
-      "host": "lemino.docomo.ne.jp",
-      "source": "Lemino",
-      "summary": "",
-      "publishedAt": "2026-12-28T01:00:00.000Z",
-      "image": "",
-      "categories": [
-        "movie2",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "cc57719e166f",
-      "title": "花澤香菜、声優アーティストデビュー15周年イヤー！映画のワンシーンを思わせるノスタルジックな最新アーティスト写真を公開！2027年2月24日リリース『未知数』のジャケット写真・収録曲情報、公開録音の開催も決定！",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlMTY1WFo2SWN2Wnl0d3VWUUxpNlpCR05fOXhMSXFJX2k4cG5OcU11WDdJclpQSTVLN19pMkcxRE5sdUtRWGFsOGRnQ1lPNFlMMWtialVOQQ?oc=5",
-      "host": "news.ponycanyon.co.jp",
-      "source": "PONY CANYON NEWS",
-      "summary": "",
-      "publishedAt": "2026-12-28T00:35:52.000Z",
-      "image": "",
-      "categories": [
-        "movie2",
-        "cast2"
-      ],
-      "series": [
-        "movie",
-        "cast",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cd7acc64939a",
-      "title": "＜SEKIRO: NO DEFEAT＞オカモトレイジがOP主題歌を担当「めっちゃカッコ良い曲できました」 楽曲を使用したメインPVも公開",
-      "url": "https://thetv.jp/news/detail/1471607/19757741/",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
-      "summary": "",
-      "publishedAt": "2026-12-28T00:29:47.000Z",
-      "image": "https://thetv.jp/i/nw/1471607/19757741.jpg?w=1284",
-      "categories": [
-        "music2",
-        "pv"
-      ],
-      "series": [
-        "movie",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9a665a96b136",
-      "title": "TVアニメ『アオのハコ』Season3制作決定！新一年生役に小林裕介＆小原好美",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tNGIzeTBST043RzR3aFUzYVZ1bkYzWXl4d0xqWVlYODY3TUNZSkh3Zk1yLUZOSWV6NFptQWxJUzJlVDEyYUk3OGk0TVpuWDVaUGdCeGl0bFZDaW82UWRsbWtMeXZ0Z25vOHh4Qk5NdnJsVGkyQWtQUUpQdw?oc=5",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-28T00:18:21.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1dec07a63b93",
-      "title": "年末年始はポケモン！劇場版の長編・短編など計57作品、8日間連続で放送へ",
-      "url": "https://www.sanyonews.jp/article/2044480",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-28T00:11:53.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/1/5/e/715e51927454de60c713290eb57a2e94_1.jpg",
-      "categories": [
-        "onair",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3fbf3f282c92",
-      "title": "劇場版『名探偵コナン』30周年記念、過去5作品を劇場上映 高山みなみ＆山口勝平が思い出深い作品をセレクト",
-      "url": "https://www.agara.co.jp/article/732505?top",
-      "host": "agara.co.jp",
-      "source": "AGARA 紀伊民報",
-      "summary": "",
-      "publishedAt": "2026-12-27T23:49:00.000Z",
-      "image": "https://www.agara.co.jp/image/article/size1/f/c/8/9/fc895730361c5bbbd04b63afe654c549_1.jpg",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "07522b67bff2",
-      "title": "劇場版『薬屋のひとりごと』入場者特典は原作者書き下ろし小説 猫猫＆壬氏の“その後”描く",
-      "url": "https://www.sanyonews.jp/article/2009127?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T23:38:19.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/c/4/e/0/c4e04c2673920c6ef684faec837506ba_1.jpg",
-      "categories": [
-        "movie2",
-        "manga"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "69e6a950ee57",
-      "title": "ＳＡＫＡＭＯＴＯ ＤＡＹＳ第２期放送直前！原作者・鈴木先生に聞きましたＳＰ！！ - www.tv-tokyo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzBFTklrbUVRQlg2Um5EWkVQMjVSRHlFRHExTE5LNjJSeDVjYWZ6UGo5MXpBcXludzZicDhjQURSMXVuS251clFDazd6dHhFcG9mSVBNY3hCV0xRbjN2aVIwd3lOcnlmYkRZYWowMTdaV0t3cDFnSGpfaVR2RlpabWlHT0Rnb280ZlNzU3pPMA?oc=5",
-      "host": "tv-tokyo.co.jp",
-      "source": "www.tv-tokyo.co.jp",
-      "summary": "",
-      "publishedAt": "2026-12-27T23:15:41.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "manga"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b3516b51c450",
-      "title": "『美味しんぼ』34年ぶり新作アニメ 第1話あらすじ＆場面カット公開「究極の弱点」",
-      "url": "https://www.sanyonews.jp/article/2043334",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T23:10:49.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/f/e/4/c/fe4c1a97ec5e559c6363744e8b53b25c_1.jpg",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5baa097f2ae5",
-      "title": "アンメット：杉咲花主演の名作が年末に一挙放送 来月4日から続編",
-      "url": "https://mantan-web.jp/article/20261227dog00m200047000a.html",
-      "host": "mantan-web.jp",
-      "source": "MANTAN WEB",
-      "summary": "",
-      "publishedAt": "2026-12-27T23:03:00.000Z",
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/27/20261227dog00m200047000a/001.jpg",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "e8510b3080ce",
-      "title": "新作冬アニメ「電撃デイジー」ABEMAで地上波同時・先行配信決定 原作は世界累計発行部数500万部突破",
-      "url": "https://news.yahoo.co.jp/articles/2d59839828799e9e71ea4aa7bfadac85ff06eafb",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-01472664-the_tv-000-1-view.jpg?exp=10800",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3da20931d08f",
-      "title": "「見てて心配になる痩せ方」ワンピース元声優・矢尾一樹〝激変〟67歳近影に「ろれつが…」「がっしり体形だったから」「いつまでもお元気にいて」心配の声（西スポWEB OTTO!）",
-      "url": "https://news.yahoo.co.jp/articles/f3aa2ab70713b0ccc63300aded80e656defcd82d",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T22:40:37.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00010022-nishispo-000-1-view.jpg?exp=10800",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c30bd0990293",
-      "title": "『ケロロ軍曹』新作アニメのキャスト発表 PV公開で冬樹役は榊原優希・夏美役は藤寺美徳",
-      "url": "https://www.sanyonews.jp/article/1988698?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T22:30:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/1/c/4/e/1c4e00e1214ce84b7f150c06c92b6505_1.jpg",
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "series": [
-        "movie",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b4730f0a3726",
-      "title": "第2回 好きな声優ランキング（男性編）",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGLTM5UFlBdnJoUWVIdjZKekQzSUNyRTdDRGYxUndkRnBsX1dyYTU2aEhVMDJXbHk4ck5tZ0ZIODVaNy1WSGVHS21jU1hYbFN1?oc=5",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T22:30:00.000Z",
-      "image": "",
-      "categories": [
-        "cast2",
-        "biz2"
-      ],
-      "series": [
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "886d33798256",
-      "title": "『好きな男性声優』津田健次郎、2連覇達成 映画・ドラマでも活躍！55歳の今「俺のターン」続く（オリコン）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnJYdHh6SGhHczU5NERRM0FERG4yWFZVYnRBLWF1NmV0cVV4Y3JFa3AyeUhSRHQ4YzUzZWJfcUhFNlBNQ3BFcU1MVkIzdDAxaF9PSV95WlhWZlhPZlJYWVROTzVWUVZNa01HbzRuZDhCMXJpemFqalU1S053NHNXaUdKQjZDRGEx?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T22:30:00.000Z",
-      "image": "",
-      "categories": [
-        "cast2",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "be4ee823e564",
-      "title": "Netflix映画『超かぐや姫！』公式スピンオフ『超かぐやメシ！』がアニメ化決定 映画の10年後を描くグルメコメディ",
-      "url": "https://uzurea.net/cho-kaguya-meshi-anime-announced/",
-      "host": "uzurea.net",
-      "source": "uzurea.net",
-      "summary": "",
-      "publishedAt": "2026-12-27T21:55:14.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ec56c664eb27",
-      "title": "アニメ化決定の『超かぐやメシ！』第1～3話の期間限定無料公開やダイカットステッカーが当たるプレゼントキャンペーンが実施！",
-      "url": "https://www.pashplus.jp/anime/509223/",
-      "host": "pashplus.jp",
-      "source": "PASH! PLUS",
-      "summary": "",
-      "publishedAt": "2026-12-27T20:27:32.000Z",
-      "image": "https://www.pashplus.jp/wp-content/uploads/01-2773.jpg",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7e6454af9fc2",
-      "title": "『TANK CHAIR－戦車椅子－』第2期、2027年放送 原作者描き下ろしビジュアル＆PV公開",
-      "url": "https://www.sanyonews.jp/article/2041615",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T20:18:33.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/8/e/0/78e04cc3aca6045d65f20f8b23b00193_1.jpg",
-      "categories": [
-        "pv",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b64248a8df2c",
-      "title": "韓国のベストセラー児童書『長い長い夜』アニメ映画化、日本公開決定 井上芳雄＆葵わかな出演のミュージカルも上演",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQMUdURWxmMF9EcENJOVJoZWVSb3ZDbmV4bXNEQk9NazlmSW04WHY5RWhyQUQydGFKZGloU3ltc2dRa1loT3Zacmhkcmo0MTNWby1OdmVvMnFsZ1JMV3RhYkRFanVpak9TV3FVUHd2WUc4SWRRNHRmQmh4YnlrR1hEdXdnUVZuTkViOFR6dE9NdDRCVXJrV1NUNzdpdGxxenliU0x0dWNWcTg5emhpWFBBSURNSHlyZ2ZNZ1V6QTVQUzB2cWp0OW01NDBSR1VGV29OWFdFYVRmejV3SUhmVDlYdnVWcTBkOTFQaW1mMC11eXFkRXlCdWVyUUNtMUt0eEZmRmR1cjBGVl94d2ZlMmZ5SDF2aG83X1pVM2ExUVFDeGZieGJ5R3B1T2FFQ1F1MlU2MjFPbW1rWmJqTWtPYTN3LTgwZ2l3YkdmdUlNaFFWOS1GSmxfTFpfSQ?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T19:44:02.000Z",
-      "image": "",
-      "categories": [
-        "movie2",
-        "cast2"
-      ],
-      "series": [
-        "movie",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f7a60137c134",
-      "title": "『ポケモン』7年ぶり新作アニメ映画制作決定 ポケカ題材で『ポケモン：ワイルドカード』2027年公開！制作はCloverWorks",
-      "url": "https://www.sanyonews.jp/article/1981080?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T19:08:28.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/a/5/f/4/a5f4dcf02ca13e72432621fd595aacc7_1.jpg",
-      "categories": [
-        "new",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "39d1d2f88011",
-      "title": "大泉洋、漫画『コブラ』愛が止まらない アニメ主題歌も歌いだす「大好きだったのよ」",
-      "url": "https://www.sanyonews.jp/article/2037392?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T18:17:39.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/2/3/5/e/235e4bdc4e719163494ceb471a8df572_1.jpg",
-      "categories": [
-        "music2",
-        "manga"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "e7ff517eb9c9",
-      "title": "秋の新作アニメ異例のFX注意文 『FX戦士くるみちゃん』放送開始で開幕に長文「過度な取引は生活に支障」",
-      "url": "https://www.sanyonews.jp/article/1998160?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T18:17:25.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/9/e/4/8/9e4861e5fb771d32bf58ad1071887d2f_1.jpg",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b298c218eb2f",
-      "title": "『ぼくの好きな人が好きな人』アニメ化決定 お祝いイラスト公開",
-      "url": "https://www.sanyonews.jp/article/1979350?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T17:32:07.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/c/d/3/5/cd3522868fa028bb198be9c1ab4bcbcb_1.jpg",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "aa1fa368a4bc",
-      "title": "テレ東、『ペロペロ★スパ〜クルズ』のプロデュース・アニメ化を発表 海外展開進める方針",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwNVlJTlNiN0NBd0pNa2loWW1uRFd1Q1RPUVM4Z3hkNzVXMDdUeG8yTzJSTjVEcnJOSDg3OGdQcFhja28xaTZnaFJNX1REQmNYRTBqaHZnTnNqWF80d1lUZFFjMmpqdDg?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T17:23:58.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f97511824a56",
-      "title": "劇場版『名探偵コナン ハイウェイの堕天使』、「週間映像」で2冠【オリコンランキング】",
-      "url": "https://www.sanyonews.jp/article/2031402",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T17:04:02.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/3/a/b/3/3ab389f121d9533bad22189af048d17e_1.jpg",
-      "categories": [
-        "pv",
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "27c64a192c31",
-      "title": "Netflix『地面師たち』新シリーズ制作決定 綾野剛＆豊川悦司が再びW主演「さぁ、はじめましょうか」「恐ろしい男と再会しました」【主演／監督・脚本／原作者 コメント全文】",
-      "url": "https://www.sanyonews.jp/article/2024224?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T16:43:58.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/a/1/e/3/a1e3132856d3df145b8814942e8c0597_1.jpg",
-      "categories": [
-        "new",
-        "manga"
-      ],
-      "series": [
-        "adapt",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "83b549dc870a",
-      "title": "『モンスト』新作アニメ制作で来年1月放送決定 『メラ×デス』PV解禁でスタッフ発表",
-      "url": "https://www.sanyonews.jp/article/1995412?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T16:04:38.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/d/9/1/6/d916b06b08dd1a368b6632b36b8bf41c_1.jpg",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "fffe26c3fdd6",
-      "title": "アニメ『ブルーロック』コラボの新トラックジャケット、「烏旅人」ら新作6型追加の“全13型”で販売へ",
-      "url": "https://www.sanyonews.jp/article/1999738?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T15:00:04.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/f/1/7/3/f1734144aa9e1232283013eb7b46d7be_1.jpg",
-      "categories": [
-        "new",
-        "goods2"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f58ec958a652",
-      "title": "“３８年ぶり”紅白出場【伝説の３人組ユニット】が彩った『名作』の数々…「アニメ史に刻まれる」色褪せない“功績”",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FRmJ3a0hCN0RaQTlYRWU1VG9KRTVMRVBJN0VMaThfY3BuS3pVZ3lxaDNMbl90WWNXQ0d2S3Y1ZmJGYkV0bHJnMGNSRHI0enc?oc=5",
-      "host": "trilltrill.jp",
-      "source": "TRILL",
-      "summary": "",
-      "publishedAt": "2026-12-27T14:55:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "955b02beea66",
-      "title": "『国民的アニメ』劇場版“３夜連続”放送決定「面白さが異次元」「頭ひとつ抜けてる」“２０２７新作”にも「キター！」熱視線",
-      "url": "https://trilltrill.jp/articles/5221223",
-      "host": "trilltrill.jp",
-      "source": "TRILL",
-      "summary": "",
-      "publishedAt": "2026-12-27T14:35:00.000Z",
-      "image": "https://media.trilltrill.jp/articles/5221223/thumbnail-image.fed2d5a983b615fe30d58ec8f4c3380f?w=1200",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -4135,29 +886,6 @@
       "isNew": false
     },
     {
-      "id": "5158e9c4dc9e",
-      "title": "アイナ・ジ・エンド『イッテQ！』初出演 氷点下8度のアイスランドでアニメ主題歌2曲 - CINEMAS＋ -",
-      "url": "https://cinema.ne.jp/article/detail/101498",
-      "host": "cinema.ne.jp",
-      "source": "CINEMAS＋ -",
-      "summary": "",
-      "publishedAt": "2026-12-27T13:27:13.000Z",
-      "image": "https://cinema.ne.jp/wp-content/uploads/2026/12/aina-itteq-iceland-1-highres-768x1024.jpg",
-      "categories": [
-        "cast2",
-        "music2"
-      ],
-      "series": [
-        "cast",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "d570a61a8c40",
       "title": "TVアニメ『アオのハコ』シーズン3が制作決定！キャラデザ・総作画監督の谷野美穂氏による描き下ろしビジュアルを使用したPVが公開",
       "url": "https://news.denfaminicogamer.jp/news/261227j",
@@ -4178,51 +906,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9aef8531e42c",
-      "title": "『超かぐやメシ！』アニメ化決定、『超かぐや姫！』の10年後を描く公式スピンオフ",
-      "url": "https://www.appbank.net/2026/12/27/entertainment/anime/3217384.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-12-27T12:10:00.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/official-site-e94f3a02f0f0583c.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8874d478b591",
-      "title": "TVアニメ『二十世紀電氣目録-ユーレカ・エヴリカ-』スペシャルイベントのグッズ情報が公開 坂本清六のミニぬいぐるみが登場、新作朗読劇は各公演で異なる内容に",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXNCaGtsUXprSmE5bEVKNzRLOWlyU0Z2Y2w5Q1paeFcwWjdzRkEzM2lFRmc5Rk9SWm8zaGRQNVZ3YXppdy1ZTkFQbXpEc0Y1c29oOGNMdVVVbTNXMUNkVHpwOTRqVkd3ZTBzdWlmMzFiaHk4blgtSzBjbWFNT2c4bExDZjUyTVVTS1hn?oc=5",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-27T11:37:51.000Z",
-      "image": "",
-      "categories": [
-        "goods2",
-        "new"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4251,71 +934,6 @@
       "isNew": false
     },
     {
-      "id": "302a64f3c2c6",
-      "title": "『ダイヤのA』アニメが13年で完結、続編「act3」の発表はなし 全4期203話を見る順番と4月の大感謝祭の日程",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGcmFfTDlCYkN4dk9Jdkgya3Z2VHE1bUwtLS1yc2Y2OUVmc0ltd19HMkZZcXpDSFVyMzFZUjlEMG9qc3RCNFo0S094VlpYTmhJa3NsX0FlVERmVVpPZzFEeTU4Vkh5aWRLa1c3ZVJleE1XVWc?oc=5",
-      "host": "mediadogs.jp",
-      "source": "https://mediadogs.jp/",
-      "summary": "",
-      "publishedAt": "2026-12-27T11:00:53.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ed02f9e0c01f",
-      "title": "“ロス回避”【木曜ドラマ】最終回放送直後に『続編』発表「えぇ！？」「特大サプライズすぎ」視聴者うれしい悲鳴",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjRTQ4a3liR09MVUFfMTdtUGk1b2FoeHBQUXBkMUMwVFFfY3JkX0xpRnVvOXVyQVV6WmlqbGFUajY0LVp1Wm9XdGNBdkoxU0E?oc=5",
-      "host": "trilltrill.jp",
-      "source": "TRILL",
-      "summary": "",
-      "publishedAt": "2026-12-27T10:35:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cc31b927a1b9",
-      "title": "『アオのハコ』アニメ第3期制作決定！満開の桜を背に…新学期を予感させるお祝いイラスト披露",
-      "url": "https://0115765.com/archives/219600",
-      "host": "0115765.com",
-      "source": "オタク総研",
-      "summary": "",
-      "publishedAt": "2026-12-27T10:15:12.000Z",
-      "image": "https://0115765.com/wp-content/uploads/2026/12/20261227-9xuq3q7l.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "39f45536f349",
       "title": "『NIKKE』新SSRニケ「ドロシー：ゴッデス（CV:斎藤千和）」が実装決定！新たなコラボ予告PVが公開、ゴッデス部隊が主役のコミカライズ作品『OVER ZONE』が2027年1月27日より「電撃マオウ」にて連載開始",
       "url": "https://news.denfaminicogamer.jp/news/261227h",
@@ -4331,141 +949,6 @@
       "series": [
         "movie",
         "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3d52baf7ba5b",
-      "title": "＜アニメ1週間＞ガンダム新作テレビアニメは27年ぶりフジテレビ放送 「劇場版 薬屋のひとりごと」興収21.4億円突破",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEx0T0NLNHBaRk9NOFp0dDJPMVVqY2hIQkJ5blhsZWdDRkNqREFNQXZJZWRha3p3WXV1RFFXWV9WYVBlNFJ6WW1Fci1NQlFlOWU2bGpaNV94WlFObmhOWVM3eFdBMTRRY0lLUXNoYjBRMVl0b3ZZWFVlWTVxcmQtNVBWclZRblBlNkNpNHVB?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T10:05:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "35a6bddfcd7c",
-      "title": "アニメ1週間：ガンダム新作テレビアニメは27年ぶりフジテレビ放送 「劇場版 薬屋のひとりごと」興収21.4億円突破",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY3c4d0FvRzRfMEpPQzJLNVhvaDMwNUlYQXVEc3BRcUxJUGdCMlNBVWFCdkFZU0lOM3E4NHBLT01wZ1pHOVZzbWhaOGpYeFlSUFV0eFBLZ2FMMGtmVjd1TUhwRnB2SlcwR3Mw?oc=5",
-      "host": "mantan-web.jp",
-      "source": "MANTAN WEB",
-      "summary": "",
-      "publishedAt": "2026-12-27T10:01:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6dd862591df0",
-      "title": "シンフォギアの見る順番と配信はどこ？全5作と相関図",
-      "url": "https://www.at-s.com/media/articles/anime/symphogear-junban-haishin/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-27T09:47:18.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "89ff63b2b61d",
-      "title": "今週の新刊＞「戦闘メカ ザブングル アナザー・ゲイル」最終巻 テレビアニメ化も話題の「ひらやすみ」最終巻も（MANTANWEB）",
-      "url": "https://news.yahoo.co.jp/articles/8a504f782ecd82bcf8502376f7f5c4f62262c8b6",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T09:35:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000045-mantan-000-1-view.jpg?exp=10800",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "e74c25059efa",
-      "title": "「デート・ア・ライブ」十香や狂三たちの“水着＆網タイツ”姿にドキっ☆ 魅惑的な新作グッズ登場（アニメ！アニメ！）",
-      "url": "https://news.yahoo.co.jp/articles/6fa2936989786cc435146c3cfedd417e1830a04e",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T09:30:02.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000016-anmanmv-000-1-view.jpg?exp=10800",
-      "categories": [
-        "new",
-        "music2"
-      ],
-      "series": [
-        "music",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2aa43ca43be9",
-      "title": "今年のエンタメ総決算！2026年映画・ドラマ・アニメ主題歌TOP10",
-      "url": "https://www.tfm.co.jp/clover/archive/108347",
-      "host": "tfm.co.jp",
-      "source": "TOKYO FM",
-      "summary": "",
-      "publishedAt": "2026-12-27T09:29:29.000Z",
-      "image": "https://www.tfm.co.jp/clover/img/ogp.png",
-      "categories": [
-        "music2",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "music"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -4516,27 +999,6 @@
       "isNew": false
     },
     {
-      "id": "576022e7594d",
-      "title": "「推しの一途すぎる執着を、私はまだ知らない」27年4月にライトアニメ化 監督はうもとゆーじ : ニュース",
-      "url": "https://anime.eiga.com/news/128180/",
-      "host": "anime.eiga.com",
-      "source": "アニメハック",
-      "summary": "",
-      "publishedAt": "2026-12-27T09:00:00.000Z",
-      "image": "https://media.eiga.com/images/anime/news/128180/photo/0878c8255a14a1ee/640.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "dcd05a2236da",
       "title": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
       "url": "https://news.denfaminicogamer.jp/news/261227g",
@@ -4553,310 +1015,6 @@
         "adapt",
         "goods"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "87b341ead272",
-      "title": "『VIVANT』シーズン3はある？続編の制作・放送はいつ？",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkpsUXExbnh1Z2tfeUhzT1k4YzgxZk1Eb1FZdjl0dW1pQ210ckhBcTh3eDhqa0Q5VXZfWEpxeFB4cWdBS19RTzY1ZGV6OENtZ0Y3NUt3aGNTVU1rWGhuWjJWdC1CU19kaUxCb3ZxTUtTaTJQcWxKWFVzTTV5cXZWaUthS2tJbmFMXzZvQ3ZvLXZsUU1OUU9hRXZBRkRBVVBWLWQ2YXMzbDhCU0tUM2c?oc=5",
-      "host": "goal.com",
-      "source": "Goal.com",
-      "summary": "",
-      "publishedAt": "2026-12-27T08:17:56.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c401e4aed0c8",
-      "title": "94歳も楽しめる“令和の時代劇”で「女子中学生のバイブル」でもある…映画も大ヒット『薬屋のひとりごと』が世代を超えて愛されるワケ《主題歌・米津玄師が語った“作品の本質”とは…》（文春オンライン）",
-      "url": "https://news.yahoo.co.jp/articles/0deca3bf6bb2a9e03777fa3dd3edeef1896796d7?page",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T08:12:16.000Z",
-      "image": "",
-      "categories": [
-        "music2",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5f9108e2ffbf",
-      "title": "今期はどれを見る？2027年「冬アニメ」全84作品をまとめてチェック 「曜日別」新番組放送リスト（ふたまん＋）",
-      "url": "https://news.yahoo.co.jp/articles/28cab5b066d24f61cb6c64696ab3d082df135506",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T08:00:35.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00133081-futaman-000-1-view.jpg?exp=10800",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6b994de3d8fc",
-      "title": "「アオのハコ」Season3制作決定 新キャストに小林裕介＆小原好美（動画あり / コメントあり）",
-      "url": "https://natalie.mu/comic/news/705122",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8507d438b603",
-      "title": "写真3/7｜オカモトレイジKITAMI「KIN-GYO」アニメ「SEKIRO: NO DEFEAT」OP主題歌に",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ySGwxVW9lQXp6dEdLZHdyWmh3aW02cHczTkpHS2VFMG43YzRuRFNuZWJCRzZlaTByMXd6R3RkNUphRmlyQzFkSEFmamJLT0w2X3F0SjZ3dHZkZmZUd01RRTRqcWNkMy1M?oc=5",
-      "host": "fashion-press.net",
-      "source": "ファッションプレス",
-      "summary": "",
-      "publishedAt": "2026-12-27T07:34:55.000Z",
-      "image": "",
-      "categories": [
-        "music2"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "a6b7211a2110",
-      "title": "「最高のアニメ化」 劇場版「鬼滅の刃」無限列車編 蒼澄あすかさんの映画レビュー（感想・評価）",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CTi1MVEsyNUFZT1BMUVQ2cDVKMDB2RGlyYmZVaEd1a2FZYW9qc052a2R0Vk1tWTA4S3NrZHlrNkdzRVA4U2dGVGNodjA5YVFpUnZPVHBEaUo?oc=5",
-      "host": "eiga.com",
-      "source": "映画.com",
-      "summary": "",
-      "publishedAt": "2026-12-27T07:18:18.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c136563ff9bb",
-      "title": "『波うららかに、めおと日和』スペシャルドラマの制作・放送が決定、続編最終回の続きを2027年以降に放送",
-      "url": "https://www.appbank.net/2026/12/27/entertainment/3215610.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-12-27T06:50:00.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/official-site-4fc211b87eb223df.png",
-      "categories": [
-        "onair",
-        "manga"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3197133ede16",
-      "title": "アニメ『すだちの魔王城』作品情報｜放送日・あらすじ・キャスト 【2027年冬アニメ】",
-      "url": "https://www.oricon.co.jp/special/77139/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-27T06:00:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "cast2"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "b0bf83cd6605",
-      "title": "謎の新作アニメ事前告知が業界流行 TOHO animation、アニプレックス宣伝に注力",
-      "url": "https://www.sanyonews.jp/article/2035690?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T05:33:41.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/9/c/7/f/9c7fde88024fc6c8133b51333162fc29_1.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "754f9c5a3eaa",
-      "title": "『エスパー魔美』38年ぶり新作アニメ制作で2027年秋に放送 藤子・F・不二雄の漫画原作で制作はマッドハウス",
-      "url": "https://www.sanyonews.jp/article/2031723?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T05:28:49.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/5/b/c/75bc0b18727bd8859bb792273a472711_1.jpg",
-      "categories": [
-        "manga",
-        "new"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "f69e15e70971",
-      "title": "宝島社、原作IPの合弁会社を設立へ。企画段階から映像化・アニメ化を視野に",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ldHphbFl4RlJiazVULUZ3SVNjY3Z4X2RMYmdiNkYzZ1huOFZ4Nk5pR2JEMWlHMFhuY2U5cjQ2b1JCbERoZTBUSURjdjVyVTBlV0VxSE16MVA?oc=5",
-      "host": "branc.jp",
-      "source": "Brand New Creativity",
-      "summary": "",
-      "publishedAt": "2026-12-27T05:00:04.000Z",
-      "image": "",
-      "categories": [
-        "pv",
-        "manga"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "39bf293e490e",
-      "title": "『本好きの下剋上』続編「貴族院の自称図書委員」編アニメ化決定 制作はWIT STUDIO",
-      "url": "https://www.sanyonews.jp/article/1999132?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T04:27:49.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/e/6/b/3/e6b3aa2868f5d7e89848e029284bc7ef_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ad66f1871556",
-      "title": "『ワールドトリガー』完全新作アニメ来年10月放送 「黒トリガー争奪編」映像公開でREBOOT企画",
-      "url": "https://www.sanyonews.jp/article/2041151?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T04:02:42.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/6/7/5/7675fb363c126842397b3d44b85e5cc4_1.jpg",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "e42d7b6001c8",
-      "title": "『日本アニメトレンド大賞2026』上坂すみれが恋人にしたいキャラ告白「この人の人生を見たい」",
-      "url": "https://www.at-s.com/media/articles/anime/nihon-anime-trend-awards-2026-sumire-uesaka/",
-      "host": "at-s.com",
-      "source": "アットエス",
-      "summary": "",
-      "publishedAt": "2026-12-27T03:57:50.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -4898,30 +1056,6 @@
         "new"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "346cda476b23",
-      "title": "『転生した大聖女は、聖女であることをひた隠す』TVアニメ第2期の制作決定！若山詩音・梅原裕一郎ら6名登壇のイベントも開催",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693336",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-27T03:23:52.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MATR9AAXA8E0VR6G29B9JN7T.jpg",
-      "categories": [
-        "new",
-        "goods2"
-      ],
-      "series": [
-        "tv",
-        "adapt",
-        "goods"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -4994,73 +1128,6 @@
       "isNew": false
     },
     {
-      "id": "b4b881c7f538",
-      "title": "『宇宙戦艦ヤマト完結編ゼロ無限航路』制作決定 リメイクシリーズ最新作で映像公開",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQYUZGSnlGQzFldHJSYXlabUR0LUpvcHZqTkhhc294c2tKcnBFczRzLTFuMkVkVXlpbTRzRFh4cE92eEozUFNfaEZVcWdHeHpGeENtbmlJZnJGYTd3VFpjXzFNc0k2SGIxc241a2tsZkJHRGpjdWtjRkZ2T2ZibFlBdUxsZHdKWHhsVjBfNWxMTlBtdU1NYjBQeFN1T2UwM2pFYkZIOW5WSUZ6ME9LOXR1WTBGMVI5WTJKLXhtZFhZRTdHVFBRdEZSbVlvOUhlRThPd3dqc01ld1cwYUtyS2V4aXNCdHI3ZWpRWUdVWkQ4ZWdWVlRDRkxLMnRLaUdZdlZEMUFRblBEbWY1RUNiNmctRkU0MmdpMkh5eGdERmNUZGRQaENfd3l4ZGZCdjVvUENuS0l1ZnRRYkZnNTRrWGdBMEhUNWFwZUNxTXZ0OEFoM1dmSEZ4VnFRamllMEl2NVdDMmFhTGh2YTU1OWIzSmU3Ui1PZw?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-27T01:30:01.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5cad3e13db9b",
-      "title": "『ブラッククローバー』Final Season制作決定！和装のアスタが「日ノ国」に佇むティザービジュアル解禁",
-      "url": "https://nijimen.kusuguru.co.jp/articles/693328",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-27T01:23:39.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/uploads/01MATHEBYN3JKZF5ETSHDF8HHG.png",
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "70e4e949b932",
-      "title": "水上悟志作品のアニメ化『スピリットサークル』本日（12/27）放送開始。『機動戦艦ナデシコ』の故・佐藤竜雄、最後の監督作。“全18話”で初回は第1話～第7話を一挙放送",
-      "url": "https://www.famitsu.com/article/202612/98699",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-27T01:00:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/98699/thumbnail_zsym.jpg?x=1280",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "c00e9d95c052",
       "title": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
       "url": "https://animeanime.jp/article/2026/12/27/105999.html",
@@ -5075,28 +1142,6 @@
       "series": [
         "movie",
         "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "158e6e6f317c",
-      "title": "鬼の花嫁2期はある？続編の可能性と放送時期を最新情報から考察",
-      "url": "https://anisaki.hatenadiary.com/entry/oni-no-hanayome-season2",
-      "host": "anisaki.hatenadiary.com",
-      "source": "はてなブログ",
-      "summary": "",
-      "publishedAt": "2026-12-26T23:54:01.000Z",
-      "image": "https://cdn.image.st-hatena.com/image/scale/58acec560668dda6eb4120411f5b7a631e363480/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshikisoku%2F20261226%2F20261226024328.webp",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "adapt"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -5128,387 +1173,6 @@
       "isNew": false
     },
     {
-      "id": "7ae3646197bb",
-      "title": "アニメ『ブラッククローバー』Final Season制作決定！ 最強の魔法帝との最終決戦へ",
-      "url": "https://www.toy-people.com/jp/?p",
-      "host": "toy-people.com",
-      "source": "玩具人 TOY PEOPLE",
-      "summary": "",
-      "publishedAt": "2026-12-26T23:21:30.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c4d9eb73ab4a",
-      "title": "FictionJunction、新曲『約束の場所』がアニメ「幻想水滸伝」2クール目OP主題歌に決定！1月6日配信スタート＆梶浦由記コメント・新アー写公開",
-      "url": "https://entameclip.com/news/500059/",
-      "host": "entameclip.com",
-      "source": "日刊エンタメクリップ",
-      "summary": "",
-      "publishedAt": "2026-12-26T23:15:03.000Z",
-      "image": "https://cdn.entameclip.com/2026/12/pic20261227fictionjunction1-1200x800.webp",
-      "categories": [
-        "onair",
-        "music2"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "music",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "78dfa6af970b",
-      "title": "WILD BLUE、1stシングル「メケベラ」2027年4月7日リリース決定！表題曲はTVアニメ『僕らが選んだベストアドベンチャー』新EDテーマソング！",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QNmRNYVFqRm04OVg1cXl4emdGSEJ5NGlndW8temNyeTBETUNVS3k4Wno3dlUyNFJPTmhkVEFHT1Q4bk91S3Y4NW1zbWVZejhFaGRBdGhxQ2xFMFk3U1Jv?oc=5",
-      "host": "news.livedoor.com",
-      "source": "ライブドアニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T23:00:14.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tv",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "aa9ed8d1ad4d",
-      "title": "TANK CHAIR-戦車椅子-＞Season2制作決定、2027年放送予定 原作者・やしろ学氏描き下ろしビジュアル＆PV公開",
-      "url": "https://thetv.jp/news/detail/1469583/landing/",
-      "host": "thetv.jp",
-      "source": "WEBザテレビジョン",
-      "summary": "",
-      "publishedAt": "2026-12-26T22:51:20.000Z",
-      "image": "",
-      "categories": [
-        "pv",
-        "new"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "62f00612524c",
-      "title": "アニメ12作品がニコ生で無料一挙放送！『葬送のフリーレン 第2期』は大晦日に全10話",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iNm1GUXNtZnpYTEZjbzZraGs1ZEJXR2F4bGZpRThVcmRIN0xzTE94cDNWdThjRGlCTlNlSkFjUGRKS2w5SW1UMWg2WTN4Z0hXN3pfTkphVXNSUQ?oc=5",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-26T22:14:54.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "24c41b5c1572",
-      "title": "2026年、出会えてよかった“神アニメ”4選！ 「終わってほしくない」と本気で思った作品たち",
-      "url": "https://www.crank-in.net/video/column/196762/1",
-      "host": "crank-in.net",
-      "source": "クランクイン！",
-      "summary": "",
-      "publishedAt": "2026-12-26T22:00:00.000Z",
-      "image": "https://www.crank-in.net/img/db/264013091128254_1200.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6b5bf416fada",
-      "title": "『ケロロ軍曹』完全新作TVアニメ、10月3日朝に放送開始 キャスト交代で全て一新！小市眞琴ら5人発表",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zckhETVZxVWd6aklRcks1eHE5R0ZMQW1HR19ZV2U3cTh5SVVWRmgwWUtsekZqTElGVFlrSG9pT2Y3YTBUeENGNjlBaHV4TEl2OWFINy1heEtMbzdDbXlZdldPNDljMkk?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:16:28.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "3837b97820b9",
-      "title": "『PUI PUI モルカー』新作アニメ来年1月10日放送 特別エピソード「スペシャルケーキはどこ？」映像公開",
-      "url": "https://www.sanyonews.jp/article/2041805",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:07:25.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/7/7/a/1/77a15abdd00671a6a4c01fed30c4b75b_1.jpg",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "9c53d2b81aab",
-      "title": "羊文学「more than words」、自身初の累積再生数2億回突破 アニメ『呪術廻戦』「渋谷事変」エンディングテーマ【オリコンランキング】",
-      "url": "https://www.sanyonews.jp/article/1963013?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:01:37.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/9/3/b/5/93b53bb7cb0d8cf879632c7e9b5f890f_1.jpg",
-      "categories": [
-        "music2",
-        "biz2"
-      ],
-      "series": [
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7b742b7f1bef",
-      "title": "『悪祓士のキヨシくん』テレビアニメ化 ビジュアル＆原作者手書きコメント公開",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01MkNxTXZBcjFTekQxUXZNUUx2TmVMSnJuUU0wdVB5TEdaU2oyMVdGWFdsZ25RdVdOOHMxMXEwekFySnJNOHBrOWNSWWJyVmRSZVFHaVNyWjVLTXJPU0p6WURHeGpYQXJ4dTRNWUxveTA3RURfajJ3RA?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:00:51.000Z",
-      "image": "",
-      "categories": [
-        "pv",
-        "movie2"
-      ],
-      "series": [
-        "tv",
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6494b08bd20d",
-      "title": "モンスト新作アニメ『メラ×デス』豪華キャスト4人発表 映像公開",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yaExmdGRHS3VLQ1cyUmxQbmlfbTZ1OU1SeXM1ODVTblp6T3pWWmE5VW84TW5XcEhjUVV4a3Q4aXJ1U3BwTFp5TnZNSlNTUktQVVE?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T21:00:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "series": [
-        "movie",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "3bf5d525fd88",
-      "title": "『超かぐやメシ！』アニメ化決定 映画『超かぐや姫！』の“その先”を描くスピンオフ作 (クランクイン！)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFB6YmJhc1V6YTEwSENsSFRDLUxTeUpleExYbnZ3alF5TEVOeWxva0V4Q0ljMlFnX2JDMEJRQXppOEYwNkxyNmZ6TXZ3WWYtZXExbWFkT2xySUJ4NWpETHlhckNZNWo5bEdhMDlvSmFJV2VaNGVudXQxSWNpSUdqLTRnNjBPdUtGLWlpQXRB?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T16:18:55.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5eb444c422ad",
-      "title": "『こち亀』10年ぶり新作アニメ、新たな声優陣は9・5発表 派出所メンバー＆こち亀大好き芸人登壇のイベント開催へ",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQm42cFhtYnFhUFZkM2gxRmtaTXk4MHN0U3B1WGlUQjZYenJiY0FyMUFOYk91akFfVXVvTXp1US1lLTcwSUtoNE92QVdfTjRnOUM5X21mbmFRXzhhRjJ6TU9aTjVNUjJ4dGVtaGRQeFY0WHk1RXpfZlFhbDVUUGRaTDlvejVsemF5eVN3cWY3RlgxaTBqNzRYWnBJZW1FcUhhOVNDQ2VSbEx5S09ad2tySGRKYXRiVFh5RWpBU2VUZmE0alE4b3RTdWU1QmgzOGJNd3FxR1ctYnAyekIwSmg5VW1PaFg5RUc5?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T16:12:11.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "cast",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "602446f1aa43",
-      "title": "『名探偵プリキュア！』後期ED主題歌の映像100万回再生突破 場面カット＆スタッフお祝いコメント公開",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaE9fdzFPdGNGWEU5bDJlWWhQYm0tQ3luMmpCcnFpeHlrbTVlcDVuRzFNYVlMWi1PSWRYWkxmMDdBQlJhb3FBMF8waXdqVVFKTTdhaWw1MU1zY0FYSVBubGdBaU56UTV4clpLYmduQXNDRmlmM1QyaWEtcVEyWmZaUHcwR0JZRzFneFE?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T16:00:53.000Z",
-      "image": "",
-      "categories": [
-        "pv",
-        "music2"
-      ],
-      "series": [
-        "movie",
-        "music"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fd8ed2d46488",
-      "title": "声優・寿美菜子、1000万円で『フールナイト』続編制作へ？「全部録って残します」 内山昂輝は世界旅行",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tMXJEVkRwX01lQnd3SkZqU25XT1JDdFNmLXNzUXdNM19MWmk4VUU2T2gtZFRxc29XamlyTlFsQkJ2by11RzlseHhHN2QtQjA0SFUwQWlLeFl1MVRBQ3c?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T15:50:54.000Z",
-      "image": "",
-      "categories": [
-        "cast2"
-      ],
-      "series": [
-        "cast",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3262c07b1d7e",
-      "title": "転生した大聖女は、聖女であることをひた隠す」第2期制作決定にファン歓喜「めちゃくちゃ嬉しい」",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE91cnM4SnliaktOanNtSnRFNGstcHZoLTNOMktiMGpzTmk5MkRwR19kZDhsa0FrOVk0ZzBj?oc=5",
-      "host": "t.co",
-      "source": "Howl.link",
-      "summary": "",
-      "publishedAt": "2026-12-26T15:40:00.000Z",
-      "image": "",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fe6e808c2998",
-      "title": "『ちいかわ』新作アニメ放送一時休止へ 再開は来年1月 10月からリバイバル放送",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeVZpdUtTOExlcXJQdkJWVHF5M3pKY0g3eFdJOWQyNGppS2ZLVFFXT1FpSXBoWjNlVE1WLWJRdnBpVmVMeUc5WWFVZmFjUHdKNWUwUXlUT2kzYXVSb3BfSzNhMTkwaEpQTkV2cElyLUhlcUpEeExoN1VkNE0wZ3VURktmMk56Sml2V2hZVnRJV2VpQU04NDZycFRIR3ZPcGFFMnVxQks3NHY3X0RYUk95NWtWYTVyNDN5S1dSOXdtOHJWekc4VXA3Rk5TcjNHNndkbHozZEw2Y1huVWJMRnhteVVzbFJVVUcwclRQdHZVZ3JhSDZvZGZNOUUzc3RBYkVza0YwTHY3T25OVlBHWGFJWTMzM2R6RkNyaExDVjRFWkNCb3dfeUhKeUNkdllxa2VQcVJBX182dThwTER1S1ZIRlROaTU0aGYxclQzcjFRNWtsOE05UlBxdw?oc=5",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T15:10:23.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "710c35257a92",
       "title": "『仮面ライダー電王』が『ベイブレードX』とまさかのコラボ。2027年の放送20周年を前に、特報映像も公開",
       "url": "https://news.denfaminicogamer.jp/news/261226u",
@@ -5529,163 +1193,6 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "799aa1e1d538",
-      "title": "【ブラクロ】アニメ『ブラッククローバー』Final Season制作決定！ キャスト9名の直筆コメントとED主題歌＆感動名場面で彩るスペシャルサンクスムービーも公開",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yX0M2cXRHQmhGQVN3cGpiMXB6X1hFUFZrNmJnb3RlaVluVXJienYzMkFSa01keHNRVXJ6aU5YVWZTN29zQ2V0SDlkZXQzdw?oc=5",
-      "host": "pashplus.jp",
-      "source": "PASH! PLUS",
-      "summary": "",
-      "publishedAt": "2026-12-26T15:04:54.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "cast2"
-      ],
-      "series": [
-        "movie",
-        "cast",
-        "music",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2d3e412f6431",
-      "title": "「超かぐや姫！」グルメスピンオフ「超かぐやメシ！」アニメ化記念で1～3話を無料公開",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xQ0RITFg4d1FhNW1oT0EtN2JFQjM0aHNBUWh1N3BmbWM5Z1RULUo0OENMeFh6RlVtSFVHaW9KUTc4V0ZDSnFqYm1qeXQ?oc=5",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "f32619132dcd",
-      "title": "【アカデミー賞ノミネート】世界的アニメ『劇場版』“正月のNHK地上波”に降臨「全人類観て」「文句なし」絶えない“称賛”",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpRl9qeDJNYkVseDhONVlJX3JaeHhkeDBTb01mMHlsaU1xazI5QmJrTWpiRlRJek9xaUZyQjhOQmxQQmJwZElnc2Rmc2hDMDQ?oc=5",
-      "host": "trilltrill.jp",
-      "source": "TRILL",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:55:00.000Z",
-      "image": "",
-      "categories": [
-        "movie2"
-      ],
-      "series": [
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "48bd488dab4e",
-      "title": "TVアニメ「ブラッククローバー」2nd Season第13話挿入歌シーン [画像・動画ギャラリー 7/7]",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tUzk3MWEzSGtUNVdBcDVyMWZlWDRiQWtfai0wUFhHT1M1bzRiX2wwUWl1SGFOc3hDNElUUWtZekpEanFCY1liTlEwSjNrdTNaMmxYNkt1OU1nbkVNX213YkpyeGZkY1U5?oc=5",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:53:19.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cac00d89540f",
-      "title": "「ブラッククローバー」Final Season制作決定、スペシャルサンクスムービーも公開（コメントあり / 動画あり）",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fRGRaS2pPN0NyaVVWQXlndXFUZEdFaGwxWHBLaWZkV2NjaGxYWGhMY2tmRllsZFFjWk93c0dhTC1scDFKLVpnTEloYTE?oc=5",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:50:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "0c7e9dc557ca",
-      "title": "ABEMA「年末年始 アニメ無料大放出祭」で人気6シリーズを無料放送！『金田一少年の事件簿』は全148話で年越し",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GT3F1VjYzWjIxdG5ja0dPazBVbVkxV0lwWS1IUE9fLWJ4OVNqbG9WSFFEdlY5RHp3RHpiQ3I0U0c3XzBLZEVDYmZNdmZaUjctZW5RN1l3QVlFUQ?oc=5",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:49:39.000Z",
-      "image": "",
-      "categories": [
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "f20cf7534586",
-      "title": "TVアニメ『現実もたまには嘘をつく』2027年放送決定！薫と七海が光る扉へ向かうティザービジュアル公開",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vaFpERU5qN2FIdVVBNzhKb2tMU2ZVSTVGSi1tM3JjMklEQ21pRG92YjlHamMxbk56eHVxSkNLYXNQazhNMlhmQ3ZaQnNXMmpZWGRxc3dkM1NOUQ?oc=5",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:33:55.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
@@ -5738,185 +1245,6 @@
       "isNew": false
     },
     {
-      "id": "59a3ecc69e57",
-      "title": "フジで27年ぶりガンダム新作アニメ放送 『RG XARX-ZERO』が来年4月からスタート…中村悠一らの出演決定（ENCOUNT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96dFFLdXZWMk5LRGxqTTM5bGowNFZMOEhfTjZ5VzA4TXc2RUx3VWlkOThESnpYeThSc2JXMmVhbEEzcXl0b3FURTd3M29Pd2Utb1JVZkZRYkxMTUpjUkNzOTJXOXFicDI1aklkOE9JVHpyUnloWFNaMi04WlVwSzg?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "99ff41553d14",
-      "title": "機動戦士ガンダムRG XARX-ZERO＞ガンダム新作テレビアニメ 27年ぶりフジテレビ放送 2027年4月スタート 中村悠一、佐倉綾音、石川由依出演（MANTANWEB）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kZ1VVWEE4YnRzU0Q5c0hXTlZjbHhQYTYtRUtaeUdKRUc0UHJvSXdWaExDbndPTDJaaDZtNlA5QkFtYnAtd0FBWXNzc0F0WGZVUlk1SXd1OE16Ym9GTlpiNmt6SVNPVFRCVU5FRTNTM2ZwY2dyYnNpbjNZSHQwWmc?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6b7e7f81a997",
-      "title": "フジで27年ぶり「ガンダム」シリーズTVアニメ放送 完全新作『機動戦士ガンダムRG XARX-ZERO』来年4月放送開始",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tYnRjWVdVSWd5NTVFYms5bUY2ckxyMEcwNXc3QV90d2lrcTNrVnBzSkk1Mk96a1JoQnMzeng0dVhEaHhhWEVTT3AyTTh2eFRFbVFJTFFrbC1SaUtpOXpSYmRlQkRQVG1KdC1zYkYzbEVJeV81LTFFbG5xU3Bjc2s?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7b7c444ab54b",
-      "title": "『ガンダム』新作、フジで27年ぶり放送 『ガンダムRG XARX-ZERO』来年4月放送開始で映像公開",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vV2Z2bVBRQ3BTTzAtTEJmMm13VXMxc1p4Y0NaYU9vM2NKN3VqVzFWdXJ3eWM5bDJ3NlB4QVB2MDhLNVR3VmthOGNGUkxTQXBYNmtNd1RB?oc=5",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "tv",
-        "movie"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d89c1ad4bdd3",
-      "title": "TVアニメ「機動戦士ガンダムRG XARX-ZERO」，2027年4月放送開始。新作ゲーム「GUNDAM ROGUE ORBIT」と世界観を共有する“RGプロジェクト”の一環",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WTB0cS1fdWF1SFhjYm9ONlh5cXFwSlc1ZVE0ZUxRMXNfR3A2MGE1S2VoSi1lVFEwbkViSk53Q2FubDZjWkNicWtETUhsZzRjMnhIMmtReC03a1d6eEtmNEJJUQ?oc=5",
-      "host": "4gamer.net",
-      "source": "4Gamer.net",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "onair",
-        "new"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "21faaaf7fcd6",
-      "title": "ガンダム完全新作、フジテレビで27年ぶり放送へ 神山健治×円城塔『アレックスゼロ』 - KAI-YOU",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuclV6ZjRMaGotNUg2Y18yX3RvOHdicURxZ2s3YURQZXVMVDlnX2xUbThPREdfVkcyS24wWXg3VkpkN2tmamhtbw?oc=5",
-      "host": "kai-you.net",
-      "source": "KAI-YOU",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "fdca35db1af6",
-      "title": "ガンダム新作『RG XARX-ZERO』2027年4月フジテレビで放送決定 - 中村悠一、佐倉綾音、石川由依が出演",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QdmpXWHVfYjQ2eUl2MVZJeFNoemNrdUV3M2d5d3dBQXRIMi1haVl2OTVGRW4tUVZzblBtd0lmSWRsM0llM3pGUWF2UzVTcDc4RWZfTWVjVGdqWk5M?oc=5",
-      "host": "news.mynavi.jp",
-      "source": "マイナビニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "onair"
-      ],
-      "series": [
-        "tv",
-        "cast"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "2e2afd6516bd",
-      "title": "「超かぐやメシ！」アニメ化決定記念PV [画像・動画ギャラリー 3/5]",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1NvQkNTRi01TUI4aUR0ckFkYzJ1X1EyZTE5ZWlVcTJ4ZWh2Qjh5cHJaXzdLel9SX19pc2p4ZllSZGgxSGk3em5UUEhDWndoeUR0azNxVm5TYmZURkw1ZDJkb2g4OXNGQzFZQkkwOEkwYU83WF9KVjZaTUNVUWxnbkJfUkVYV2s?oc=5",
-      "host": "natalie.mu",
-      "source": "ナタリー",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:13:16.000Z",
-      "image": "",
-      "categories": [
-        "pv"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "8d787a25defb",
       "title": "『超かぐやメシ！』アニメ化といった特大情報が一挙に解禁。『超かぐや姫！』2027年以降に展開する5大新情報、リアルライブやコンプリートCDアルバムなども展開へ",
       "url": "https://news.denfaminicogamer.jp/news/2612263f",
@@ -5942,30 +1270,6 @@
       "isNew": false
     },
     {
-      "id": "68b4ebf76858",
-      "title": "「超かぐや姫！」Kアリーナで2DAYSライブ開催、スピンオフのアニメ化など5大新情報（映画ナタリー）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84WGV0ZzE1TF9yd0JUR29KeHZPTzM2Z2JjZ3E3Uk5WZDVFRGdaX0daZmFQSzZUaUZqYWtEX004RzFma01TRXE4c0RHSklCMGE5WlM4ZU5nSXE3Z2VUNlNpSmR3WjhXTVJJaTlpWWN1VjBmcVkxeGxIZ1RtN2x5ODg?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:00:11.000Z",
-      "image": "",
-      "categories": [
-        "music2",
-        "movie2"
-      ],
-      "series": [
-        "movie",
-        "music",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "74a02f09773c",
       "title": "「超かぐや姫！」リアルライブ開催決定！Kアリーナ横浜で2DAYS 「超かぐやメシ！」もアニメ化",
       "url": "https://animeanime.jp/article/2026/12/26/105996.html",
@@ -5987,116 +1291,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "d9a11e7beb8f",
-      "title": "『超かぐやメシ！』アニメ化決定。『超かぐや姫！』10年後を舞台にかぐやたちが美味しいものを食べまくるグルメコメディ",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XbVRVNHZZOGdHN2ctYWVhRU1lT25ZbTZHSUVzWWlfLXI3U0JTV0loeGVGSUlvdk1HUWlDa203NThuZkZIV3E5N1N1N3FKaFpVV0Fpc25Lcw?oc=5",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1da0a79474d3",
-      "title": "「超かぐやメシ！」アニメ化決定…「超かぐや姫！」の“その後”を描いたマンガが早くも映像化へ（WEBザテレビジョン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KWnZOdzZaU2FjR0YtQlVZaGloRVcxMzhKTzctb3ZQLUJuelE2R1hXdkxVSnUtLTV4V19SaWt2VVZ2cDJoVXhRczJqUm0yczg5N29aN0N3TEVrc2V1cERfcHN3TWhmSUtjRnhOS0VVdFUzcldFVkFPYmpSSUVGZkk?oc=5",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "pv"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "46de15672e44",
-      "title": "「超かぐや姫！」スピンオフ漫画「超かぐやメシ！」アニメ化決定 2DAYSライブや展示会の開催も発表",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxandTbXkzcHdXTEZ5LThGSFhWNC1SUDctTjRNOElfSmFudmNKdW9YWWJSQ3RIZnh4TmdQcXFDZFJPRUIzaGNVR2Q5QQ?oc=5",
-      "host": "anime.eiga.com",
-      "source": "アニメハック",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "music2"
-      ],
-      "series": [
-        "music",
-        "adapt",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5724e3aff093",
-      "title": "『超かぐや姫!』10年後描く『超かぐやメシ!』がアニメ化 制作陣再集結で記念PV公開 5大情報解禁",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TVHhIZWNvOG5tdXE4cUhNRmJOWF9rN1RYV1UwOEF5YlozUzBnVFNzUGJyRG8wMVJSRGFfOGR6TzlnZjVSazlHQ0lRakhTQXRCemg2WDVEYjU5cHBrdjB4ZXlSNmdsU3RkZ0E?oc=5",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "pv"
-      ],
-      "series": [
-        "movie",
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "264de6f0980c",
-      "title": "『超かぐやメシ！』アニメ化といった特大情報が一挙に解禁、2027年以降に展開する『超かぐや姫！』5大新情報まとめ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTDNHdlcwNExfMjNXWVlOazNBakhsbmdvZFFxbU5ZOFAtNy1QXzFZSmhieVJTd3R0Q0ttMTZDT3A5dXh2VkxEWEs5WDRtcHBlUTdiem51RVY3dw?oc=5",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "adapt"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "df6d4c7b91d1",
@@ -6204,49 +1398,6 @@
       ],
       "series": [
         "movie",
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d52e7c5c2341",
-      "title": "アニメ『まんが日本昔ばなし』公式動画配信サービスが開始。月額440円で200話以上、お話は“一切改変なし”で当時のままに",
-      "url": "https://news.denfaminicogamer.jp/news/261226g",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
-      "summary": "全1467話のうち、まだデジタル化されていない作品を未来に残すため。毎週土曜19時に2話ずつ追加され、売上はすべて作品のデジタル化に充てられる予定",
-      "publishedAt": "2026-12-26T01:12:57.000Z",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_20261226100723-1024x576.png",
-      "categories": [
-        "onair",
-        "biz2"
-      ],
-      "series": [
-        "stream"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c339b48528d7",
-      "title": "アニメ『頭文字D』シリーズが無料で配信、視聴可能な期間は2027年1月7日16時59分まで。とうふ屋のハチロク乗りである青年が、峠を攻める走り屋たちとしのぎを削りあう",
-      "url": "https://news.denfaminicogamer.jp/news/261226f",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
-      "summary": "主人公であるハチロク乗りの藤原拓海（声：三木眞一郎さん）が、“峠最速”を目指すストリートレーサー「走り屋」たちとしのぎを削りあう物語",
-      "publishedAt": "2026-12-26T00:53:24.000Z",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/xAC656TF58I-maxresdefault-1024x576.jpg",
-      "categories": [
-        "onair"
-      ],
-      "series": [
         "stream"
       ],
       "isOfficial": false,
